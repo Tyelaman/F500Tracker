@@ -1,6 +1,6 @@
 # F500Tracker full-time positions
 
-Last updated: November 28, 2026 at 20:03 UTC
+Last updated: November 29, 2026 at 07:27 UTC
 
 Current positions: 14195
 
@@ -141,6 +141,7 @@ Open positions: 1996
 | 329 | DoorDash | Staff Systems Engineer, DoorDash Air | San Francisco, CA; Oakland, CA | Software & IT | Not disclosed | Python · SQL · Excel · audit · logistics | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/7983537) |
 | 132 | Coupang | Senior Staff Cloud Backend Engineer | Seattle, USA | Software & IT | $299k/yr | Python · AWS · Azure · GCP · Docker | Not specified | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8205728) |
 | 132 | Coupang | Senior Staff Backend Engineer, Security | Mountain View, USA | Software & IT | $299k/yr | Java · C++ · AWS · Azure · GCP | Not specified | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=7342961) |
+| 114 | Salesforce | Software Engineering PMTS | California - San Francisco | Software & IT | $309k–$330k/yr | Java · artificial intelligence · audit · sales · CRM | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368557) |
 | 430 | Workday | Principal Software Engineer, Agentic UX | USA, CA, Pleasanton | Software & IT | Not disclosed | Python · Java · TypeScript · React · AWS | Not specified | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Principal-AI-UX-Lead_JR-0109765-1) |
 | 430 | Workday | Principal Software Development Engineer - Data Cloud | USA, CA, Pleasanton | Software & IT | Not disclosed | Java · Rust · SQL · AWS · GCP | Not specified | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Principal-Software-Development-Engineer_JR-0111151-1) |
 | 430 | Workday | Software Development Engineer (US Federal) | USA.VA.Reston | Software & IT | Not disclosed | — | Not specified | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USAVAReston/Software-Development-Engineer--US-Federal-_JR-0111899) |
@@ -152,7 +153,6 @@ Open positions: 1996
 | 19 | Centene | Business Solutions Developer III | Remote-MO | Software & IT | $87.7k–$157.8k/yr | Python · SQL · compliance | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Business-Solutions-Developer-III_1655694) |
 | 396 | Analog Devices | Analyst, Manufacturing IT (Camas) | US, WA, Camas | Software & IT | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-WA-Camas/Analyst--Manufacturing-IT--Camas-_R265303) |
 | 396 | Analog Devices | Senior Software Development Engineer | US, MA, Wilmington | Software & IT | Not disclosed | electrical engineering | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Senior-Software-Development-Engineer_R269156) |
-| 114 | Salesforce | Software Engineering PMTS | California - San Francisco | Software & IT | $309k–$330k/yr | Java · artificial intelligence · audit · sales · CRM | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368557) |
 | 64 | Allstate | Quantum Algorithm Developer Expert | USA - IL (Remote) | Software & IT | Not disclosed | — | Not specified | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Quantum-Algorithm-Developer-Expert_R37352) |
 | 64 | Allstate | Lead Software Engineer- Agentic Cyber Operations & Platforms | US - Remote | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Lead-Software-Engineer--Agentic-Cyber-Operations---Platforms_R37059) |
 | 294 | S&P Global | Lead Software Engineer (.Net, Java) | IN - MUMBAI PHOENIX PARAGON PLAZA | Software & IT | Not disclosed | Python · Java · C# · SQL · AWS | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/IN---MUMBAI-PHOENIX-PARAGON-PLAZA/Lead-Software-Engineer--Data-Engineer-_325737-1) |
@@ -2275,8 +2275,8 @@ Open positions: 109
 | 329 | DoorDash | Staff Product Designer, Merchant Marketing | San Francisco, CA; New York, NY; Seattle, WA; Sunnyvale, CA | Product & Design | Not disclosed | Excel · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8155051) |
 | 329 | DoorDash | Staff Product Designer, New Bets | San Francisco, CA; New York, NY; Seattle, WA | Product & Design | Not disclosed | Excel · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8230773) |
 | 329 | DoorDash | Staff Product Designer, Support | New York, NY | Product & Design | Not disclosed | Excel · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8155050) |
-| 430 | Workday | Product Manager | USA, CA, Pleasanton | Product & Design | Not disclosed | — | Not specified | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Product-Manager_JR-0110789) |
 | 84 | HP | Product Manager, Print as a Service | Vancouver, Washington, United States of America | Product & Design | Not disclosed | analytics | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Product-Manager--Print-as-a-Service_3167682-1) |
+| 430 | Workday | Product Manager | USA, CA, Pleasanton | Product & Design | Not disclosed | — | Not specified | [Apply](https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Product-Manager_JR-0110789) |
 | 64 | Allstate | Research Support, User Experience Research | US - Remote | Product & Design | Not disclosed | — | Not specified | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Research-Support--User-Experience-Research_R37309) |
 | 119 | Visa | Senior Product Manager | US - Denver, CO | Product & Design | Not disclosed | sales | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Denver-CO/Senior-Product-Manager_REF090880W) |
 | 119 | Visa | Product Manager | CA - Toronto, Canada | Product & Design | Not disclosed | artificial intelligence · analytics · CAD · sales | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/CA---Toronto-Canada/Product-Manager_REF090878W) |
