@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: November 30, 2026 at 08:22 UTC
+Last updated: December 01, 2026 at 02:04 UTC
 
-Current internships: 343
+Current internships: 341
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (1)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (5)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (1)](#people-legal) · [Other (213)](#other)
+[Software & IT (36)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (1)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (1)](#people-legal) · [Other (210)](#other)
 
 <a id="software-it"></a>
 
@@ -20,6 +20,7 @@ Open positions: 36
 | 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | 357 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Software & IT | Not disclosed | Java · C++ · JavaScript · SQL · machine learning | Not specified | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | 329 | DoorDash | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | Software & IT | Not disclosed | Python · Java · SQL · AWS · Excel | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
+| 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
 | 112 | Northrop Grumman | SkillBridge Internship Program is seeking our exceptional enlisted-military talent to join us as a Systems Engineer - 2 | United States-Alabama-Huntsville | Software & IT | Not disclosed | — | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427) |
 | 125 | Micron Technology | Intern - IT Software Engineer | Boise, ID - Main Site | Software & IT | Not disclosed | Python · C# · JavaScript · SQL · React | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR111582) |
 | 125 | Micron Technology | Intern - Front End Materials Category Supplier Manager (CSM) | Boise, ID - North Office | Software & IT | Not disclosed | Excel · supply chain · procurement | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---North-Office/Intern---Front-End-Materials-Category-Supplier-Manager--CSM-_JR116161) |
@@ -51,7 +52,6 @@ Open positions: 36
 | 49 | RTX | Systems Engineer Co-Op (Spring/Summer 2027) - Onsite | US-IA-CEDAR RAPIDS-182 ~ 1100 Cimmie Ave Ne ~ BLDG 182 | Software & IT | Not disclosed | Python · recruiting · compliance · contracts | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-Co-Op--Spring-Summer-2027----Onsite_01873686) |
 | 49 | RTX | 2027 Summer/Fall Co-Op - Systems Engineer - AVI MIL FMS/DAS (Onsite) | US-IA-CEDAR RAPIDS-182 ~ 1100 Cimmie Ave Ne ~ BLDG 182 | Software & IT | Not disclosed | Python · recruiting · compliance | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Summer-Fall-Co-Op---Systems-Engineer---AVI-MIL-FMS-DAS--Onsite-_01872240) |
 | 83 | Cisco Systems | Software Consulting Engineer I (Intern) United States | USA-RESEARCH TRIANGLE PARK | Software & IT | Not disclosed | Python · Java · SQL · data science · electrical engineering | Not specified | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180) |
-| 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | analytics · mechanical engineering | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
 
@@ -59,7 +59,7 @@ Open positions: 36
 
 ## Data & AI
 
-Open positions: 6
+Open positions: 5
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -68,7 +68,6 @@ Open positions: 6
 | 125 | Micron Technology | Intern -  AI Engineer Platform | Boise, ID - Main Site | Data & AI | Not disclosed | Python · Java · SQL · Docker · Kubernetes | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934) |
 | 125 | Micron Technology | Intern - Machine Learning Engineering | Richardson, TX | Data & AI | Not disclosed | Python · machine learning · artificial intelligence · electrical engineering | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Richardson-TX/Intern---Machine-Learning-Engineering_JR114750) |
 | 125 | Micron Technology | Intern - SMAI Probe AI Engineer | Boise, ID - Main Site | Data & AI | Not disclosed | Python · Java · C# · JavaScript · SQL | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SMAI-Probe-AI-Engineer_JR114094) |
-| 99 | Nike | NIKE, Inc. AI & Machine Learning, Innovation Graduate Internship | Beaverton, Oregon | Data & AI | Not disclosed | Python · machine learning · artificial intelligence · data science · mechanical engineering | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-AI---Machine-Learning--Innovation-Graduate-Internship_R-94412) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
 
@@ -149,15 +148,16 @@ Open positions: 50
 
 ## Finance & Accounting
 
-Open positions: 5
+Open positions: 6
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 114 | Salesforce | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | California - San Francisco | Finance & Accounting | $54–$57/hr | Python · SQL · artificial intelligence · sales · CRM | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
+| 99 | Nike | NIKE, Inc. Finance Graduate Internship | Beaverton, Oregon | Finance & Accounting | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Finance-Graduate-Internship_R-91119) |
 | 49 | RTX | Finance Intern (Summer 2027) | US-TX-MCKINNEY-513PW ~ 2501 W University Dr ~ PW BLDG | Finance & Accounting | Not disclosed | Excel · accounting · compliance · contracts | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Finance-Intern--Summer-2027-_01889012) |
 | 52 | Lowe's | Finance Intern – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Finance & Accounting | Not disclosed | Excel · accounting · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Finance-Intern---Undergrad-Internship---Summer-2027_JR-02673472) |
 | 52 | Lowe's | Finance Intern – Graduate Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Finance & Accounting | Not disclosed | Excel · accounting · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Finance-Intern---Graduate-Internship---Summer-2027_JR-02673498) |
 | 52 | Lowe's | Accounting Intern – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Finance & Accounting | Not disclosed | Excel · accounting · sales · compliance | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Accounting-Intern---Undergrad-Internship---Summer-2027_JR-02662488-1) |
-| 99 | Nike | NIKE, Inc. Finance Graduate Internship | Beaverton, Oregon | Finance & Accounting | Not disclosed | financial modeling · supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Finance-Graduate-Internship_R-91119) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
 
@@ -165,16 +165,17 @@ Open positions: 5
 
 ## Sales & Marketing
 
-Open positions: 7
+Open positions: 8
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 16 | NVIDIA | Retail Intelligence Marketing Intern, Retail Marketing - Summer 2027 | US, CA, Santa Clara | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Retail-Intelligence-Marketing-Intern--Retail-Marketing---Summer-2027_JR2030619) |
+| 99 | Nike | NIKE, Inc. Marketing Vanguard Program (MVP) Graduate Internship | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Marketing-Vanguard-Program--MVP--Graduate-Internship_R-91139) |
 | 125 | Micron Technology | Intern - Sales Strategy and Operations | San Jose, CA | Sales & Marketing | Not disclosed | analytics · Excel · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Sales-Strategy-and-Operations-Summer-Intern_JR116055) |
 | 125 | Micron Technology | Intern - Sales Development | Boise, ID - Main Site | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · CRM | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SDR_JR112775) |
 | 125 | Micron Technology | Intern - CDBU Marketing | San Jose, CA | Sales & Marketing | Not disclosed | artificial intelligence · electrical engineering · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---CDBU-Marketing_JR109697) |
 | 49 | RTX | Stage - Hiver 2027 -  Ventes globales / Internship - Winter 2027 -  Global Sales | CA-QC-SAINT HUBERT-H12 ~ 7007 Chemin De La Savane ~ BLDG H12 TRAINING | Sales & Marketing | Not disclosed | Python · artificial intelligence · analytics · Excel · sales | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/CA-QC-SAINT-HUBERT-H12--7007-Chemin-De-La-Savane--BLDG-H12-TRAINING/Stage---Hiver-2027----Ventes-globales---Internship---Winter-2027----Global-Sales_01869713) |
 | 52 | Lowe's | Sales Tools & Technology Intern – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Sales-Tools---Technology-Intern---Undergrad-Internship---Summer-2027_JR-02672870-1) |
-| 99 | Nike | NIKE, Inc. Marketing Vanguard Program (MVP) Graduate Internship | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Marketing-Vanguard-Program--MVP--Graduate-Internship_R-91139) |
 | 106 | Thermo Fisher Scientific | Field Sales & Services Intern | Remote, Massachusetts, USA | Sales & Marketing | Not disclosed | sales · CRM | Not specified | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Remote-Massachusetts-USA/Field-Sales---Services-Intern_R-01367380) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
@@ -189,6 +190,8 @@ Open positions: 24
 |---:|---|---|---|---|---|---|---|---|
 | 329 | DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | Operations & Supply Chain | Not disclosed | Excel · logistics · recruiting | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
 | 329 | DoorDash | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Operations & Supply Chain | Not disclosed | Java · SQL · machine learning · Excel · logistics | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
+| 99 | Nike | NIKE, Inc. Supply Chain Planning Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Supply-Chain-Planning-Graduate-Internship_R-92368-1) |
+| 99 | Nike | NIKE, Inc. Product Supply Chain (PSC) Footwear & Apparel Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Supply-Chain--PSC--Footwear---Apparel-Graduate-Internship_R-91695-1) |
 | 19 | Centene | Digital Design Operations Intern (Master's - Summer 2027) | Remote-MO | Operations & Supply Chain | Not disclosed | legal | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Digital-Design-Operations-Intern--Master-s---Summer-2027-_1667736) |
 | 125 | Micron Technology | Intern - Revenue Operations | Boise, ID - Main Site | Operations & Supply Chain | Not disclosed | data science · analytics · Excel · supply chain · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383) |
 | 125 | Micron Technology | Intern – Procurement Cost Analyst | Boise, ID - North Office | Operations & Supply Chain | Not disclosed | analytics · Excel · mechanical engineering · electrical engineering · supply chain | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---North-Office/Intern---Procurement-Cost-Analyst_JR112690) |
@@ -208,8 +211,6 @@ Open positions: 24
 | 52 | Lowe's | Store Operations Technology – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Operations & Supply Chain | Not disclosed | analytics · Excel · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Store-Operations-Technology---Undergrad-Internship---Summer-2027_JR-02651493) |
 | 52 | Lowe's | Merchandising Operations – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Operations & Supply Chain | Not disclosed | analytics · Excel · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Merchandising-Operations---Undergrad-Internship---Summer-2027_JR-02653003) |
 | 52 | Lowe's | Private Brands Operations - Undergrad Internship - Summer 2027 | Mooresville, NC (SSC) 1999 | Operations & Supply Chain | Not disclosed | sales · compliance | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Private-Brands-Operations---Undergrad-Internship---Summer-2027_JR-02648581) |
-| 99 | Nike | NIKE, Inc. Supply Chain Planning Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | analytics · Excel · supply chain · sales | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Supply-Chain-Planning-Graduate-Internship_R-92368-1) |
-| 99 | Nike | NIKE, Inc. Product Supply Chain (PSC) Footwear & Apparel Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | Python · SQL · machine learning · artificial intelligence · data science | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Supply-Chain--PSC--Footwear---Apparel-Graduate-Internship_R-91695-1) |
 | 106 | Thermo Fisher Scientific | Supply Chain Co-op | Marietta, Ohio, USA | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Marietta-Ohio-USA/Supply-Chain-Co-op_R-01366630) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
@@ -230,24 +231,34 @@ Open positions: 1
 
 ## Other
 
-Open positions: 213
+Open positions: 210
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 220 | Carvana | Customer Experience Intern (Summer 2027) | Tempe, AZ | Other | Not disclosed | — | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=8279204) |
-| 220 | Carvana | Customer Service Intern (Summer 2027) | Tempe, AZ | Other | Not disclosed | — | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=8279255) |
-| 220 | Carvana | Customer Support Intern (Summer 2027) | Tempe, AZ | Other | Not disclosed | — | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=8279263) |
-| 220 | Carvana | Paid Customer Experience Internship (Summer 2027) | Tempe, AZ | Other | Not disclosed | — | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=8279265) |
 | 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | San Francisco, CA; New York, NY | Other | Not disclosed | Excel · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
+| 16 | NVIDIA | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
+| 64 | Allstate | Allstate Foundation Intern | USA - IL (Remote) | Other | Not disclosed | — | Not specified | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Allstate-Foundation-Intern_R37437) |
+| 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |
+| 99 | Nike | NIKE, Inc. Global Sustainability Graduate Internship | Beaverton, Oregon | Other | Not disclosed | analytics · supply chain · procurement · compliance | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Global-Sustainability-Graduate-Internship_R-92069) |
+| 99 | Nike | NIKE Inc. Nike Computational Materials Innovation, Apparel, Innovation, Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) |
+| 99 | Nike | NIKE Inc. Nike Sports Research Lab, Innovation, Researcher Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Sports-Research-Lab--Innovation--Researcher-Graduate-Internship_R-97644) |
+| 99 | Nike | NIKE, Inc. Apparel Design, Innovation Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-NXT-Apparel-Design-Graduate-Internship_R-94427) |
+| 99 | Nike | NIKE, Inc. Product Graphics Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437) |
+| 99 | Nike | NIKE, Inc. Footwear Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Footwear-Design-Internship_R-97436) |
+| 99 | Nike | NIKE, Inc. Apparel Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel-Design-Internship_R-97433) |
+| 99 | Nike | Converse Enterprise Business Planning Graduate Internship | Boston, Massachusetts | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Enterprise-Business-Planning-Graduate-Internship_R-92810) |
+| 99 | Nike | Converse Strategic Planning Graduate Internship | Boston, Massachusetts | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Strategic-Planning-Graduate-Internship_R-92185) |
+| 99 | Nike | NIKE, Inc. Digital Growth Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Digital-Growth-Graduate-Internship_R-92073-1) |
+| 99 | Nike | NIKE, Inc. Strategic Planning Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Strategic-Planning-Graduate-Internship_R-91142) |
+| 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | analytics · risk management · sales · human resources · recruiting | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
+| 476 | Marvell Technology | Applied AI/ML Research Scientist Intern, MS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | Python · machine learning · data science · electrical engineering | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1) |
 | 33 | Freddie Mac | Risk Management Graduate Intern – Business Summer 2027 | McLean, VA | Other | Not disclosed | risk management | Not specified | [Apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/External/job/McLean-VA/Risk-Management-Graduate-Intern---Business-Summer-2027_JR17554) |
 | 33 | Freddie Mac | Risk Management Graduate Intern – Quantitative Summer 2027 | McLean, VA | Other | Not disclosed | risk management | Not specified | [Apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/External/job/McLean-VA/Risk-Management-Graduate-Intern---Quantitative-Summer-2027_JR17553) |
 | 19 | Centene | Corporate Functions Summer 2027 Intern (Undergraduate) | Remote-MO | Other | Not disclosed | — | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Corporate-Functions-Summer-2027-Intern--Undergraduate-_1660521) |
 | 19 | Centene | Pharmacy Undergraduate Summer Intern | Remote-MO | Other | Not disclosed | — | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Pharmacy-Undergraduate-Summer-Intern_1667799) |
 | 39 | Morgan Stanley | Intern | Winter Park, Florida, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Winter-Park-Florida-United-States-of-America/Intern_JR045797) |
-| 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | analytics · risk management · sales · human resources · recruiting | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
-| 476 | Marvell Technology | Applied AI/ML Research Scientist Intern | Santa Clara, CA | Other | Not disclosed | Python · machine learning · data science · electrical engineering | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1) |
 | 112 | Northrop Grumman | 2027 Manufacturing Engineering Intern - Sunnyvale CA | United States-California-Sunnyvale | Other | $21.5–$39/hr | mechanical engineering | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Manufacturing-Engineering-Intern---Sunnyvale-CA_R10260394) |
 | 112 | Northrop Grumman | 2027 Materials & Process Engineering Intern - Northridge CA | United States-California-Northridge | Other | Not disclosed | — | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526) |
 | 112 | Northrop Grumman | SkillBridge Internship Opportunity - Seeking Enlisted-Active Military Applicants - Engineering Technician – 4 | United States-Arizona-Chandler | Other | Not disclosed | Excel · CAD | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/Engineering-Technician---4---Electrical-Ground-Support-Equipment_R10260399) |
@@ -426,19 +437,6 @@ Open positions: 213
 | 52 | Lowe's | Merchandising Field Execution – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Other | Not disclosed | Excel · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Merchandising-Field-Execution---Undergrad-Internship---Summer-2027_JR-02651638) |
 | 52 | Lowe's | Merchandising Analyst - Undergrad Internship - Summer 2027 | Mooresville, NC (SSC) 1999 | Other | Not disclosed | SQL · analytics · Excel · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Merchandising-Analyst---Undergrad-Internship---Summer-2027_JR-02650526) |
 | 83 | Cisco Systems | Sustainability Analyst I (Intern) - United States GSC/GSM ETR | San Jose, California, US | Other | Not disclosed | supply chain · procurement · sales · compliance · legal | Not specified | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/San-Jose-California-US/Sustainability-Analyst-I--Intern----United-States-GSC-GSM-ETR_2027214-1) |
-| 99 | Nike | NIKE, Inc. Product Graphics Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437) |
-| 99 | Nike | NIKE, Inc. Footwear Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Footwear-Design-Internship_R-97436) |
-| 99 | Nike | NIKE, Inc. Apparel Design Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel-Design-Internship_R-97433) |
-| 99 | Nike | NIKE, Inc. Apparel & Accessories Product Line Management Undergraduate Intern | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel---Accessories-Product-Line-Management-Undergraduate-Intern_R-96479) |
-| 99 | Nike | Converse Merchandising Graduate Internship | Boston, Massachusetts | Other | Not disclosed | analytics | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Merchandising-Graduate-Internship_R-96257) |
-| 99 | Nike | Converse AI Enablement Graduate Internship | Boston, Massachusetts | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-AI-Enablement-Graduate-Internship_R-96256) |
-| 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |
-| 99 | Nike | NIKE, Inc. NXT SPACE Engineering, Innovation Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-NXT-SPACE-Engineering--Innovation-Graduate-Internship_R-94423-1) |
-| 99 | Nike | Converse Enterprise Business Planning Graduate Internship | Boston, Massachusetts | Other | Not disclosed | SQL · analytics · Excel · supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Enterprise-Business-Planning-Graduate-Internship_R-92810) |
-| 99 | Nike | NIKE, Inc. Global Sustainability Graduate Internship | Beaverton, Oregon | Other | Not disclosed | analytics · supply chain · procurement · compliance | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Global-Sustainability-Graduate-Internship_R-92069) |
-| 99 | Nike | Converse Strategic Planning Graduate Internship | Boston, Massachusetts | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Strategic-Planning-Graduate-Internship_R-92185) |
-| 99 | Nike | NIKE, Inc. Digital Growth Graduate Internship | Beaverton, Oregon | Other | Not disclosed | financial modeling | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Digital-Growth-Graduate-Internship_R-92073-1) |
-| 99 | Nike | NIKE, Inc. Strategic Planning Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Strategic-Planning-Graduate-Internship_R-91142) |
 | 106 | Thermo Fisher Scientific | Engineering Co-Op | Allentown, Pennsylvania, USA | Other | Not disclosed | — | Not specified | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Engineering-Co-Op_R-01372098) |
 | 106 | Thermo Fisher Scientific | Quality Co-op | Marietta, Ohio, USA | Other | Not disclosed | mechanical engineering | Not specified | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Marietta-Ohio-USA/Quality-Co-op_R-01366629) |
 | 106 | Thermo Fisher Scientific | Manufacturing Engineering Co-op | Marietta, Ohio, USA | Other | Not disclosed | mechanical engineering | Not specified | [Apply](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Marietta-Ohio-USA/Manufacturing-Engineering-Co-op_R-01366628) |
