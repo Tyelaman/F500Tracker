@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 01, 2026 at 02:04 UTC
+Last updated: December 02, 2026 at 02:27 UTC
 
-Current internships: 341
+Current internships: 344
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (1)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (1)](#people-legal) · [Other (210)](#other)
+[Software & IT (36)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (1)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (210)](#other)
 
 <a id="software-it"></a>
 
@@ -16,9 +16,9 @@ Open positions: 36
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 357 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Software & IT | Not disclosed | Java · C++ · JavaScript · SQL · machine learning | Not specified | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | 376 | Oscar Health | Software Engineering Intern | New York, New York, United States | Software & IT | Not disclosed | Python · Java · C++ · JavaScript · React | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
-| 357 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | Software & IT | Not disclosed | Java · C++ · JavaScript · SQL · machine learning | Not specified | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | 329 | DoorDash | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | Software & IT | Not disclosed | Python · Java · SQL · AWS · Excel | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
 | 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
 | 112 | Northrop Grumman | SkillBridge Internship Program is seeking our exceptional enlisted-military talent to join us as a Systems Engineer - 2 | United States-Alabama-Huntsville | Software & IT | Not disclosed | — | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427) |
@@ -91,8 +91,8 @@ Open positions: 50
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 329 | DoorDash | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Python · C++ · Excel · electrical engineering · logistics | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) |
-| 329 | DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Excel · mechanical engineering · CAD · SolidWorks · logistics | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
+| 329 | DoorDash | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Python · C++ · Excel · audit · electrical engineering | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) |
+| 329 | DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Excel · audit · mechanical engineering · CAD · SolidWorks | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | 125 | Micron Technology | Intern - HVM Area Manufacturing Engineer (AME) | Boise, ID - Main Site | Engineering | Not disclosed | Python · SQL | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168) |
 | 125 | Micron Technology | Intern - YE-Electrical Failure Analysis Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · SQL · machine learning · artificial intelligence · data science | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538) |
 | 125 | Micron Technology | Intern - ID1 Manufacturing Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · Java · artificial intelligence · analytics · Excel | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---ID1-Manufacturing-Engineer_JR113287) |
@@ -148,10 +148,11 @@ Open positions: 50
 
 ## Finance & Accounting
 
-Open positions: 6
+Open positions: 7
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 357 | Airbnb | Legal Intern, Tax | United States | Finance & Accounting | $48/hr | accounting · tax · recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | 114 | Salesforce | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | California - San Francisco | Finance & Accounting | $54–$57/hr | Python · SQL · artificial intelligence · sales · CRM | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
 | 99 | Nike | NIKE, Inc. Finance Graduate Internship | Beaverton, Oregon | Finance & Accounting | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Finance-Graduate-Internship_R-91119) |
 | 49 | RTX | Finance Intern (Summer 2027) | US-TX-MCKINNEY-513PW ~ 2501 W University Dr ~ PW BLDG | Finance & Accounting | Not disclosed | Excel · accounting · compliance · contracts | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Finance-Intern--Summer-2027-_01889012) |
@@ -188,8 +189,8 @@ Open positions: 24
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 329 | DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | Operations & Supply Chain | Not disclosed | Excel · logistics · recruiting | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
-| 329 | DoorDash | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Operations & Supply Chain | Not disclosed | Java · SQL · machine learning · Excel · logistics | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
+| 329 | DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | Operations & Supply Chain | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
+| 329 | DoorDash | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Operations & Supply Chain | Not disclosed | Java · SQL · machine learning · Excel · audit | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | 99 | Nike | NIKE, Inc. Supply Chain Planning Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Supply-Chain-Planning-Graduate-Internship_R-92368-1) |
 | 99 | Nike | NIKE, Inc. Product Supply Chain (PSC) Footwear & Apparel Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Supply-Chain--PSC--Footwear---Apparel-Graduate-Internship_R-91695-1) |
 | 19 | Centene | Digital Design Operations Intern (Master's - Summer 2027) | Remote-MO | Operations & Supply Chain | Not disclosed | legal | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Digital-Design-Operations-Intern--Master-s---Summer-2027-_1667736) |
@@ -219,10 +220,12 @@ Open positions: 24
 
 ## People & Legal
 
-Open positions: 1
+Open positions: 3
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 357 | Airbnb | Legal Intern, Privacy | United States | People & Legal | Not disclosed | recruiting · compliance · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+| 357 | Airbnb | Legal Intern, General Counsel | United States | People & Legal | Not disclosed | recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | 52 | Lowe's | Legal Intern – First-Year Law Student (Graduate-Level) - Summer 2027 | Mooresville, NC (SSC) 1999 | People & Legal | Not disclosed | Excel · sales · compliance · legal · contracts | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Legal-Intern---First-Year-Law-Student--Graduate-Level----Summer-2027_JR-02677534) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
@@ -236,8 +239,8 @@ Open positions: 210
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
+| 329 | DoorDash | Product Design, Intern (Summer 2027) | San Francisco, CA; New York, NY | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
-| 329 | DoorDash | Product Design, Intern (Summer 2027) | San Francisco, CA; New York, NY | Other | Not disclosed | Excel · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 16 | NVIDIA | Hardware Applications Engineering Intern, Physical AI – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
 | 64 | Allstate | Allstate Foundation Intern | USA - IL (Remote) | Other | Not disclosed | — | Not specified | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Allstate-Foundation-Intern_R37437) |
 | 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |
