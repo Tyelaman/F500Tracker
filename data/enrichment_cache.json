@@ -129911,7 +129911,7 @@
   },
   "greenhouse:DoorDash:4441676": {
     "company": "DoorDash",
-    "enriched_at": "2026-10-30T22:17:51.635592+00:00",
+    "enriched_at": "2026-12-06T20:29:21.659119+00:00",
     "external_id": "4441676",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -129920,7 +129920,8 @@
       "audit",
       "logistics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "USD",
     "salary_max": 75.0,
@@ -129928,7 +129929,7 @@
     "salary_period": "month",
     "salary_text": "$75/month",
     "source": "greenhouse",
-    "source_updated_at": "2026-10-30T11:26:02-04:00",
+    "source_updated_at": "2026-12-06T07:59:43-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:4441678": {
@@ -171851,6 +171852,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/GA---Lawrenceville/Property-Adjuster---Field-Estimating---Lawrenceville--GA_R37445": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222871+00:00",
+    "external_id": "/job/GA---Lawrenceville/Property-Adjuster---Field-Estimating---Lawrenceville--GA_R37445",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 98450.0,
+    "salary_min": 60000.0,
+    "salary_period": "year",
+    "salary_text": "$60,000 - $98,450 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
   "workday:Allstate:/job/GA---Macon/Property-Adjuster---Field-Estimating-Macon--GA_R34662": {
     "company": "Allstate",
     "enriched_at": "2026-09-04T16:33:32.498953+00:00",
@@ -172417,6 +172438,26 @@
     "salary_min": null,
     "salary_period": "",
     "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/MN---Minneapolis/Property-Adjuster---Field-Estimating---Minneapolis--MN_R37644": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.231838+00:00",
+    "external_id": "/job/MN---Minneapolis/Property-Adjuster---Field-Estimating---Minneapolis--MN_R37644",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 117700.0,
+    "salary_min": 68000.0,
+    "salary_period": "year",
+    "salary_text": "$68,000 to $117,700 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
@@ -173196,6 +173237,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/TN---Nashville/Inside-Property-Adjuster---Nashville--TN--Hybrid-_R27713": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.231787+00:00",
+    "external_id": "/job/TN---Nashville/Inside-Property-Adjuster---Nashville--TN--Hybrid-_R27713",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/TN---Nashville/Legal-Administrative-Assistant--On-Site---Nashville--TN-_R34320-1": {
     "company": "Allstate",
     "enriched_at": "2026-09-03T16:36:16.259487+00:00",
@@ -173778,6 +173835,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/US---Remote/Bodily-Injury-Adjuster---Represented--Moderate-Complex--Remote--EST-_R37543": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240687+00:00",
+    "external_id": "/job/US---Remote/Bodily-Injury-Adjuster---Represented--Moderate-Complex--Remote--EST-_R37543",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/US---Remote/Bodily-Injury-Adjuster---Represented-Third-Party-Casualty--East-Coast----Remote_R35334": {
     "company": "Allstate",
@@ -175016,24 +175089,11 @@
   },
   "workday:Allstate:/job/US---Remote/Fullstack-Software-Engineer-Senior-Consultant-I_R36135-1": {
     "company": "Allstate",
-    "enriched_at": "2026-10-13T22:56:23.365321+00:00",
+    "enriched_at": "2026-12-06T20:32:27.222828+00:00",
     "external_id": "/job/US---Remote/Fullstack-Software-Engineer-Senior-Consultant-I_R36135-1",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "Python",
-      "Java",
-      "JavaScript",
-      "TypeScript",
-      "SQL",
-      "React",
-      "AWS",
-      "Azure",
-      "Docker",
-      "Kubernetes",
-      "PostgreSQL",
-      "machine learning"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -175041,7 +175101,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/US---Remote/Fusion-Product-Engineer-Senior-Consultant_R35940": {
     "company": "Allstate",
@@ -175718,6 +175778,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/US---Remote/Managing-Engineer--Web-Application-Firewall-and-Web-Edge-Protection--Remote--US-_R37767": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222720+00:00",
+    "external_id": "/job/US---Remote/Managing-Engineer--Web-Application-Firewall-and-Web-Edge-Protection--Remote--US-_R37767",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/US---Remote/Managing-Engineer_R35425-1": {
     "company": "Allstate",
@@ -176458,6 +176534,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/US---Remote/Senior-Claims-Consultant-Mass-Tort---Environmental_R37597-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240577+00:00",
+    "external_id": "/job/US---Remote/Senior-Claims-Consultant-Mass-Tort---Environmental_R37597-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/US---Remote/Senior-Consultant-I---Network-Security-Engineering_R36139-1": {
     "company": "Allstate",
     "enriched_at": "2026-10-28T22:47:18.276806+00:00",
@@ -176776,6 +176868,22 @@
     "company": "Allstate",
     "enriched_at": "2026-12-01T02:01:38.880428+00:00",
     "external_id": "/job/US---Remote/Senior-Security-Engineer---WAF---Web-Edge-Protection-Expert--Remote--US-_R37367",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Allstate:/job/US---Remote/Senior-Security-Engineer---WAF---Web-Edge-Protection-Expert--Remote--US-_R37768-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222661+00:00",
+    "external_id": "/job/US---Remote/Senior-Security-Engineer---WAF---Web-Edge-Protection-Expert--Remote--US-_R37768-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -177684,6 +177792,41 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Allstate:/job/USA---AZ-Remote/Unrepresented-Bodily-Injury-Adjuster---CST-MST-PST--Remote-_R36979": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240848+00:00",
+    "external_id": "/job/USA---AZ-Remote/Unrepresented-Bodily-Injury-Adjuster---CST-MST-PST--Remote-_R36979",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Allstate:/job/USA---CA-Remote/Auto-Technical-Adjuster---Tow---Storage---CA_R37592": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240976+00:00",
+    "external_id": "/job/USA---CA-Remote/Auto-Technical-Adjuster---Tow---Storage---CA_R37592",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 37.5,
+    "salary_min": 26.49,
+    "salary_period": "hour",
+    "salary_text": "$26.49 - $37.50/hourly",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/USA---CA-Remote/Bodily-Injury-Adjuster---Represented-Litigation--Complex-Severe---CA--NW---SW-States--Remote-_R35767": {
     "company": "Allstate",
     "enriched_at": "2026-10-02T22:24:36.498376+00:00",
@@ -177893,6 +178036,25 @@
     "keywords": [
       "sales",
       "CRM",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Allstate:/job/USA---CA-Remote/Virtual-Auto-Total-loss-Estimator_R36928": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.248627+00:00",
+    "external_id": "/job/USA---CA-Remote/Virtual-Auto-Total-loss-Estimator_R36928",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
       "compliance",
       "contracts"
     ],
@@ -178694,14 +178856,11 @@
   },
   "workday:Allstate:/job/USA---IL-Remote/Business-Architect-Expert_R36742": {
     "company": "Allstate",
-    "enriched_at": "2026-11-05T20:09:36.721995+00:00",
+    "enriched_at": "2026-12-06T20:32:27.240928+00:00",
     "external_id": "/job/USA---IL-Remote/Business-Architect-Expert_R36742",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "compliance",
-      "contracts"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -178709,7 +178868,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/USA---IL-Remote/Business-Architect-Lead-Consultant_R36111-1": {
     "company": "Allstate",
@@ -179325,6 +179484,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---IL-Remote/Large-Loss-Property-Adjuster---Field-Estimating---Chicago--IL_R37596": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240775+00:00",
+    "external_id": "/job/USA---IL-Remote/Large-Loss-Property-Adjuster---Field-Estimating---Chicago--IL_R37596",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/USA---IL-Remote/Lead-Consultant--Machine-Learning-Platform_R36661-1": {
     "company": "Allstate",
@@ -180783,6 +180958,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/USA---MI-Remote/Territory-Sales-Manager--Michigan-_R37564": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222781+00:00",
+    "external_id": "/job/USA---MI-Remote/Territory-Sales-Manager--Michigan-_R37564",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/USA---MN-Remote/Territory-Sales-Manager--Minnesota-_R33766": {
     "company": "Allstate",
     "enriched_at": "2026-10-09T22:47:11.092360+00:00",
@@ -181073,6 +181266,25 @@
     "h1b_status": "unknown",
     "keywords": [
       "audit",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Allstate:/job/USA---NJ-Remote/Inside-Auto-NG-Consultant-I_R36888-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.254734+00:00",
+    "external_id": "/job/USA---NJ-Remote/Inside-Auto-NG-Consultant-I_R36888-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
       "compliance",
       "contracts"
     ],
@@ -182096,6 +182308,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---SC-Remote/Field-Auto-Claims-Adjuster---Fort-Mill--SC_R37240": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.240626+00:00",
+    "external_id": "/job/USA---SC-Remote/Field-Auto-Claims-Adjuster---Fort-Mill--SC_R37240",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/USA---SC-Remote/Learning---Development-Senior-Consultant-I_R34409-1": {
     "company": "Allstate",
@@ -183356,6 +183584,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/USA---VA-Remote/Early-Career-Trial-Attorney---Richmond--VA--Remote-_R37233-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222498+00:00",
+    "external_id": "/job/USA---VA-Remote/Early-Career-Trial-Attorney---Richmond--VA--Remote-_R37233-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/USA---VA-Remote/Field-Auto-Adjuster---Springfield--VA_R34355-1": {
     "company": "Allstate",
     "enriched_at": "2026-08-27T22:27:27.599519+00:00",
@@ -183759,6 +184003,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/VA---Richmond/Property-Adjuster---Field-Estimating---Richmond--VA_R37636": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-06T20:32:27.222612+00:00",
+    "external_id": "/job/VA---Richmond/Property-Adjuster---Field-Estimating---Richmond--VA_R37636",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/Virginia-B2614-Ngr/Direct-Sales-Agent-Specialist--2614-_R34446": {
     "company": "Allstate",
@@ -193551,17 +193811,12 @@
   },
   "workday:Applied Materials:/job/AustinTX/Supply-Chain-Project-Manager--B4-_R2633186": {
     "company": "Applied Materials",
-    "enriched_at": "2026-11-27T08:31:36.572328+00:00",
+    "enriched_at": "2026-12-06T20:33:41.051149+00:00",
     "external_id": "/job/AustinTX/Supply-Chain-Project-Manager--B4-_R2633186",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "analytics",
-      "Excel",
-      "risk management",
-      "supply chain",
-      "procurement",
-      "sales"
+      "supply chain"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -193574,17 +193829,11 @@
   },
   "workday:Applied Materials:/job/AustinTX/Sustaining-Engineer_R2611203": {
     "company": "Applied Materials",
-    "enriched_at": "2026-11-27T08:31:36.603339+00:00",
+    "enriched_at": "2026-12-06T20:33:41.061927+00:00",
     "external_id": "/job/AustinTX/Sustaining-Engineer_R2611203",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "mechanical engineering",
-      "CAD",
-      "SolidWorks",
-      "procurement",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -193633,7 +193882,7 @@
   },
   "workday:Applied Materials:/job/AustinTX/Test-Engineer-II_R2633152": {
     "company": "Applied Materials",
-    "enriched_at": "2026-11-27T08:31:36.582336+00:00",
+    "enriched_at": "2026-12-06T20:33:41.051265+00:00",
     "external_id": "/job/AustinTX/Test-Engineer-II_R2633152",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -195694,14 +195943,11 @@
   },
   "workday:Applied Materials:/job/Santa-ClaraCA/Customer-Engineer-III_R2615539": {
     "company": "Applied Materials",
-    "enriched_at": "2026-08-21T19:08:21.671016+00:00",
+    "enriched_at": "2026-12-06T20:33:41.062061+00:00",
     "external_id": "/job/Santa-ClaraCA/Customer-Engineer-III_R2615539",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -196623,7 +196869,7 @@
   },
   "workday:Applied Materials:/job/Santa-ClaraCA/HR-Partner_R2616579": {
     "company": "Applied Materials",
-    "enriched_at": "2026-11-27T08:31:36.588750+00:00",
+    "enriched_at": "2026-12-06T20:33:41.056520+00:00",
     "external_id": "/job/Santa-ClaraCA/HR-Partner_R2616579",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -196746,19 +196992,11 @@
   },
   "workday:Applied Materials:/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565": {
     "company": "Applied Materials",
-    "enriched_at": "2026-11-27T08:31:36.595318+00:00",
+    "enriched_at": "2026-12-06T20:33:41.061885+00:00",
     "external_id": "/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "risk management",
-      "sales",
-      "human resources",
-      "recruiting",
-      "talent acquisition",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -196864,6 +197102,22 @@
       "sales",
       "contracts"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Manager--Mechanical-Engineer_R2625580": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-06T20:33:41.062010+00:00",
+    "external_id": "/job/Santa-ClaraCA/Manager--Mechanical-Engineer_R2625580",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -254770,6 +255024,32 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "rience developing user-centric reusable data products At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-06T20:30:07.657938+00:00",
+    "external_id": "/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "Java",
+      "SQL",
+      "AWS",
+      "Azure",
+      "machine learning",
+      "analytics",
+      "recruiting",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Capital One:/job/McLean-VA/Data-Engineer-5_R1001640-1": {
     "company": "Capital One",
@@ -336789,6 +337069,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
   },
+  "workday:Chevron:/job/Carlsbad-New-Mexico-United-States-of-America/Field-Specialist-A_R000075334": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445184+00:00",
+    "external_id": "/job/Carlsbad-New-Mexico-United-States-of-America/Field-Specialist-A_R000075334",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Chevron:/job/Carlsbad-New-Mexico-United-States-of-America/Field-Specialist_R000074616": {
     "company": "Chevron",
     "enriched_at": "2026-11-12T15:19:06.957342+00:00",
@@ -336842,6 +337138,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+  },
+  "workday:Chevron:/job/Carlsbad-New-Mexico-United-States-of-America/Production-Specialist--Subsurface_R000074742-1": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445211+00:00",
+    "external_id": "/job/Carlsbad-New-Mexico-United-States-of-America/Production-Specialist--Subsurface_R000074742-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Danville-Illinois-United-States-of-America/Biodiesel-Operator--Loader_R000074192": {
     "company": "Chevron",
@@ -337043,6 +337355,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+  },
+  "workday:Chevron:/job/Greeley-Colorado-United-States-of-America/Drill-Site-Representative_R000074855": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445107+00:00",
+    "external_id": "/job/Greeley-Colorado-United-States-of-America/Drill-Site-Representative_R000074855",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Greeley-Colorado-United-States-of-America/Field-Specialist--Nights_R000073497": {
     "company": "Chevron",
@@ -337307,10 +337635,10 @@
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Aero-Gas-Turbine-Maintenance-Engineer_R000074284": {
     "company": "Chevron",
-    "enriched_at": "2026-11-03T01:01:52.754977+00:00",
+    "enriched_at": "2026-12-06T20:31:11.457992+00:00",
     "external_id": "/job/Houston-Texas-United-States-of-America/Aero-Gas-Turbine-Maintenance-Engineer_R000074284",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
+    "h1b_status": "unknown",
     "keywords": [],
     "salary_currency": "",
     "salary_max": null,
@@ -337319,7 +337647,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Business-Analyst---Shale---Tight_R000074366": {
     "company": "Chevron",
@@ -337722,6 +338050,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
   },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Export-Compliance-Team-Lead_R000075246": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.457843+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Export-Compliance-Team-Lead_R000075246",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Finance-Digital-Productivity_R000070388": {
     "company": "Chevron",
     "enriched_at": "2026-08-22T01:55:12.255397+00:00",
@@ -337741,6 +338087,38 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time\u2011limited Visa status for this position."
+  },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Forward-Deployed-Engineer---Supply---Trading---Team-Lead_R000075322": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.457792+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Forward-Deployed-Engineer---Supply---Trading---Team-Lead_R000075322",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Forward-Deployed-Engineer---Supply---Trading_R000075238": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445141+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Forward-Deployed-Engineer---Supply---Trading_R000075238",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Gasoline-Blending-Scheduler_R000074412-1": {
     "company": "Chevron",
@@ -338146,6 +338524,29 @@
     "source_updated_at": "",
     "sponsorship_evidence": "tions: Expatriate assignments will not be considered Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position U."
   },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Optimization-Engineer_R000075061": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445245+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Optimization-Engineer_R000075061",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "SQL",
+      "Azure",
+      "data science",
+      "supply chain",
+      "logistics"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+  },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Power-Compliance-Representative_R000072587": {
     "company": "Chevron",
     "enriched_at": "2026-08-14T22:55:01.835337+00:00",
@@ -338258,6 +338659,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position U."
+  },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Products-Commercial-Analyst_R000075398": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.444939+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Products-Commercial-Analyst_R000075398",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Project-Coordinator_R000072678": {
     "company": "Chevron",
@@ -338520,6 +338937,22 @@
       "accounting",
       "supply chain"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Chevron:/job/Houston-Texas-United-States-of-America/Senior-Business-Performance---Finance-Analyst_R000075208": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.457938+00:00",
+    "external_id": "/job/Houston-Texas-United-States-of-America/Senior-Business-Performance---Finance-Analyst_R000075208",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -338950,14 +339383,12 @@
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Tax-Counsel---Senior-Tax-Counsel_R000074860": {
     "company": "Chevron",
-    "enriched_at": "2026-11-12T00:45:48.271444+00:00",
+    "enriched_at": "2026-12-06T20:31:11.458140+00:00",
     "external_id": "/job/Houston-Texas-United-States-of-America/Tax-Counsel---Senior-Tax-Counsel_R000074860",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
+    "h1b_status": "unknown",
     "keywords": [
-      "accounting",
-      "tax",
-      "legal"
+      "tax"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -338966,7 +339397,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Houston-Texas-United-States-of-America/Tax-Counsel--Compensation-and-Benefits_R000072910": {
     "company": "Chevron",
@@ -339125,10 +339556,10 @@
   },
   "workday:Chevron:/job/Mason-City-Iowa-United-States-of-America/Biodiesel-Operator--Nights_R000073207": {
     "company": "Chevron",
-    "enriched_at": "2026-09-26T05:00:03.109451+00:00",
+    "enriched_at": "2026-12-06T20:31:11.457884+00:00",
     "external_id": "/job/Mason-City-Iowa-United-States-of-America/Biodiesel-Operator--Nights_R000073207",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
+    "h1b_status": "unknown",
     "keywords": [],
     "salary_currency": "",
     "salary_max": null,
@@ -339137,7 +339568,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Mentor-Minnesota-United-States-of-America/Team-Lead--Mentor-Site_R000072453": {
     "company": "Chevron",
@@ -339255,6 +339686,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
   },
+  "workday:Chevron:/job/Midland-Texas-United-States-of-America/Specialist--Air---TX_R000075324": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.448815+00:00",
+    "external_id": "/job/Midland-Texas-United-States-of-America/Specialist--Air---TX_R000075324",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Chevron:/job/Minot-North-Dakota-United-States-of-America/IOC-Specialist_R000072851-1": {
     "company": "Chevron",
     "enriched_at": "2026-08-25T13:14:07.114573+00:00",
@@ -339309,6 +339756,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+  },
+  "workday:Chevron:/job/Newton-Iowa-United-States-of-America/Biodiesel-Operator_R000075346": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.448845+00:00",
+    "external_id": "/job/Newton-Iowa-United-States-of-America/Biodiesel-Operator_R000075346",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Chevron:/job/Newton-Iowa-United-States-of-America/Maintenance-Technician_R000073914": {
     "company": "Chevron",
@@ -339371,6 +339834,22 @@
     "keywords": [
       "Excel"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Chevron:/job/Orla-Texas-United-States-of-America/E-I-Specialist-A_R000075028": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.458099+00:00",
+    "external_id": "/job/Orla-Texas-United-States-of-America/E-I-Specialist-A_R000075028",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -340001,6 +340480,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
   },
+  "workday:Chevron:/job/Seattle-Washington-United-States-of-America/Retail-Business-Consultant_R000075182": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.454745+00:00",
+    "external_id": "/job/Seattle-Washington-United-States-of-America/Retail-Business-Consultant_R000075182",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "accounting",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Chevron regrets that it is unable to sponsor employment Visas or consider individuals on time-limited Visa status for this position."
+  },
   "workday:Chevron:/job/Seneca-Illinois-United-States-of-America/Biodiesel-Operator--Loader_R000072442": {
     "company": "Chevron",
     "enriched_at": "2026-11-13T19:45:26.073639+00:00",
@@ -340037,6 +340536,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Chevron:/job/Seneca-Illinois-United-States-of-America/Biodiesel-Operator_R000075415": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.445055+00:00",
+    "external_id": "/job/Seneca-Illinois-United-States-of-America/Biodiesel-Operator_R000075415",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Chevron:/job/Seneca-Illinois-United-States-of-America/Mechanical-Technician_R000071942": {
     "company": "Chevron",
     "enriched_at": "2026-10-29T22:48:26.038216+00:00",
@@ -340064,6 +340579,22 @@
     "keywords": [
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Chevron:/job/Sugar-Land-Texas-United-States-of-America/Airplane-Pilot_R000074749": {
+    "company": "Chevron",
+    "enriched_at": "2026-12-06T20:31:11.458050+00:00",
+    "external_id": "/job/Sugar-Land-Texas-United-States-of-America/Airplane-Pilot_R000074749",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -340692,6 +341223,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Bloomfield-CT/Executive-Assistant---Vice-President--Marketing-and-Communications_26013970": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.722611+00:00",
+    "external_id": "/job/Bloomfield-CT/Executive-Assistant---Vice-President--Marketing-and-Communications_26013970",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "logistics",
+      "procurement",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Bloomfield-CT/Executive-Assistant-to-ELT-Chief-of-Staff--Hybrid-_26011938": {
     "company": "Cigna Group",
     "enriched_at": "2026-09-30T22:19:20.160026+00:00",
@@ -341075,6 +341628,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Bloomfield-CT/Senior-Integrated-Producer--Internal-Marketing-Agency_26014840": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.683248+00:00",
+    "external_id": "/job/Bloomfield-CT/Senior-Integrated-Producer--Internal-Marketing-Agency_26014840",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Bloomfield-CT/Senior-Principal--Enterprise-Identity---Access-Management-Architect_26011671": {
     "company": "Cigna Group",
     "enriched_at": "2026-10-07T06:02:43.782992+00:00",
@@ -341351,6 +341920,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Bloomington-MN/Software-Engineering-Advisor--Hybrid_26014853": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761135+00:00",
+    "external_id": "/job/Bloomington-MN/Software-Engineering-Advisor--Hybrid_26014853",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Boston-MA/Specialty-Infusion-Field-Nurse--Per-Diem---Accredo---Boston--MA_26010118": {
     "company": "Cigna Group",
     "enriched_at": "2026-08-18T13:10:28.467099+00:00",
@@ -341586,6 +342171,22 @@
       "sales",
       "contracts"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/Charlotte-NC/Software-Engineering-Senior-Advisor--Hybrid_26014852": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761172+00:00",
+    "external_id": "/job/Charlotte-NC/Software-Engineering-Senior-Advisor--Hybrid_26014852",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -342661,6 +343262,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/FL-Longwood-AHHI-556-Florida-Central-Pkwy/Home-Infusion-Nurse---CarepathRX---Orlando--FL_26014879": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.683204+00:00",
+    "external_id": "/job/FL-Longwood-AHHI-556-Florida-Central-Pkwy/Home-Infusion-Nurse---CarepathRX---Orlando--FL_26014879",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/FL-Longwood-AHHI-556-Florida-Central-Pkwy/Medical-Equipment-Delivery-Driver-and-Service-Technician-Onsite_26007664": {
     "company": "Cigna Group",
     "enriched_at": "2026-10-14T21:43:52.378917+00:00",
@@ -343457,6 +344074,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Honolulu-HI/Customer-Service-Associate-Representative---Accredo---Hybrid_26012850-1": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.695273+00:00",
+    "external_id": "/job/Honolulu-HI/Customer-Service-Associate-Representative---Accredo---Hybrid_26012850-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Honolulu-HI/Customer-Service-Associate-Representative---Accredo--Hybrid_26011564": {
     "company": "Cigna Group",
     "enriched_at": "2026-09-22T17:01:14.064364+00:00",
@@ -344209,6 +344844,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/MA-Newburyport-374-Merrimac-St/Pharmacy-Processing-Technician---Freedom-Fertility---Hybrid---Newburyport--MA_26014572": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.689164+00:00",
+    "external_id": "/job/MA-Newburyport-374-Merrimac-St/Pharmacy-Processing-Technician---Freedom-Fertility---Hybrid---Newburyport--MA_26014572",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/MA-Newburyport-374-Merrimac-St/Pharmacy-Processing-Technician---Freedom-Fertility---Hybrid_26013268": {
     "company": "Cigna Group",
     "enriched_at": "2026-11-07T06:00:32.145804+00:00",
@@ -344262,7 +344913,7 @@
   },
   "workday:Cigna Group:/job/MN-Bloomington-6625-West-78th-St-STE-100/Account-Manager--Dedicated-Client-Technology-Governance---Delivery---Express-Scripts---Hybrid_26013909": {
     "company": "Cigna Group",
-    "enriched_at": "2026-11-20T07:13:48.962662+00:00",
+    "enriched_at": "2026-12-06T20:30:58.675113+00:00",
     "external_id": "/job/MN-Bloomington-6625-West-78th-St-STE-100/Account-Manager--Dedicated-Client-Technology-Governance---Delivery---Express-Scripts---Hybrid_26013909",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -344338,6 +344989,22 @@
     "company": "Cigna Group",
     "enriched_at": "2026-09-11T21:01:01.061483+00:00",
     "external_id": "/job/MO-St-Louis-One-Express-Way/Sr-Account-Manager--Health-Plans---Express-Scripts---Hybrid_26011382-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/Madison-WI/Home-Infusion-Nurse---Accredo---Madison--WI_26014870": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761028+00:00",
+    "external_id": "/job/Madison-WI/Home-Infusion-Nurse---Accredo---Madison--WI_26014870",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -346102,6 +346769,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Orlando-FL/Pharmacy-Technician---Accredo----Orlando--FL---Overnight-Shift_26014577": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.674939+00:00",
+    "external_id": "/job/Orlando-FL/Pharmacy-Technician---Accredo----Orlando--FL---Overnight-Shift_26014577",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Orlando-FL/Pharmacy-Technician---Accredo---Orlando--FL_26008309": {
     "company": "Cigna Group",
     "enriched_at": "2026-09-17T21:25:31.611458+00:00",
@@ -346141,6 +346824,24 @@
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/Orlando-FL/Software-Engineering-Senior-Advisor--Hybrid_26014847-1": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.754202+00:00",
+    "external_id": "/job/Orlando-FL/Software-Engineering-Senior-Advisor--Hybrid_26014847-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "SQL"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -346517,6 +347218,22 @@
       "React",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/Raleigh-NC/Actuary--Actuarial-Lead-Analyst--Hybrid_26014850": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761211+00:00",
+    "external_id": "/job/Raleigh-NC/Actuary--Actuarial-Lead-Analyst--Hybrid_26014850",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -348093,6 +348810,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Tempe-AZ/Per-Diem-Staff-Pharmacist-Accredo---Tempe--AZ_26014693": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761251+00:00",
+    "external_id": "/job/Tempe-AZ/Per-Diem-Staff-Pharmacist-Accredo---Tempe--AZ_26014693",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Tempe-AZ/Pharmacy-Operation-Rep---Accredo_26013350": {
     "company": "Cigna Group",
     "enriched_at": "2026-10-28T05:45:23.349540+00:00",
@@ -348195,7 +348928,7 @@
   },
   "workday:Cigna Group:/job/Tempe-AZ/Pharmacy-Production-Clerk---Accredo---Onsite_26011526": {
     "company": "Cigna Group",
-    "enriched_at": "2026-10-20T04:52:44.593148+00:00",
+    "enriched_at": "2026-12-06T20:30:58.750252+00:00",
     "external_id": "/job/Tempe-AZ/Pharmacy-Production-Clerk---Accredo---Onsite_26011526",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -348307,10 +349040,44 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/Tempe-AZ/Pharmacy-Technician---Express-Scripts---Tempe--AZ_26013842-1": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.707285+00:00",
+    "external_id": "/job/Tempe-AZ/Pharmacy-Technician---Express-Scripts---Tempe--AZ_26013842-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/Tempe-AZ/Pharmacy-Technician---Returns---Express-Scripts---Tempe--AZ_26013093": {
     "company": "Cigna Group",
     "enriched_at": "2026-11-05T06:49:46.404671+00:00",
     "external_id": "/job/Tempe-AZ/Pharmacy-Technician---Returns---Express-Scripts---Tempe--AZ_26013093",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/Tempe-AZ/Pharmacy-Technician---Returns---Express-Scripts---Tempe--AZ_26014025": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.699941+00:00",
+    "external_id": "/job/Tempe-AZ/Pharmacy-Technician---Returns---Express-Scripts---Tempe--AZ_26014025",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -350357,7 +351124,7 @@
   },
   "workday:Cigna Group:/job/United-States-Work-at-Home/Data-Measurement---Reporting-Analyst---Express-Scripts---Remote_26011848": {
     "company": "Cigna Group",
-    "enriched_at": "2026-10-13T00:42:47.655749+00:00",
+    "enriched_at": "2026-12-06T20:30:58.683296+00:00",
     "external_id": "/job/United-States-Work-at-Home/Data-Measurement---Reporting-Analyst---Express-Scripts---Remote_26011848",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -350767,6 +351534,22 @@
     "company": "Cigna Group",
     "enriched_at": "2026-09-03T21:05:39.651487+00:00",
     "external_id": "/job/United-States-Work-at-Home/Employee-Experience-Technical-Program-Lead--Senior-Advisor_26010852",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/United-States-Work-at-Home/Encore-Clarity-Support_26014476-1": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.683124+00:00",
+    "external_id": "/job/United-States-Work-at-Home/Encore-Clarity-Support_26014476-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -352676,6 +353459,42 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Cigna Group:/job/United-States-Work-at-Home/Product-Management-Senior-Advisor_26014689": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.713179+00:00",
+    "external_id": "/job/United-States-Work-at-Home/Product-Management-Senior-Advisor_26014689",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/United-States-Work-at-Home/Product-Management-Senior-Advisor_26014699": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.683167+00:00",
+    "external_id": "/job/United-States-Work-at-Home/Product-Management-Senior-Advisor_26014699",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/United-States-Work-at-Home/Product-Management-Senior-Manager---Express-Scripts---Remote_26011567-1": {
     "company": "Cigna Group",
     "enriched_at": "2026-10-23T21:27:08.362065+00:00",
@@ -353025,6 +353844,22 @@
       "audit",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Cigna Group:/job/United-States-Work-at-Home/RN--LSW--or-Pharm-D-Health-Services-Senior-Manager--Remote_26014129": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.761076+00:00",
+    "external_id": "/job/United-States-Work-at-Home/RN--LSW--or-Pharm-D-Health-Services-Senior-Manager--Remote_26014129",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -353390,7 +354225,7 @@
   },
   "workday:Cigna Group:/job/United-States-Work-at-Home/Senior-Director--Data---Digital-Product-Architecture_26010794": {
     "company": "Cigna Group",
-    "enriched_at": "2026-10-07T06:02:43.744167+00:00",
+    "enriched_at": "2026-12-06T20:30:58.742292+00:00",
     "external_id": "/job/United-States-Work-at-Home/Senior-Director--Data---Digital-Product-Architecture_26010794",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -354618,6 +355453,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Candidates must be authorized to work in the United States without current or future sponsorship."
   },
+  "workday:Cigna Group:/job/West-Palm-Beach-FL/Onsite-Nurse-Practitioner--30-hours--West-Palm-Beach--FL_26014884": {
+    "company": "Cigna Group",
+    "enriched_at": "2026-12-06T20:30:58.731228+00:00",
+    "external_id": "/job/West-Palm-Beach-FL/Onsite-Nurse-Practitioner--30-hours--West-Palm-Beach--FL_26014884",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Cigna Group:/job/West-Palm-Beach-FL/Specialty-Infusion-Field-Nurse---Accredo---West-Palm-Beach--FL_26010533": {
     "company": "Cigna Group",
     "enriched_at": "2026-08-25T07:10:57.602065+00:00",
@@ -354636,7 +355487,7 @@
   },
   "workday:Cigna Group:/job/Whitestown-IN/Automation-Engineer-Sr-Analyst--Electrical-Mechanical-Technician----Express-Scripts---Onsite_26013822": {
     "company": "Cigna Group",
-    "enriched_at": "2026-11-12T23:41:24.803338+00:00",
+    "enriched_at": "2026-12-06T20:30:58.736110+00:00",
     "external_id": "/job/Whitestown-IN/Automation-Engineer-Sr-Analyst--Electrical-Mechanical-Technician----Express-Scripts---Onsite_26013822",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -425468,7 +426319,7 @@
   },
   "workday:HP:/job/All-Cities-California-United-States-of-America/Enterprise-Account-Manager--HP-Additive-Manufacturing_3170591-1": {
     "company": "HP",
-    "enriched_at": "2026-11-09T22:23:36.589459+00:00",
+    "enriched_at": "2026-12-06T20:30:21.741883+00:00",
     "external_id": "/job/All-Cities-California-United-States-of-America/Enterprise-Account-Manager--HP-Additive-Manufacturing_3170591-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -426057,6 +426908,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:HP:/job/All-Cities-Illinois-United-States-of-America/Field-Technical-Support_3170505-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.728229+00:00",
+    "external_id": "/job/All-Cities-Illinois-United-States-of-America/Field-Technical-Support_3170505-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "electrical engineering",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:HP:/job/All-Cities-Illinois-United-States-of-America/North-America-Channel-Manager---HP-SitePrint_3166692-1": {
     "company": "HP",
     "enriched_at": "2026-08-20T19:02:10.800334+00:00",
@@ -426458,6 +427328,25 @@
     "salary_min": 24.0,
     "salary_period": "hour",
     "salary_text": "$24 to $32 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:HP:/job/All-Cities-Michigan-United-States-of-America/PWP-Field-Service-Tech_3170685-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.694694+00:00",
+    "external_id": "/job/All-Cities-Michigan-United-States-of-America/PWP-Field-Service-Tech_3170685-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "electrical engineering",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -427494,6 +428383,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:HP:/job/Alpharetta-Georgia-United-States-of-America/Operational-Account-Management_3168573-2": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.689567+00:00",
+    "external_id": "/job/Alpharetta-Georgia-United-States-of-America/Operational-Account-Management_3168573-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain",
+      "sales",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:HP:/job/Alpharetta-Georgia-United-States-of-America/Service-Client-Manager_3168163-1": {
     "company": "HP",
     "enriched_at": "2026-09-16T16:56:56.348429+00:00",
@@ -427745,7 +428654,7 @@
   },
   "workday:HP:/job/Austin-Texas-United-States-of-America/Principal-Data-Scientist_3169772": {
     "company": "HP",
-    "enriched_at": "2026-10-21T21:44:28.437557+00:00",
+    "enriched_at": "2026-12-06T20:30:21.684395+00:00",
     "external_id": "/job/Austin-Texas-United-States-of-America/Principal-Data-Scientist_3169772",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -428140,6 +429049,25 @@
     "salary_min": 45.0,
     "salary_period": "hour",
     "salary_text": "$45to $52 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:HP:/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.670234+00:00",
+    "external_id": "/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "mechanical engineering"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 52.0,
+    "salary_min": 45.0,
+    "salary_period": "hour",
+    "salary_text": "$45 to $52 per hour",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -428673,6 +429601,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:HP:/job/Corvallis-Oregon-United-States-of-America/Process-Engineer--MEMS-Manufacturing_3171830-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.677342+00:00",
+    "external_id": "/job/Corvallis-Oregon-United-States-of-America/Process-Engineer--MEMS-Manufacturing_3171830-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "mechanical engineering",
+      "electrical engineering"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:HP:/job/Corvallis-Oregon-United-States-of-America/Production---New-Product-Introduction-Planner_3166915-1": {
     "company": "HP",
     "enriched_at": "2026-09-09T20:58:20.953554+00:00",
@@ -428767,7 +429714,7 @@
   },
   "workday:HP:/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1": {
     "company": "HP",
-    "enriched_at": "2026-11-12T23:40:17.375504+00:00",
+    "enriched_at": "2026-12-06T20:30:21.714863+00:00",
     "external_id": "/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -430152,6 +431099,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:HP:/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Account-Executive--iAE-_JET0273-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.710119+00:00",
+    "external_id": "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Account-Executive--iAE-_JET0273-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:HP:/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Account-Executive_3167367-2": {
     "company": "HP",
     "enriched_at": "2026-10-16T16:40:54.084957+00:00",
@@ -430392,6 +431357,24 @@
     "company": "HP",
     "enriched_at": "2026-11-14T22:24:36.365466+00:00",
     "external_id": "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Rep--ISR-_3171072-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:HP:/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Rep--ISR-_JET0108-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.746982+00:00",
+    "external_id": "/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Rep--ISR-_JET0108-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -432748,6 +433731,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:HP:/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1": {
+    "company": "HP",
+    "enriched_at": "2026-12-06T20:30:21.700347+00:00",
+    "external_id": "/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "machine learning",
+      "electrical engineering"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 35.0,
+    "salary_min": 29.0,
+    "salary_period": "hour",
+    "salary_text": "$29 to $35 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:HP:/job/Spring-Texas-United-States-of-America/Platform-Firmware-Architect_3167953-1": {
     "company": "HP",
     "enriched_at": "2026-10-29T22:46:54.021536+00:00",
@@ -433002,7 +434005,7 @@
   },
   "workday:HP:/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1": {
     "company": "HP",
-    "enriched_at": "2026-09-12T04:35:11.087427+00:00",
+    "enriched_at": "2026-12-06T20:30:21.733617+00:00",
     "external_id": "/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -434017,7 +435020,7 @@
   },
   "workday:HP:/job/Vancouver-Washington-United-States-of-America/Customer-Lifecycle-Manager_3168677-1": {
     "company": "HP",
-    "enriched_at": "2026-09-30T22:17:37.590568+00:00",
+    "enriched_at": "2026-12-06T20:30:21.722638+00:00",
     "external_id": "/job/Vancouver-Washington-United-States-of-America/Customer-Lifecycle-Manager_3168677-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -623095,6 +624098,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/AV-Events-Production-Specialist_2605348": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.741214+00:00",
+    "external_id": "/job/Santa-Clara-CA/AV-Events-Production-Specialist_2605348",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/AVP--Optics-Business-Planning_2604741": {
     "company": "Marvell Technology",
     "enriched_at": "2026-10-03T05:29:56.134153+00:00",
@@ -623375,6 +624394,22 @@
     "keywords": [
       "mechanical engineering"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Corporate-Philanthropy-Intern--Bachelor-s---Summer-2027_2605558-1": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705791+00:00",
+    "external_id": "/job/Santa-Clara-CA/Corporate-Philanthropy-Intern--Bachelor-s---Summer-2027_2605558-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -623847,6 +624882,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Executive-Assistant_2605575": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705764+00:00",
+    "external_id": "/job/Santa-Clara-CA/Executive-Assistant_2605575",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Executive-Travel-Manager_2604808-1": {
     "company": "Marvell Technology",
     "enriched_at": "2026-09-17T05:04:18.334785+00:00",
@@ -623930,7 +624981,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Firmware-Engineer_2604966": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-15T17:17:48.103522+00:00",
+    "enriched_at": "2026-12-06T20:33:55.706142+00:00",
     "external_id": "/job/Santa-Clara-CA/Firmware-Engineer_2604966",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -623938,6 +624989,22 @@
       "Python",
       "electrical engineering"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705897+00:00",
+    "external_id": "/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -623968,15 +625035,11 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-04T20:01:11.847557+00:00",
+    "enriched_at": "2026-12-06T20:33:55.706113+00:00",
     "external_id": "/job/Santa-Clara-CA/Hardware-Design-Engineer_2604968",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "electrical engineering",
-      "procurement",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624155,7 +625218,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-29T22:55:03.983118+00:00",
+    "enriched_at": "2026-12-06T20:33:55.732749+00:00",
     "external_id": "/job/Santa-Clara-CA/Network-Engineer-AI-Fabrics-Architect--AI-Solutions-Lab_2604957",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -624173,7 +625236,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-29T22:55:03.974999+00:00",
+    "enriched_at": "2026-12-06T20:33:55.748271+00:00",
     "external_id": "/job/Santa-Clara-CA/Network-Site-Reliability-Engineer--AI-Solutions-Lab_2604942",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -624229,14 +625292,11 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-15T17:17:48.125113+00:00",
+    "enriched_at": "2026-12-06T20:33:55.706020+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal--System-Diagnostics-Engineer_2604971",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "electrical engineering"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624382,14 +625442,11 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-15T17:17:48.114251+00:00",
+    "enriched_at": "2026-12-06T20:33:55.712614+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal-Engineer--Photonics-System-Engineering_2604965-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "electrical engineering"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624401,7 +625458,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer--Power-Integrity_2604962": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-04T20:01:11.806916+00:00",
+    "enriched_at": "2026-12-06T20:33:55.712661+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal-Engineer--Power-Integrity_2604962",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -624420,7 +625477,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer--Signal-Integrity_2604961": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-04T20:01:11.860529+00:00",
+    "enriched_at": "2026-12-06T20:33:55.719125+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal-Engineer--Signal-Integrity_2604961",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -624438,14 +625495,11 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer--System-Diagnostics_2604970-1": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-15T17:17:48.050087+00:00",
+    "enriched_at": "2026-12-06T20:33:55.706058+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal-Engineer--System-Diagnostics_2604970-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "electrical engineering"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624457,15 +625511,11 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Hardware-Design-Engineer_2604987": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-04T20:01:11.819864+00:00",
+    "enriched_at": "2026-12-06T20:33:55.705986+00:00",
     "external_id": "/job/Santa-Clara-CA/Principal-Hardware-Design-Engineer_2604987",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "electrical engineering",
-      "procurement",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624560,6 +625610,22 @@
       "electrical engineering",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705942+00:00",
+    "external_id": "/job/Santa-Clara-CA/Principal-Professional--Substrate-Supply-Planning_2605354",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624941,6 +626007,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/SOX---Audit-Support-PM_2605414": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705694+00:00",
+    "external_id": "/job/Santa-Clara-CA/SOX---Audit-Support-PM_2605414",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "audit"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Sales-Director---Hyperscale_2604711": {
     "company": "Marvell Technology",
     "enriched_at": "2026-10-07T23:18:59.655564+00:00",
@@ -625098,6 +626182,22 @@
     "keywords": [
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Director-Product-Line-Management---Co-Packaged-Optics_2605473": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705642+00:00",
+    "external_id": "/job/Santa-Clara-CA/Senior-Director-Product-Line-Management---Co-Packaged-Optics_2605473",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -625312,14 +626412,27 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Principal-Switch-Architect_2604929": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-26T08:17:59.893013+00:00",
+    "enriched_at": "2026-12-06T20:33:55.705533+00:00",
     "external_id": "/job/Santa-Clara-CA/Senior-Principal-Switch-Architect_2604929",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "electrical engineering"
-    ],
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Staff-Applications-Engineer_2605470": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705863+00:00",
+    "external_id": "/job/Santa-Clara-CA/Senior-Staff-Applications-Engineer_2605470",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -625934,6 +627047,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Sr-Staff-Professional--Supply-Planner_2604743": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-06T20:33:55.705728+00:00",
+    "external_id": "/job/Santa-Clara-CA/Sr-Staff-Professional--Supply-Planner_2604743",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Sr-Staff-Test-Engineer_2604749": {
     "company": "Marvell Technology",
     "enriched_at": "2026-09-22T17:12:50.334414+00:00",
@@ -626332,7 +627463,7 @@
   },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Systems-Performance-Engineer--AI-Solutions-Lab_2604958": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-10-29T22:55:03.991446+00:00",
+    "enriched_at": "2026-12-06T20:33:55.725574+00:00",
     "external_id": "/job/Santa-Clara-CA/Systems-Performance-Engineer--AI-Solutions-Lab_2604958",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -626657,7 +627788,7 @@
   },
   "workday:Marvell Technology:/job/US-CA---Santa-Clara/Manager--Trade-Shows_2605345": {
     "company": "Marvell Technology",
-    "enriched_at": "2026-11-26T08:17:59.984932+00:00",
+    "enriched_at": "2026-12-06T20:33:55.705837+00:00",
     "external_id": "/job/US-CA---Santa-Clara/Manager--Trade-Shows_2605345",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -681347,6 +682478,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/1-New-York-Plaza/Internal-Audit-Director----MSPBNA-Lending-and-Deposit-Products_PT-JR045120-1": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.749286+00:00",
+    "external_id": "/job/1-New-York-Plaza/Internal-Audit-Director----MSPBNA-Lending-and-Deposit-Products_PT-JR045120-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "audit",
+      "risk management",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/1-New-York-Plaza/VP---P4--Lead-Soft-Prod-Mgmt---RE---Job-Level---Vice-President_PT-JR045727": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-11-05T20:02:01.962657+00:00",
@@ -681371,16 +682522,20 @@
   },
   "workday:Morgan Stanley:/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527004+00:00",
+    "enriched_at": "2026-12-06T20:31:39.698836+00:00",
     "external_id": "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "audit",
+      "recruiting",
+      "talent acquisition"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 233000.0,
+    "salary_min": 233000.0,
+    "salary_period": "year",
+    "salary_text": "$233,000  per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -681455,7 +682610,7 @@
   },
   "workday:Morgan Stanley:/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.537003+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738768+00:00",
     "external_id": "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -681887,6 +683042,22 @@
       "tax",
       "recruiting"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Morgan Stanley:/job/Alpharetta-Georgia-United-States-of-America/NQDC-Administration--AVP_PT-JR043828-1": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767849+00:00",
+    "external_id": "/job/Alpharetta-Georgia-United-States-of-America/NQDC-Administration--AVP_PT-JR043828-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -682844,6 +684015,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/Baltimore-Maryland-United-States-of-America/Lead-Cybersecurity-Engineer--Vice-President---Baltimore--MD--Hybrid-_PT-JR046984": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767701+00:00",
+    "external_id": "/job/Baltimore-Maryland-United-States-of-America/Lead-Cybersecurity-Engineer--Vice-President---Baltimore--MD--Hybrid-_PT-JR046984",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Baltimore-Maryland-United-States-of-America/North-American-Security-Settlements--Analyst--Associate_PT-JR044931": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-11-12T00:46:02.742216+00:00",
@@ -683256,11 +684443,15 @@
   },
   "workday:Morgan Stanley:/job/Beavercreek-Ohio-United-States-of-America/Registered-Client-Relationship-Analyst_JR046409": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527292+00:00",
+    "enriched_at": "2026-12-06T20:31:39.714820+00:00",
     "external_id": "/job/Beavercreek-Ohio-United-States-of-America/Registered-Client-Relationship-Analyst_JR046409",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -683728,16 +684919,19 @@
   },
   "workday:Morgan Stanley:/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527175+00:00",
+    "enriched_at": "2026-12-06T20:31:39.703266+00:00",
     "external_id": "/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "recruiting",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 110000.0,
+    "salary_min": 110000.0,
+    "salary_period": "year",
+    "salary_text": "$110,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -683924,11 +685118,15 @@
   },
   "workday:Morgan Stanley:/job/Charleston-South-Carolina-United-States-of-America/Registered-Client-Service-Associate_JR045261": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527447+00:00",
+    "enriched_at": "2026-12-06T20:31:39.731658+00:00",
     "external_id": "/job/Charleston-South-Carolina-United-States-of-America/Registered-Client-Service-Associate_JR045261",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -684113,6 +685311,22 @@
     "salary_min": 155000.0,
     "salary_period": "year",
     "salary_text": "$155,000 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Morgan Stanley:/job/Chicago-Illinois-United-States-of-America/Private-Wealth-Management-Analyst_JR047380": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.768039+00:00",
+    "external_id": "/job/Chicago-Illinois-United-States-of-America/Private-Wealth-Management-Analyst_JR047380",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -685332,7 +686546,7 @@
   },
   "workday:Morgan Stanley:/job/Denver-Colorado-United-States-of-America/Client-Service-Associate_JR042543": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-09-18T04:45:53.125060+00:00",
+    "enriched_at": "2026-12-06T20:31:39.692938+00:00",
     "external_id": "/job/Denver-Colorado-United-States-of-America/Client-Service-Associate_JR042543",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -685610,16 +686824,20 @@
   },
   "workday:Morgan Stanley:/job/Garden-City-New-York-United-States-of-America/Client-Relationship-Analyst_JR036497-2": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.544254+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738886+00:00",
     "external_id": "/job/Garden-City-New-York-United-States-of-America/Client-Relationship-Analyst_JR036497-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 90000.0,
+    "salary_min": 90000.0,
+    "salary_period": "year",
+    "salary_text": "$90,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -685863,11 +687081,14 @@
   },
   "workday:Morgan Stanley:/job/Greenwood-Village-Colorado-United-States-of-America/Fiduciary-Consulting-Group---Institutional-Retirement-Consultant---Executive-Director_PT-JR047091": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-28T20:01:59.107297+00:00",
+    "enriched_at": "2026-12-06T20:31:39.761147+00:00",
     "external_id": "/job/Greenwood-Village-Colorado-United-States-of-America/Fiduciary-Consulting-Group---Institutional-Retirement-Consultant---Executive-Director_PT-JR047091",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "sales",
+      "recruiting"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -686306,11 +687527,15 @@
   },
   "workday:Morgan Stanley:/job/Kansas-City-Missouri-United-States-of-America/Client-Relationship-Analyst_JR046401-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527222+00:00",
+    "enriched_at": "2026-12-06T20:31:39.709943+00:00",
     "external_id": "/job/Kansas-City-Missouri-United-States-of-America/Client-Relationship-Analyst_JR046401-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -686943,7 +688168,7 @@
   },
   "workday:Morgan Stanley:/job/Mclean-Virginia-United-States-of-America/Registered-Client-Service-Associate_JR039163-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.536941+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738731+00:00",
     "external_id": "/job/Mclean-Virginia-United-States-of-America/Registered-Client-Service-Associate_JR039163-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -687102,7 +688327,7 @@
   },
   "workday:Morgan Stanley:/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.537076+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738824+00:00",
     "external_id": "/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -687200,16 +688425,20 @@
   },
   "workday:Morgan Stanley:/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527348+00:00",
+    "enriched_at": "2026-12-06T20:31:39.720888+00:00",
     "external_id": "/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 90000.0,
+    "salary_min": 90000.0,
+    "salary_period": "year",
+    "salary_text": "$90,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -687516,6 +688745,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/NY---2000-Westchester-Ave/Strategy---Analytics-Analyst--Assistant-Vice-President_PT-JR042094-1": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767652+00:00",
+    "external_id": "/job/NY---2000-Westchester-Ave/Strategy---Analytics-Analyst--Assistant-Vice-President_PT-JR042094-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Napa-California-United-States-of-America/Registered-Client-Service-Associate_JR045621": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-10-19T22:25:28.808445+00:00",
@@ -687749,21 +688996,18 @@
   },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Alternative-Investments-Sales-Desk-Associate_PT-JR045323-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527539+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738685+00:00",
     "external_id": "/job/New-York-New-York-United-States-of-America/Alternative-Investments-Sales-Desk-Associate_PT-JR045323-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "Excel",
-      "sales",
-      "CRM",
-      "recruiting"
+      "sales"
     ],
-    "salary_currency": "USD",
-    "salary_max": 115000.0,
-    "salary_min": 115000.0,
-    "salary_period": "year",
-    "salary_text": "$115,000 per year",
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -689830,6 +691074,31 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.753755+00:00",
+    "external_id": "/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "audit",
+      "recruiting",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 170000.0,
+    "salary_min": 170000.0,
+    "salary_period": "year",
+    "salary_text": "$170,000 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Full-Stack-Java-Developer_PT-JR045825": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-10-26T22:43:47.441676+00:00",
@@ -690463,20 +691732,16 @@
   },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/International-Registered-CSA_JR040613-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.537113+00:00",
+    "enriched_at": "2026-12-06T20:31:39.738855+00:00",
     "external_id": "/job/New-York-New-York-United-States-of-America/International-Registered-CSA_JR040613-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Excel",
-      "logistics",
-      "recruiting"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 90000.0,
-    "salary_min": 90000.0,
-    "salary_period": "year",
-    "salary_text": "$90,000 per year",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -691522,6 +692787,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Quants-Strats--Institutional-Securities----Job-Level---Associate_PT-JR047395": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.743924+00:00",
+    "external_id": "/job/New-York-New-York-United-States-of-America/Quants-Strats--Institutional-Securities----Job-Level---Associate_PT-JR047395",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "Java",
+      "analytics",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Rates-Trading-Product-Controller---Associate_PT-JR043340": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-09-04T16:25:18.190385+00:00",
@@ -691695,6 +692982,22 @@
     "salary_min": 200000.0,
     "salary_period": "year",
     "salary_text": "$200,000 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Research--Institutional-Securities----Job-Level---Vice-President---Life-Sciences-Tools---Diagnostics_PT-JR047444": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.743849+00:00",
+    "external_id": "/job/New-York-New-York-United-States-of-America/Research--Institutional-Securities----Job-Level---Vice-President---Life-Sciences-Tools---Diagnostics_PT-JR047444",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -693838,6 +695141,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/Purchase-New-York-United-States-of-America/Digital-Banking-Product-Manager---Assistant-Vice-President_PT-JR047100": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767911+00:00",
+    "external_id": "/job/Purchase-New-York-United-States-of-America/Digital-Banking-Product-Manager---Assistant-Vice-President_PT-JR047100",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Purchase-New-York-United-States-of-America/Digital-Banking-Product-Manager--Assistant-Vice-President_PT-JR042862": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-09-07T04:43:27.921369+00:00",
@@ -694275,6 +695594,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/Purchase-New-York-United-States-of-America/Product-Platforms-Product-Owner--Alternative-Investments----Assistant-Vice-President_PT-JR047102": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767961+00:00",
+    "external_id": "/job/Purchase-New-York-United-States-of-America/Product-Platforms-Product-Owner--Alternative-Investments----Assistant-Vice-President_PT-JR047102",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Purchase-New-York-United-States-of-America/Regional-AI-Specialist--Vice-President_JR043109": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-08-31T22:53:36.107917+00:00",
@@ -694514,24 +695849,18 @@
   },
   "workday:Morgan Stanley:/job/Purchase-New-York-United-States-of-America/Workplace-Analytics---Strategy--Executive-Director_PT-JR045865": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-10-22T21:39:22.213000+00:00",
+    "enriched_at": "2026-12-06T20:31:39.767762+00:00",
     "external_id": "/job/Purchase-New-York-United-States-of-America/Workplace-Analytics---Strategy--Executive-Director_PT-JR045865",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "Python",
-      "SQL",
-      "data science",
-      "analytics",
-      "sales",
-      "recruiting",
-      "contracts"
+      "analytics"
     ],
-    "salary_currency": "USD",
-    "salary_max": 250000.0,
-    "salary_min": 250000.0,
-    "salary_period": "year",
-    "salary_text": "$250,000 per year",
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -694740,6 +696069,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/Rochester-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047413": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767817+00:00",
+    "external_id": "/job/Rochester-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047413",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Rochester-New-York-United-States-of-America/Market-Administrator_JR046267-1": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-11-09T22:25:33.831282+00:00",
@@ -694779,6 +696124,22 @@
     "salary_min": 125000.0,
     "salary_period": "year",
     "salary_text": "$125,000\u00a0per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Morgan Stanley:/job/Sacramento-California-United-States-of-America/Registered-Client-Service-Associate_JR043814-1": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.767615+00:00",
+    "external_id": "/job/Sacramento-California-United-States-of-America/Registered-Client-Service-Associate_JR043814-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -696115,6 +697476,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Morgan Stanley:/job/Stillwater-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047318": {
+    "company": "Morgan Stanley",
+    "enriched_at": "2026-12-06T20:31:39.687130+00:00",
+    "external_id": "/job/Stillwater-Minnesota-United-States-of-America/Client-Relationship-Analyst_JR047318",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Morgan Stanley:/job/Sugar-Land-Texas-United-States-of-America/Registered-Client-Service-Associate_JR046471": {
     "company": "Morgan Stanley",
     "enriched_at": "2026-11-12T00:46:02.730990+00:00",
@@ -696845,11 +698226,15 @@
   },
   "workday:Morgan Stanley:/job/West-Des-Moines-Iowa-United-States-of-America/Wealth-Management-Associate_JR041929-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-11-27T08:30:23.527396+00:00",
+    "enriched_at": "2026-12-06T20:31:39.725618+00:00",
     "external_id": "/job/West-Des-Moines-Iowa-United-States-of-America/Wealth-Management-Associate_JR041929-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "Excel",
+      "recruiting",
+      "compliance"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -697953,6 +699338,22 @@
       "Rust",
       "recruiting"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:NVIDIA:/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524": {
+    "company": "NVIDIA",
+    "enriched_at": "2026-12-06T20:29:37.926688+00:00",
+    "external_id": "/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -699713,15 +701114,11 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Distinguished-Engineer---Data-Center-System-Software-Architect_JR1973423": {
     "company": "NVIDIA",
-    "enriched_at": "2026-10-21T04:44:36.661006+00:00",
+    "enriched_at": "2026-12-06T20:29:37.922074+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Distinguished-Engineer---Data-Center-System-Software-Architect_JR1973423",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "artificial intelligence",
-      "electrical engineering",
-      "recruiting"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -707553,6 +708950,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Developer-Relations-Manager--Physical-AI-Metropolis_JR2031078": {
+    "company": "NVIDIA",
+    "enriched_at": "2026-12-06T20:29:37.926730+00:00",
+    "external_id": "/job/US-CA-Santa-Clara/Senior-Developer-Relations-Manager--Physical-AI-Metropolis_JR2031078",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Developer-Relations-Manager--Retail-and-CPG---Physical-AI_JR2029105": {
     "company": "NVIDIA",
     "enriched_at": "2026-11-05T19:56:30.447294+00:00",
@@ -711239,19 +712652,11 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Release-Infrastructure-Architect_JR2028878": {
     "company": "NVIDIA",
-    "enriched_at": "2026-11-07T05:57:00.428155+00:00",
+    "enriched_at": "2026-12-06T20:29:37.921850+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Senior-Release-Infrastructure-Architect_JR2028878",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "TypeScript",
-      "React",
-      "Kubernetes",
-      "PostgreSQL",
-      "audit",
-      "recruiting"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -713455,14 +714860,11 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Software-Program-Manager---Datacenter-Compute-Server_JR1996363": {
     "company": "NVIDIA",
-    "enriched_at": "2026-11-15T06:28:15.329037+00:00",
+    "enriched_at": "2026-12-06T20:29:37.921979+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Senior-Software-Program-Manager---Datacenter-Compute-Server_JR1996363",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "electrical engineering",
-      "recruiting"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -714947,13 +716349,11 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Systems-Architect---Datacenter_JR2019127": {
     "company": "NVIDIA",
-    "enriched_at": "2026-11-16T06:25:48.003245+00:00",
+    "enriched_at": "2026-12-06T20:29:37.922035+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Senior-Systems-Architect---Datacenter_JR2019127",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "recruiting"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -714965,7 +716365,7 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Senior-Systems-Design-Engineer_JR2028130": {
     "company": "NVIDIA",
-    "enriched_at": "2026-10-15T21:22:02.774440+00:00",
+    "enriched_at": "2026-12-06T20:29:37.926778+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Senior-Systems-Design-Engineer_JR2028130",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -716461,7 +717861,7 @@
   },
   "workday:NVIDIA:/job/US-CA-Santa-Clara/Software-Engineering-Manager---GPU-Communications-Libraries_JR1980109": {
     "company": "NVIDIA",
-    "enriched_at": "2026-11-16T06:25:47.996707+00:00",
+    "enriched_at": "2026-12-06T20:29:37.922143+00:00",
     "external_id": "/job/US-CA-Santa-Clara/Software-Engineering-Manager---GPU-Communications-Libraries_JR1980109",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -930240,7 +931640,7 @@
   },
   "workday:Prudential Financial:/job/Dallas-TX-USA/PGIM-Real-Estate-Senior-Asset-Manager--Hybrid-_R-125455-2": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-28T20:02:28.724165+00:00",
+    "enriched_at": "2026-12-06T20:32:34.535386+00:00",
     "external_id": "/job/Dallas-TX-USA/PGIM-Real-Estate-Senior-Asset-Manager--Hybrid-_R-125455-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -932917,7 +934317,7 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Trader_R-125459-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-28T20:02:28.715675+00:00",
+    "enriched_at": "2026-12-06T20:32:34.528770+00:00",
     "external_id": "/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Trader_R-125459-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -933743,7 +935143,7 @@
   },
   "workday:Prudential Financial:/job/Thousand-Oaks-CA-USA/Senior-Customer-Service-Associate_R-125058-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-28T20:02:28.709051+00:00",
+    "enriched_at": "2026-12-06T20:32:34.549564+00:00",
     "external_id": "/job/Thousand-Oaks-CA-USA/Senior-Customer-Service-Associate_R-125058-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -933761,7 +935161,7 @@
   },
   "workday:Prudential Financial:/job/Troy-MI-USA/Sales-Support-Administrator_R-125466-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-28T20:02:28.702126+00:00",
+    "enriched_at": "2026-12-06T20:32:34.544057+00:00",
     "external_id": "/job/Troy-MI-USA/Sales-Support-Administrator_R-125466-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1191128,6 +1192528,29 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:S&P Global:/job/Chicago-IL/Sales-Director---Private-Markets-Solutions_333103-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-06T20:30:44.689751+00:00",
+    "external_id": "/job/Chicago-IL/Sales-Director---Private-Markets-Solutions_333103-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "accounting",
+      "supply chain",
+      "procurement",
+      "sales",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:S&P Global:/job/Chicago-IL/Senior-Principal-Analyst---Long-Term-Forecasting_332231-1": {
     "company": "S&P Global",
     "enriched_at": "2026-11-03T23:26:31.440855+00:00",
@@ -1194172,6 +1195595,24 @@
       "analytics",
       "supply chain",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:S&P Global:/job/New-York-NY/Head-of-Credit---Risk-Solutions-Sales--Financial-Institutions--Americas_333043": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-06T20:30:44.700496+00:00",
+    "external_id": "/job/New-York-NY/Head-of-Credit---Risk-Solutions-Sales--Financial-Institutions--Americas_333043",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1206007,6 +1207448,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/Virginia---Mclean/Named-Account-Executive--Higher-Education_JR361786": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-06T20:29:39.307713+00:00",
+    "external_id": "/job/Virginia---Mclean/Named-Account-Executive--Higher-Education_JR361786",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 214400.0,
+    "salary_min": 141550.0,
+    "salary_period": "year",
+    "salary_text": "$141,550 - $214,400 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/Virginia---Mclean/Named-Account-Executive--Public-Sector--Federal-Reserve_JR338512": {
     "company": "Salesforce",
     "enriched_at": "2026-09-14T21:49:11.647891+00:00",
@@ -1211466,6 +1212929,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Freshpoint-Central-California/Production-Team-Lead_R277692": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.668929+00:00",
+    "external_id": "/job/Freshpoint-Central-California/Production-Team-Lead_R277692",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
+  },
   "workday:Sysco:/job/Freshpoint-Central-California/Repack-Associate_R271535": {
     "company": "Sysco",
     "enriched_at": "2026-10-17T04:34:15.296667+00:00",
@@ -1213161,6 +1214643,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
+  "workday:Sysco:/job/Freshpoint-Southern-California/Loader_R278151": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.660986+00:00",
+    "external_id": "/job/Freshpoint-Southern-California/Loader_R278151",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "human resources",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
+  },
   "workday:Sysco:/job/Freshpoint-Southern-California/Quality-Control-Associate_R271739": {
     "company": "Sysco",
     "enriched_at": "2026-10-14T05:04:35.890825+00:00",
@@ -1213323,6 +1214826,22 @@
     "company": "Sysco",
     "enriched_at": "2026-11-30T08:21:15.201352+00:00",
     "external_id": "/job/Freshpoint-Southern-California/Warehouse-Order-Selector--Day_R277204",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Freshpoint-Southern-California/Warehouse-Order-Selector--Night_R278150": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.668871+00:00",
+    "external_id": "/job/Freshpoint-Southern-California/Warehouse-Order-Selector--Night_R278150",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -1214298,6 +1215817,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Greco-Missouri/Slotting-Coordinator_R277289": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.765142+00:00",
+    "external_id": "/job/Greco-Missouri/Slotting-Coordinator_R277289",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Greco-Missouri/Warehouse-Order-Selector--Night_R253467": {
     "company": "Sysco",
     "enriched_at": "2026-08-27T22:27:25.156028+00:00",
@@ -1214337,7 +1215872,7 @@
   },
   "workday:Sysco:/job/Greco-Nevada---Salt-Lake-City/CDL-A-Local-Delivery-Truck-Driver---Upto--5-000-Sign-On-Bonus_R273476": {
     "company": "Sysco",
-    "enriched_at": "2026-11-25T08:32:41.835135+00:00",
+    "enriched_at": "2026-12-06T20:32:15.752715+00:00",
     "external_id": "/job/Greco-Nevada---Salt-Lake-City/CDL-A-Local-Delivery-Truck-Driver---Upto--5-000-Sign-On-Bonus_R273476",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -1216136,10 +1217671,10 @@
   },
   "workday:Sysco:/job/SYGMA-Illinois--Indianapolis/CDL-A-Delivery-Driver---SYGMA---Indianapolis--IN_R273839": {
     "company": "Sysco",
-    "enriched_at": "2026-11-13T20:23:05.833891+00:00",
+    "enriched_at": "2026-12-06T20:32:15.678559+00:00",
     "external_id": "/job/SYGMA-Illinois--Indianapolis/CDL-A-Delivery-Driver---SYGMA---Indianapolis--IN_R273839",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1216151,7 +1217686,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/SYGMA-Illinois--Indianapolis/Linehaul--CDL-A----SYGMA---Indianapolis--IN_R250781": {
     "company": "Sysco",
@@ -1216201,6 +1217736,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/SYGMA-Illinois--Indianapolis/Linehaul-Shuttle--CDL-A----SYGMA---Indianapolis--IN_R273841": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.678501+00:00",
+    "external_id": "/job/SYGMA-Illinois--Indianapolis/Linehaul-Shuttle--CDL-A----SYGMA---Indianapolis--IN_R273841",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1216591,10 +1218142,10 @@
   },
   "workday:Sysco:/job/Sygma-Illinois-----Belleville/CDL-A-Delivery-Driver---SYGMA---Belleville--IL_R273991-1": {
     "company": "Sysco",
-    "enriched_at": "2026-10-30T22:29:44.078374+00:00",
+    "enriched_at": "2026-12-06T20:32:15.709992+00:00",
     "external_id": "/job/Sygma-Illinois-----Belleville/CDL-A-Delivery-Driver---SYGMA---Belleville--IL_R273991-1",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1216606,14 +1218157,14 @@
     "salary_text": "$105,000\u00a0per year",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois-----Belleville/Linehaul-Shuttle-Driver--CDL-A----SYGMA---Belleville--IL_R269131": {
     "company": "Sysco",
-    "enriched_at": "2026-10-30T22:29:44.050322+00:00",
+    "enriched_at": "2026-12-06T20:32:15.703670+00:00",
     "external_id": "/job/Sygma-Illinois-----Belleville/Linehaul-Shuttle-Driver--CDL-A----SYGMA---Belleville--IL_R269131",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1216625,7 +1218176,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois-----Belleville/Supervisor--Transportation--Commercial-Drivers-License----SYGMA---US_R261359": {
     "company": "Sysco",
@@ -1216649,10 +1218200,10 @@
   },
   "workday:Sysco:/job/Sygma-Illinois-----Belleville/Supervisor--Transportation--Commercial-Drivers-License----SYGMA---US_R272285": {
     "company": "Sysco",
-    "enriched_at": "2026-10-26T22:52:06.281236+00:00",
+    "enriched_at": "2026-12-06T20:32:15.718179+00:00",
     "external_id": "/job/Sygma-Illinois-----Belleville/Supervisor--Transportation--Commercial-Drivers-License----SYGMA---US_R272285",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "supply chain",
       "sales",
@@ -1216665,7 +1218216,25 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
+  },
+  "workday:Sysco:/job/Sygma-Illinois-----Mount-Pleasant/CDL-A-Deliver-Drivery---SYGMA--Mount-Pleasant--WI_R278077": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.757678+00:00",
+    "external_id": "/job/Sygma-Illinois-----Mount-Pleasant/CDL-A-Deliver-Drivery---SYGMA--Mount-Pleasant--WI_R278077",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois---Channahon/CDL-A-Delivery-Driver---SYGMA--Channahon--IL_R260711": {
     "company": "Sysco",
@@ -1216688,10 +1218257,10 @@
   },
   "workday:Sysco:/job/Sygma-Illinois---Channahon/CDL-A-Delivery-Driver---SYGMA--Channahon--IL_R273469": {
     "company": "Sysco",
-    "enriched_at": "2026-10-27T22:24:55.618558+00:00",
+    "enriched_at": "2026-12-06T20:32:15.688623+00:00",
     "external_id": "/job/Sygma-Illinois---Channahon/CDL-A-Delivery-Driver---SYGMA--Channahon--IL_R273469",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1216703,14 +1218272,14 @@
     "salary_text": "$105,000\u00a0per year",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois---Channahon/Linehaul--shuttle-Driver--CDL--A----SYGMA---Channahon--IL_R273474": {
     "company": "Sysco",
-    "enriched_at": "2026-10-27T22:24:55.601445+00:00",
+    "enriched_at": "2026-12-06T20:32:15.697173+00:00",
     "external_id": "/job/Sygma-Illinois---Channahon/Linehaul--shuttle-Driver--CDL--A----SYGMA---Channahon--IL_R273474",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1216722,7 +1218291,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois/CDL-A-Delivery-Driver---SYGMA---Danville--IL_R260370": {
     "company": "Sysco",
@@ -1216801,6 +1218370,26 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sygma-Illinois/Driver-Trainee--CDL-A-Permit---SYGMA---Danville--IL_R273844": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.725500+00:00",
+    "external_id": "/job/Sygma-Illinois/Driver-Trainee--CDL-A-Permit---SYGMA---Danville--IL_R273844",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois/Linehaul-Shuttle--CDL-A---SYGMA---Danville--IL_R269039": {
     "company": "Sysco",
@@ -1216903,6 +1218492,25 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sygma-Illinois/Warehouse-Order-Selector---SYGMA---US---Danville--IL_R278101": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.730460+00:00",
+    "external_id": "/job/Sygma-Illinois/Warehouse-Order-Selector---SYGMA---US---Danville--IL_R278101",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 22.0,
+    "salary_min": 22.0,
+    "salary_period": "hour",
+    "salary_text": "$22.00 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Illinois/Warehouse-Selector---SYGMA---US---Danville--IL_R264882-1": {
     "company": "Sysco",
@@ -1217040,16 +1218648,29 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Sygma-Kansas-City/Facilities-Mechanic---SYGMA---Kansas-City--MO_R272737": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.672881+00:00",
+    "external_id": "/job/Sygma-Kansas-City/Facilities-Mechanic---SYGMA---Kansas-City--MO_R272737",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Sygma-Kansas-City/Fleet-Technician-3---SYGMA---US_R274870": {
     "company": "Sysco",
-    "enriched_at": "2026-11-06T19:35:20.197807+00:00",
+    "enriched_at": "2026-12-06T20:32:15.672838+00:00",
     "external_id": "/job/Sygma-Kansas-City/Fleet-Technician-3---SYGMA---US_R274870",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1217114,6 +1218735,24 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sygma-Kansas-City/Warehouse-Order-Selector---SYGMA---Kansas-City--MO_R278108": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.672962+00:00",
+    "external_id": "/job/Sygma-Kansas-City/Warehouse-Order-Selector---SYGMA---Kansas-City--MO_R278108",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 23.4,
+    "salary_min": 23.4,
+    "salary_period": "hour",
+    "salary_text": "$23.40 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Kansas-City/Warehouse-Supervisor---SYGMA---Kansas-City--MO_R254298-1": {
     "company": "Sysco",
@@ -1217690,10 +1219329,10 @@
   },
   "workday:Sysco:/job/Sygma-Southern-California/Class-A-Delivery-Driver---SYGMA_R271608": {
     "company": "Sysco",
-    "enriched_at": "2026-10-13T14:23:47.470540+00:00",
+    "enriched_at": "2026-12-06T20:32:15.743937+00:00",
     "external_id": "/job/Sygma-Southern-California/Class-A-Delivery-Driver---SYGMA_R271608",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "sales",
       "compliance"
@@ -1217705,7 +1219344,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sygma-Southern-California/Director--Warehouse---SYGMA---US_R256549-1": {
     "company": "Sysco",
@@ -1219151,6 +1220790,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Sysco-Arkansas/Merchandising-Coordinator---USBL---US_R278106": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.672926+00:00",
+    "external_id": "/job/Sysco-Arkansas/Merchandising-Coordinator---USBL---US_R278106",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Sysco-Arkansas/Outbound-Warehouse-Supervisor---USBL---US_R268569": {
     "company": "Sysco",
     "enriched_at": "2026-09-22T17:09:48.837516+00:00",
@@ -1220061,6 +1221716,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Sysco-Central-FL-----Ocoee/Short-Runner_R277388": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.736234+00:00",
+    "external_id": "/job/Sysco-Central-FL-----Ocoee/Short-Runner_R277388",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
+  },
   "workday:Sysco:/job/Sysco-Central-FL-----Ocoee/Special-Local-Delivery-Truck-Driver_R224457": {
     "company": "Sysco",
     "enriched_at": "2026-08-24T19:12:16.447561+00:00",
@@ -1220133,6 +1221807,25 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-Central-FL-----Ocoee/Warehouse-Order-Selector_R278088": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.740784+00:00",
+    "external_id": "/job/Sysco-Central-FL-----Ocoee/Warehouse-Order-Selector_R278088",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "supply chain",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
   "workday:Sysco:/job/Sysco-Central-FL-----Ocoee/Yard-Spotter_R275462": {
     "company": "Sysco",
@@ -1220972,6 +1222665,22 @@
     "keywords": [
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-Central-Texas-Temple/CDL-A-Local-Delivery-Truck-Driver--Food-Bev-----5-000-Sign-On-Bonus_R278029": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-06T20:32:15.757610+00:00",
+    "external_id": "/job/Sysco-Central-Texas-Temple/CDL-A-Local-Delivery-Truck-Driver--Food-Bev-----5-000-Sign-On-Bonus_R278029",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1325675,6 +1327384,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Bend-OR/Relationship-Banker-I---Bend-Main--OR_2026-0037687": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.912939+00:00",
+    "external_id": "/job/Bend-OR/Relationship-Banker-I---Bend-Main--OR_2026-0037687",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Bend-OR/Relationship-Banker-II---Bend--Deschutes-Country---OR_2026-0032009": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-10-17T10:53:36.790633+00:00",
@@ -1327942,6 +1329667,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Canoga-Park-CA/Relationship-Banker-1---Topanga-Canyon-Vallarta---Canoga-Park--CA_2026-0037490": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.772862+00:00",
+    "external_id": "/job/Canoga-Park-CA/Relationship-Banker-1---Topanga-Canyon-Vallarta---Canoga-Park--CA_2026-0037490",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Cape-Girardeau-MO/Relationship-Banker-1_2026-0033334": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-10-23T17:20:00.362664+00:00",
@@ -1328596,6 +1330339,25 @@
     "keywords": [
       "Excel",
       "accounting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Charlotte-NC/Corporate-Trust-Financial-Management-Analyst-4_2026-0036228-1": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.906555+00:00",
+    "external_id": "/job/Charlotte-NC/Corporate-Trust-Financial-Management-Analyst-4_2026-0036228-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1329456,6 +1331218,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Cheyenne-WY/Relationship-Banker-I---Cheyenne-Frontier_2026-0037551": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.913024+00:00",
+    "external_id": "/job/Cheyenne-WY/Relationship-Banker-I---Cheyenne-Frontier_2026-0037551",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Cheyenne-WY/Relationship-Banker-II---Cheyenne-Frontier_2026-0027565": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-10-15T04:50:58.522573+00:00",
@@ -1330182,6 +1331962,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Chino-CA/Bilingual-Relationship-Banker-1---Chino--CA--36hrs----Spanish-and-English_2026-0036579-1": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.804569+00:00",
+    "external_id": "/job/Chino-CA/Bilingual-Relationship-Banker-1---Chino--CA--36hrs----Spanish-and-English_2026-0036579-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Chino-CA/Client-Relationship-Consultant-3--Banker----Chino--CA--35hrs-_2026-0022185": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-08-21T19:07:51.967256+00:00",
@@ -1330393,6 +1332191,26 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-09-11T21:10:55.398993+00:00",
     "external_id": "/job/Cincinnati-OH/Branch-Manager-3---Harrison-Ave-Meijer-Office_2026-0028672-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Cincinnati-OH/Branch-Manager-5---Madeira-Office---Cincinnati--OH_2026-0037464": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.832479+00:00",
+    "external_id": "/job/Cincinnati-OH/Branch-Manager-5---Madeira-Office---Cincinnati--OH_2026-0037464",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1332909,6 +1334727,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Denver-CO/Business-Development-Executive---Institutional-Client-Group--CO-NM-_2026-0034015": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.878693+00:00",
+    "external_id": "/job/Denver-CO/Business-Development-Executive---Institutional-Client-Group--CO-NM-_2026-0034015",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "CRM"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Denver-CO/Commercial-Banking-Client-Representative-2_2026-0029800": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-09-23T04:56:48.944227+00:00",
@@ -1333112,6 +1334949,24 @@
       "sales",
       "compliance",
       "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Denver-CO/Relationship-Banker-I---Colorado-Blvd---Denver--CO--20-hrs-_2026-0037626": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.872343+00:00",
+    "external_id": "/job/Denver-CO/Relationship-Banker-I---Colorado-Blvd---Denver--CO--20-hrs-_2026-0037626",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1333726,7 +1335581,7 @@
   },
   "workday:U.S. Bancorp:/job/Duluth-MN/Relationship-Banker-I---Kenwood-Duluth--MN_2026-0030607": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-09-29T22:28:04.336387+00:00",
+    "enriched_at": "2026-12-06T20:33:16.900260+00:00",
     "external_id": "/job/Duluth-MN/Relationship-Banker-I---Kenwood-Duluth--MN_2026-0030607",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1334405,6 +1336260,22 @@
       "Excel",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Elk-Grove-CA/Relationship-Banker-2---Laguna---Elk-Grove--CA--38hrs-_2026-0037561": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.832432+00:00",
+    "external_id": "/job/Elk-Grove-CA/Relationship-Banker-2---Laguna---Elk-Grove--CA--38hrs-_2026-0037561",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1335507,6 +1337378,22 @@
       "Excel",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Florissant-MO/Relationship-Banker-1---Florissant--MO-Waterford_2026-0035530": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.912982+00:00",
+    "external_id": "/job/Florissant-MO/Relationship-Banker-1---Florissant--MO-Waterford_2026-0035530",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1336895,6 +1338782,25 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-09-02T04:47:53.543867+00:00",
     "external_id": "/job/Great-Falls-MT/Small-Business-Specialist-3---Great-Falls--MT_2026-0016706",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Green-Bay-WI/Relationship-Banker-II---Green-Bay-Allouez_2026-0037707": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.810883+00:00",
+    "external_id": "/job/Green-Bay-WI/Relationship-Banker-II---Green-Bay-Allouez_2026-0037707",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1340795,6 +1342701,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Kansas-City-MO/Private-Wealth-Management---Investment-Portfolio-Manager_2026-0037424": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.822409+00:00",
+    "external_id": "/job/Kansas-City-MO/Private-Wealth-Management---Investment-Portfolio-Manager_2026-0037424",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Kansas-City-MO/Private-Wealth-Management---Private-Wealth-Advisor-Partner_2026-0028864-1": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-09-18T16:37:12.169551+00:00",
@@ -1341458,6 +1343383,24 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-08-24T19:14:05.446668+00:00",
     "external_id": "/job/La-Mirada-CA/Lockbox---Operations-Processor_2026-0021595",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/La-Mirada-CA/Lockbox-Operations-Processor---7-30-AM-to-4-00-PM--Thursdays-and-Saturdays-Off_2026-0036719": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.919423+00:00",
+    "external_id": "/job/La-Mirada-CA/Lockbox-Operations-Processor---7-30-AM-to-4-00-PM--Thursdays-and-Saturdays-Off_2026-0036719",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1343522,6 +1345465,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Loomis-CA/Senior-Relationship-Banker---Loomis--CA--38hrs-_2026-0037597": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.832387+00:00",
+    "external_id": "/job/Loomis-CA/Senior-Relationship-Banker---Loomis--CA--38hrs-_2026-0037597",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Los-Alamitos-CA/Client-Relationship-Consultant-4--Banker----Los-Alamitos--CA_2026-0019986": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-10-07T23:18:28.136616+00:00",
@@ -1344851,7 +1346810,7 @@
   },
   "workday:U.S. Bancorp:/job/Marshall-MN/Commercial-Banking-Client-Representative---Equipment-Finance_2026-0033474": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-10-23T21:38:09.146466+00:00",
+    "enriched_at": "2026-12-06T20:33:16.892256+00:00",
     "external_id": "/job/Marshall-MN/Commercial-Banking-Client-Representative---Equipment-Finance_2026-0033474",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1346365,7 +1348324,7 @@
   },
   "workday:U.S. Bancorp:/job/Milwaukee-WI/SBA-Business-Development-Officer-2_2026-0025641": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-10-02T22:26:24.936673+00:00",
+    "enriched_at": "2026-12-06T20:33:16.853678+00:00",
     "external_id": "/job/Milwaukee-WI/SBA-Business-Development-Officer-2_2026-0025641",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1355497,6 +1357456,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Remote-CO/Mortgage-Branch-Manager_2026-0037696": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.826960+00:00",
+    "external_id": "/job/Remote-CO/Mortgage-Branch-Manager_2026-0037696",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Remote-FL/Healthcare-Business-Banking-Relationship-Manager_2026-0027589": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-11-02T16:05:03.372171+00:00",
@@ -1356169,6 +1358148,24 @@
     "h1b_status": "unknown",
     "keywords": [
       "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Remote-UT/Producing--Mortgage-Sales-Supervisor_2026-0037697": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.832343+00:00",
+    "external_id": "/job/Remote-UT/Producing--Mortgage-Sales-Supervisor_2026-0037697",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
       "sales"
     ],
     "salary_currency": "",
@@ -1358687,6 +1360684,42 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Saint-Paul-MN/Document-Review-Associate_2026-0037274-1": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.865672+00:00",
+    "external_id": "/job/Saint-Paul-MN/Document-Review-Associate_2026-0037274-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Saint-Paul-MN/Document-Review-Associate_2026-0037686": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.859481+00:00",
+    "external_id": "/job/Saint-Paul-MN/Document-Review-Associate_2026-0037686",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Saint-Paul-MN/Financial-Analyst_2026-0036587": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-11-26T21:32:51.797646+00:00",
@@ -1358707,6 +1360740,25 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-09-17T05:03:53.641526+00:00",
     "external_id": "/job/Saint-Paul-MN/Funding-Operations-Analyst_2026-0028633",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "accounting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Saint-Paul-MN/Funding-Operations-Analyst_2026-0037054": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.846338+00:00",
+    "external_id": "/job/Saint-Paul-MN/Funding-Operations-Analyst_2026-0037054",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1358866,7 +1360918,7 @@
   },
   "workday:U.S. Bancorp:/job/Saint-Paul-MN/Network-Automation-Engineer-3_2026-0034410": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-11-10T07:30:09.378360+00:00",
+    "enriched_at": "2026-12-06T20:33:16.885904+00:00",
     "external_id": "/job/Saint-Paul-MN/Network-Automation-Engineer-3_2026-0034410",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1360229,6 +1362281,25 @@
       "Excel",
       "accounting",
       "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/San-Diego-CA/Small-Business-Specialist-3---Mira-Mesa--CA_2026-0005207-1": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.816938+00:00",
+    "external_id": "/job/San-Diego-CA/Small-Business-Specialist-3---Mira-Mesa--CA_2026-0005207-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1361926,6 +1363997,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:U.S. Bancorp:/job/Scottsdale-AZ/Relationship-Banker-II---DC-Ranch---Scottsdale--AZ_2026-0037594": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.925276+00:00",
+    "external_id": "/job/Scottsdale-AZ/Relationship-Banker-II---DC-Ranch---Scottsdale--AZ_2026-0037594",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:U.S. Bancorp:/job/Scottsdale-AZ/Relationship-Banker-II---Old-Town---Scottsdale--AZ_2026-0034502": {
     "company": "U.S. Bancorp",
     "enriched_at": "2026-12-02T02:26:50.515733+00:00",
@@ -1362096,7 +1364186,7 @@
   },
   "workday:U.S. Bancorp:/job/Seattle-WA/Client-Relationship-Consultant-3--Banker----Rainier-Valley---Seattle--WA_2026-0020433": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-09-10T04:53:46.512959+00:00",
+    "enriched_at": "2026-12-06T20:33:16.798251+00:00",
     "external_id": "/job/Seattle-WA/Client-Relationship-Consultant-3--Banker----Rainier-Valley---Seattle--WA_2026-0020433",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1363220,7 +1365310,7 @@
   },
   "workday:U.S. Bancorp:/job/Spokane-WA/Relationship-Banker-II---North-Spokane_2026-0028999": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-09-17T05:03:53.474548+00:00",
+    "enriched_at": "2026-12-06T20:33:16.779229+00:00",
     "external_id": "/job/Spokane-WA/Relationship-Banker-II---North-Spokane_2026-0028999",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1363735,6 +1365825,24 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-08-24T07:30:45.004157+00:00",
     "external_id": "/job/Star-ID/Relationship-Banker-I---ID-Star_2026-0025913",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Sterling-IL/Relationship-Banker-1---Sterling_2026-0037698": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.840018+00:00",
+    "external_id": "/job/Sterling-IL/Relationship-Banker-1---Sterling_2026-0037698",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1367178,7 +1369286,7 @@
   },
   "workday:U.S. Bancorp:/job/Yakima-WA/Relationship-Banker-I---Chalet-Mall---Yakima--WA_2026-0036335": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-11-21T19:16:53.183015+00:00",
+    "enriched_at": "2026-12-06T20:33:16.785723+00:00",
     "external_id": "/job/Yakima-WA/Relationship-Banker-I---Chalet-Mall---Yakima--WA_2026-0036335",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1367237,6 +1369345,25 @@
     "company": "U.S. Bancorp",
     "enriched_at": "2026-11-13T20:28:09.371460+00:00",
     "external_id": "/job/Yakima-WA/Relationship-Banker-II---Yakima-Main--WA--30hrs-_2026-0035397-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Yakima-WA/Senior-Relationship-Banker---Chalet-Mall---Yakima--WA_2026-0036834": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-06T20:33:16.791910+00:00",
+    "external_id": "/job/Yakima-WA/Senior-Relationship-Banker---Chalet-Mall---Yakima--WA_2026-0036834",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -1367573,6 +1369700,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
   },
+  "workday:USAA:/job/CVAVA-Crossways-I--II/Claims-Auto-Adjuster--Mid-Level----Non-Injury_R0123013": {
+    "company": "USAA",
+    "enriched_at": "2026-12-06T20:32:49.633858+00:00",
+    "external_id": "/job/CVAVA-Crossways-I--II/Claims-Auto-Adjuster--Mid-Level----Non-Injury_R0123013",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Inside-Physical-Damage-Specialist_R0121169-1": {
     "company": "USAA",
     "enriched_at": "2026-11-24T22:28:10.844137+00:00",
@@ -1367709,14 +1369852,11 @@
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Manager--Claims-Operations_R0121947": {
     "company": "USAA",
-    "enriched_at": "2026-11-05T20:10:14.834514+00:00",
+    "enriched_at": "2026-12-06T20:32:49.655382+00:00",
     "external_id": "/job/CVAVA-Crossways-I--II/Manager--Claims-Operations_R0121947",
-    "h1b_mentioned": true,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "risk management",
-      "compliance"
-    ],
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1367724,7 +1369864,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+    "sponsorship_evidence": ""
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Manager--Insurance-Sales-and-Service--Chesapeake-_R0120466-1": {
     "company": "USAA",
@@ -1367808,6 +1369948,25 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:USAA:/job/CVAVA-Crossways-I--II/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0123004": {
+    "company": "USAA",
+    "enriched_at": "2026-12-06T20:32:49.634006+00:00",
+    "external_id": "/job/CVAVA-Crossways-I--II/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0123004",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
   },
   "workday:USAA:/job/Charlotte-NC---CENTS/AVP--Head-of-Product-Marketing---Life-and-Health_R0119964": {
     "company": "USAA",
@@ -1368082,7 +1370241,7 @@
   },
   "workday:USAA:/job/Charlotte-NC---CENTS/Media-and-Social-Marketing-Manager-Lead_R0122446": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.821841+00:00",
+    "enriched_at": "2026-12-06T20:32:49.655435+00:00",
     "external_id": "/job/Charlotte-NC---CENTS/Media-and-Social-Marketing-Manager-Lead_R0122446",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1368198,7 +1370357,7 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Associate-Auto-Adjuster---Claims_R0121828": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.876553+00:00",
+    "enriched_at": "2026-12-06T20:32:49.665942+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Associate-Auto-Adjuster---Claims_R0121828",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1368217,7 +1370376,7 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Associate-Auto-Adjuster_R0118131": {
     "company": "USAA",
-    "enriched_at": "2026-11-10T19:57:35.439640+00:00",
+    "enriched_at": "2026-12-06T20:32:49.649440+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Associate-Auto-Adjuster_R0118131",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1368254,11 +1370413,14 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Claims-Auto-Adjuster---Non-Injury_R0119482": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.912180+00:00",
+    "enriched_at": "2026-12-06T20:32:49.677695+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Claims-Auto-Adjuster---Non-Injury_R0119482",
-    "h1b_mentioned": false,
-    "h1b_status": "unknown",
-    "keywords": [],
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1368266,7 +1370428,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Director--Insurance-Sales-and-Service---Distribution-and-Service_R0120095": {
     "company": "USAA",
@@ -1368317,6 +1370479,25 @@
       "sales",
       "compliance",
       "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:USAA:/job/Colorado-Springs-Campus/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0122938": {
+    "company": "USAA",
+    "enriched_at": "2026-12-06T20:32:49.642336+00:00",
+    "external_id": "/job/Colorado-Springs-Campus/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0122938",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales",
+      "compliance"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1368426,10 +1370607,10 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0121212": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.843910+00:00",
+    "enriched_at": "2026-12-06T20:32:49.659892+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0121212",
-    "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
     "keywords": [],
     "salary_currency": "",
     "salary_max": null,
@@ -1368438,7 +1370619,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "mpensation range: The salary range for this position is: $59,760 - 100,850 USAA does not provide visa sponsorship for this role."
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Senior-Claims-Auto-Adjuster---Non-Injury_R0119431": {
     "company": "USAA",
@@ -1368692,7 +1370873,7 @@
   },
   "workday:USAA:/job/NorthboroughMassachusetts-Northborough-MA-Staff-Counsel/Trial-Attorney-BI-UM_R0122520": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.821979+00:00",
+    "enriched_at": "2026-12-06T20:32:49.655475+00:00",
     "external_id": "/job/NorthboroughMassachusetts-Northborough-MA-Staff-Counsel/Trial-Attorney-BI-UM_R0122520",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -1368711,7 +1370892,7 @@
   },
   "workday:USAA:/job/Virginia-Beach-Metro-VA-Home/Property-Claims-Adjuster-Specialist----Field_R0121348": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.887290+00:00",
+    "enriched_at": "2026-12-06T20:32:49.671532+00:00",
     "external_id": "/job/Virginia-Beach-Metro-VA-Home/Property-Claims-Adjuster-Specialist----Field_R0121348",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -1371192,6 +1373373,26 @@
     "keywords": [
       "analytics",
       "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/DE---Frankfurt-Germany/Client-Success-Consultant_REF091083W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.473643+00:00",
+    "external_id": "/job/DE---Frankfurt-Germany/Client-Success-Consultant_REF091083W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "sales",
+      "compliance"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1373941,6 +1376142,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.479441+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/IN---Bengaluru-India/Sr-Consultant-Data-platform-EngineerJava-Scala-Distributed-Systems---Data-Platforms-12-yrs-15yrs_REF091153W-1": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.479499+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Sr-Consultant-Data-platform-EngineerJava-Scala-Distributed-Systems---Data-Platforms-12-yrs-15yrs_REF091153W-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/IN---Bengaluru-India/Sr-Consultant-Software-Engineer--Java-or-Net-_REF087728W": {
     "company": "Visa",
     "enriched_at": "2026-08-28T11:24:35.147445+00:00",
@@ -1375235,6 +1377468,30 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/IN---Bengaluru-India/Staff-ML-Engineer_REF090806W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.484115+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Staff-ML-Engineer_REF090806W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "machine learning",
+      "data science",
+      "analytics",
+      "risk management",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/IN---Bengaluru-India/Staff-SW-Engineer--10-12-years--exp---Net-Core---Java---Python--RAG--MCP-_REF087081W-1": {
     "company": "Visa",
     "enriched_at": "2026-11-04T19:47:53.631312+00:00",
@@ -1376172,7 +1378429,7 @@
   },
   "workday:Visa:/job/PA---Panama-City-Panama/Associate-Account-Executive--Sales---Growth-Enablement_REF089574W-1": {
     "company": "Visa",
-    "enriched_at": "2026-10-21T21:44:35.927510+00:00",
+    "enriched_at": "2026-12-06T20:30:32.431394+00:00",
     "external_id": "/job/PA---Panama-City-Panama/Associate-Account-Executive--Sales---Growth-Enablement_REF089574W-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1378095,7 +1380352,7 @@
   },
   "workday:Visa:/job/US---Austin-TX/Director---VAS-Deal-Management_REF087408W": {
     "company": "Visa",
-    "enriched_at": "2026-09-18T04:44:31.175539+00:00",
+    "enriched_at": "2026-12-06T20:30:32.460485+00:00",
     "external_id": "/job/US---Austin-TX/Director---VAS-Deal-Management_REF087408W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1381023,7 +1383280,7 @@
   },
   "workday:Visa:/job/US---Denver-CO/Director--Major-Incident-Management_REF087894W": {
     "company": "Visa",
-    "enriched_at": "2026-11-03T01:00:13.234215+00:00",
+    "enriched_at": "2026-12-06T20:30:32.465432+00:00",
     "external_id": "/job/US---Denver-CO/Director--Major-Incident-Management_REF087894W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1381609,6 +1383866,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.453361+00:00",
+    "external_id": "/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "financial modeling",
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---Foster-City-CA/Analyst--Treasury-2_REF087914W": {
     "company": "Visa",
     "enriched_at": "2026-10-27T18:03:49.841983+00:00",
@@ -1381801,20 +1384079,11 @@
   },
   "workday:Visa:/job/US---Foster-City-CA/Chief-SW-Engineer_REF088811W": {
     "company": "Visa",
-    "enriched_at": "2026-10-02T22:15:56.564539+00:00",
+    "enriched_at": "2026-12-06T20:30:32.473607+00:00",
     "external_id": "/job/US---Foster-City-CA/Chief-SW-Engineer_REF088811W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "Java",
-      "TypeScript",
-      "audit",
-      "sales",
-      "compliance",
-      "legal",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1382779,7 +1385048,7 @@
   },
   "workday:Visa:/job/US---Foster-City-CA/Product-Manager---Data-Platform_REF087798W": {
     "company": "Visa",
-    "enriched_at": "2026-10-09T22:39:54.318004+00:00",
+    "enriched_at": "2026-12-06T20:30:32.423721+00:00",
     "external_id": "/job/US---Foster-City-CA/Product-Manager---Data-Platform_REF087798W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1385598,6 +1387867,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---New-York-NY/Product-Manager--Consumer-Credit-Commercialization_REF090235W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.439155+00:00",
+    "external_id": "/job/US---New-York-NY/Product-Manager--Consumer-Credit-Commercialization_REF090235W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "financial modeling",
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---New-York-NY/Product-Manager--Customer-Experience---Mobile-App--Visa-Infinite-Access--VIA-_REF089330W": {
     "company": "Visa",
     "enriched_at": "2026-10-22T21:37:36.666574+00:00",
@@ -1386825,6 +1389114,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---San-Francisco-CA/Marketing-Analyst--US-Marketing-Services--Community_REF090890W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.445146+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Marketing-Analyst--US-Marketing-Services--Community_REF090890W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---San-Francisco-CA/Marketing-Data-Platform-Specialist_REF088525W": {
     "company": "Visa",
     "enriched_at": "2026-09-15T21:23:17.090098+00:00",
@@ -1387089,11 +1389394,15 @@
   },
   "workday:Visa:/job/US---San-Francisco-CA/RFP-Manager_REF090685W": {
     "company": "Visa",
-    "enriched_at": "2026-11-23T23:53:07.289574+00:00",
+    "enriched_at": "2026-12-06T20:30:32.445203+00:00",
     "external_id": "/job/US---San-Francisco-CA/RFP-Manager_REF090685W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "analytics",
+      "Excel",
+      "sales"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1387220,6 +1389529,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---San-Francisco-CA/Senior-Director--Executive-Creative-Director--North-America_REF091338W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.419023+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Senior-Director--Executive-Creative-Director--North-America_REF091338W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---San-Francisco-CA/Senior-Director--Global-Brand-Management-Systems---Operations_REF085268W": {
     "company": "Visa",
     "enriched_at": "2026-10-06T18:23:45.406529+00:00",
@@ -1387231,6 +1389556,24 @@
       "procurement",
       "sales",
       "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Senior-Director--Global-Executive-Creative-Director_REF091337W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.406283+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Senior-Director--Global-Executive-Creative-Director_REF091337W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1387453,6 +1389796,22 @@
     "company": "Visa",
     "enriched_at": "2026-11-17T20:55:09.508432+00:00",
     "external_id": "/job/US---San-Francisco-CA/Senior-Manager--Marketing-Services---Client-Dining-Experiences_REF090372W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Senior-Manager--Marketing-Services--Delivery---Nationals_REF090882W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.460429+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Senior-Manager--Marketing-Services--Delivery---Nationals_REF090882W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -1387778,7 +1390137,7 @@
   },
   "workday:Visa:/job/US---San-Francisco-CA/Sr-Consultant--Client-Success_REF088772W-1": {
     "company": "Visa",
-    "enriched_at": "2026-10-26T22:42:05.038564+00:00",
+    "enriched_at": "2026-12-06T20:30:32.502033+00:00",
     "external_id": "/job/US---San-Francisco-CA/Sr-Consultant--Client-Success_REF088772W-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1387858,6 +1390217,25 @@
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Sr-Director--North-America-CMS-GTM-Lead_REF091298W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.419113+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Sr-Director--North-America-CMS-GTM-Lead_REF091298W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales",
+      "legal"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1388354,6 +1390732,25 @@
     "company": "Visa",
     "enriched_at": "2026-08-27T22:18:05.185048+00:00",
     "external_id": "/job/US---San-Francisco-CA/Vice-President--Performance-Management-and-Commercial-Strategy-Planning_REF087941W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Vice-President--VCA-Global-Cybersecurity-Advisory_REF091256W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-06T20:30:32.493021+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Vice-President--VCA-Global-Cybersecurity-Advisory_REF091256W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
