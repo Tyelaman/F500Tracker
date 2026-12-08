@@ -1,6 +1,6 @@
 # F500Tracker internships
 
-Last updated: December 08, 2026 at 02:01 UTC
+Last updated: December 08, 2026 at 18:24 UTC
 
 Current internships: 349
 
@@ -16,9 +16,9 @@ Open positions: 36
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 376 | Oscar Health | Software Engineering Intern | New York, New York, United States | Software & IT | Not disclosed | Python · Java · C++ · JavaScript · React | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | 329 | DoorDash | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | Software & IT | Not disclosed | Python · Java · SQL · AWS · Excel | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
+| 376 | Oscar Health | Software Engineering Intern | New York, New York, United States | Software & IT | Not disclosed | Python · Java · C++ · JavaScript · React | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | 84 | HP | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon, United States of America | Software & IT | $29–$35/hr | Python · Java · C# · JavaScript · SQL | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
 | 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
 | 112 | Northrop Grumman | SkillBridge Internship Program is seeking our exceptional enlisted-military talent to join us as a Systems Engineer - 2 | United States-Alabama-Huntsville | Software & IT | Not disclosed | — | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427) |
@@ -92,8 +92,8 @@ Open positions: 50
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 329 | DoorDash | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Python · C++ · Excel · audit · electrical engineering | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) |
 | 329 | DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Excel · audit · mechanical engineering · CAD · SolidWorks | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
+| 329 | DoorDash | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Python · C++ · Excel · audit · electrical engineering | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) |
 | 125 | Micron Technology | Intern - HVM Area Manufacturing Engineer (AME) | Boise, ID - Main Site | Engineering | Not disclosed | Python · SQL | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168) |
 | 125 | Micron Technology | Intern - YE-Electrical Failure Analysis Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · SQL · machine learning · artificial intelligence · data science | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538) |
 | 125 | Micron Technology | Intern - ID1 Manufacturing Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · Java · artificial intelligence · analytics · Excel | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---ID1-Manufacturing-Engineer_JR113287) |
@@ -238,8 +238,8 @@ Open positions: 215
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | San Francisco, CA; New York, NY | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
+| 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 63 | Capital One | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | McLean, VA | Other | Not disclosed | data science · Excel · financial modeling · accounting · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1) |
 | 63 | Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | Other | Not disclosed | Excel · financial modeling · accounting · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1) |
