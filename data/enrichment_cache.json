@@ -4387,7 +4387,7 @@
   },
   "greenhouse:Airbnb:8259671": {
     "company": "Airbnb",
-    "enriched_at": "2026-12-10T02:59:09.095671+00:00",
+    "enriched_at": "2026-12-10T22:38:45.638678+00:00",
     "external_id": "8259671",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -4403,7 +4403,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T15:52:56-05:00",
+    "source_updated_at": "2026-12-10T12:04:49-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Airbnb:8259920": {
@@ -6326,7 +6326,7 @@
   },
   "greenhouse:Airbnb:8401203": {
     "company": "Airbnb",
-    "enriched_at": "2026-12-10T02:59:08.828662+00:00",
+    "enriched_at": "2026-12-10T22:38:45.605019+00:00",
     "external_id": "8401203",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -6344,7 +6344,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T15:52:56-05:00",
+    "source_updated_at": "2026-12-10T11:57:24-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Airbnb:8402949": {
@@ -6745,6 +6745,31 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-09T15:52:56-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Airbnb:8438204": {
+    "company": "Airbnb",
+    "enriched_at": "2026-12-10T22:38:45.623247+00:00",
+    "external_id": "8438204",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "data science",
+      "analytics",
+      "risk management",
+      "recruiting",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T14:31:51-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Airbnb:8438314": {
@@ -7804,7 +7829,7 @@
   },
   "greenhouse:Block:5217611008": {
     "company": "Block",
-    "enriched_at": "2026-10-30T22:17:43.651785+00:00",
+    "enriched_at": "2026-12-10T22:38:44.854566+00:00",
     "external_id": "5217611008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -7818,7 +7843,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-10-30T09:31:10-04:00",
+    "source_updated_at": "2026-12-10T14:11:10-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5218714008": {
@@ -8826,7 +8851,7 @@
   },
   "greenhouse:Block:5293278008": {
     "company": "Block",
-    "enriched_at": "2026-12-09T11:17:51.862304+00:00",
+    "enriched_at": "2026-12-10T22:38:44.838773+00:00",
     "external_id": "5293278008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -8841,7 +8866,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T17:16:47-05:00",
+    "source_updated_at": "2026-12-10T14:48:04-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5294486008": {
@@ -11299,7 +11324,7 @@
   },
   "greenhouse:Block:5427741008": {
     "company": "Block",
-    "enriched_at": "2026-12-04T07:55:04.833503+00:00",
+    "enriched_at": "2026-12-10T22:38:44.917973+00:00",
     "external_id": "5427741008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -11313,7 +11338,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T18:55:19-05:00",
+    "source_updated_at": "2026-12-10T11:04:58-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5427789008": {
@@ -12338,7 +12363,7 @@
   },
   "greenhouse:Block:5453088008": {
     "company": "Block",
-    "enriched_at": "2026-11-23T23:52:12.535678+00:00",
+    "enriched_at": "2026-12-10T22:38:44.885795+00:00",
     "external_id": "5453088008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -12354,7 +12379,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-23T14:24:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:08-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5453094008": {
@@ -12398,7 +12423,7 @@
   },
   "greenhouse:Block:5453346008": {
     "company": "Block",
-    "enriched_at": "2026-11-23T23:52:12.321351+00:00",
+    "enriched_at": "2026-12-10T22:38:44.871191+00:00",
     "external_id": "5453346008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -12412,7 +12437,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-23T14:24:47-05:00",
+    "source_updated_at": "2026-12-10T17:33:40-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5456569008": {
@@ -12988,7 +13013,7 @@
   },
   "greenhouse:Block:5480508008": {
     "company": "Block",
-    "enriched_at": "2026-11-23T23:52:12.552574+00:00",
+    "enriched_at": "2026-12-10T22:38:44.901753+00:00",
     "external_id": "5480508008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -13004,7 +13029,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-23T14:29:15-05:00",
+    "source_updated_at": "2026-12-10T12:27:01-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5481625008": {
@@ -13227,7 +13252,7 @@
   },
   "greenhouse:Block:5493173008": {
     "company": "Block",
-    "enriched_at": "2026-12-04T07:55:04.709634+00:00",
+    "enriched_at": "2026-12-10T22:38:44.799464+00:00",
     "external_id": "5493173008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -13247,7 +13272,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T13:46:47-05:00",
+    "source_updated_at": "2026-12-10T11:46:26-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5494600008": {
@@ -13378,7 +13403,7 @@
   },
   "greenhouse:Block:5498000008": {
     "company": "Block",
-    "enriched_at": "2026-12-08T18:21:37.618034+00:00",
+    "enriched_at": "2026-12-10T22:38:44.814305+00:00",
     "external_id": "5498000008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -13392,7 +13417,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T09:44:13-05:00",
+    "source_updated_at": "2026-12-10T17:11:48-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5498131008": {
@@ -18453,7 +18478,7 @@
   },
   "greenhouse:Carvana:7896330": {
     "company": "Carvana",
-    "enriched_at": "2026-09-30T22:29:48.528202+00:00",
+    "enriched_at": "2026-12-10T22:41:33.264710+00:00",
     "external_id": "7896330",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -18464,7 +18489,7 @@
     "salary_period": "hour",
     "salary_text": "$15.00 - $16.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-09-30T17:59:37-04:00",
+    "source_updated_at": "2026-12-10T13:34:11-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:7896422": {
@@ -23327,7 +23352,7 @@
   },
   "greenhouse:Carvana:7997942": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:39.865085+00:00",
+    "enriched_at": "2026-12-10T22:41:33.093753+00:00",
     "external_id": "7997942",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -23340,7 +23365,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T11:51:51-05:00",
     "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8000415": {
@@ -55206,7 +55231,7 @@
   },
   "greenhouse:Carvana:8154212": {
     "company": "Carvana",
-    "enriched_at": "2026-11-12T15:32:44.300629+00:00",
+    "enriched_at": "2026-12-10T22:41:33.015377+00:00",
     "external_id": "8154212",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -55217,7 +55242,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-12T10:01:19-05:00",
+    "source_updated_at": "2026-12-10T09:19:28-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8154214": {
@@ -60185,7 +60210,7 @@
   },
   "greenhouse:Carvana:8164921": {
     "company": "Carvana",
-    "enriched_at": "2026-11-13T20:28:40.991216+00:00",
+    "enriched_at": "2026-12-10T22:41:33.023354+00:00",
     "external_id": "8164921",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -60196,7 +60221,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-13T12:23:03-05:00",
+    "source_updated_at": "2026-12-10T10:05:55-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8164930": {
@@ -65631,7 +65656,7 @@
   },
   "greenhouse:Carvana:8189845": {
     "company": "Carvana",
-    "enriched_at": "2026-11-25T08:33:22.209013+00:00",
+    "enriched_at": "2026-12-10T22:41:33.031312+00:00",
     "external_id": "8189845",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -65642,7 +65667,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-24T17:43:18-05:00",
+    "source_updated_at": "2026-12-10T10:05:30-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8189855": {
@@ -73344,7 +73369,7 @@
   },
   "greenhouse:Carvana:8220622": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.900011+00:00",
+    "enriched_at": "2026-12-10T22:41:33.836679+00:00",
     "external_id": "8220622",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -73355,7 +73380,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T10:30:29-05:00",
+    "source_updated_at": "2026-12-10T14:02:46-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8220676": {
@@ -77033,7 +77058,7 @@
   },
   "greenhouse:Carvana:8232142": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.588297+00:00",
+    "enriched_at": "2026-12-10T22:41:33.494105+00:00",
     "external_id": "8232142",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -77044,7 +77069,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T10:32:37-05:00",
+    "source_updated_at": "2026-12-10T14:02:46-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8232159": {
@@ -82467,7 +82492,7 @@
   },
   "greenhouse:Carvana:8244522": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:43.023064+00:00",
+    "enriched_at": "2026-12-10T22:41:33.502534+00:00",
     "external_id": "8244522",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -82478,7 +82503,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:46-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8244525": {
@@ -84657,6 +84682,22 @@
     "source_updated_at": "2026-10-01T18:58:36-04:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
+  "greenhouse:Carvana:8248345": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.808757+00:00",
+    "external_id": "8248345",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 39.0,
+    "salary_min": 35.0,
+    "salary_period": "hour",
+    "salary_text": "$35-$39 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T17:40:30-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
   "greenhouse:Carvana:8248348": {
     "company": "Carvana",
     "enriched_at": "2026-11-19T07:26:16.976971+00:00",
@@ -86266,7 +86307,7 @@
   },
   "greenhouse:Carvana:8257266": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:41.590735+00:00",
+    "enriched_at": "2026-12-10T22:41:33.148051+00:00",
     "external_id": "8257266",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -86277,7 +86318,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:49-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8257267": {
@@ -88812,7 +88853,7 @@
   },
   "greenhouse:Carvana:8262933": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.930729+00:00",
+    "enriched_at": "2026-12-10T22:41:33.449529+00:00",
     "external_id": "8262933",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -88823,7 +88864,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 to $39.00 per hour",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:49-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8262939": {
@@ -90799,7 +90840,7 @@
   },
   "greenhouse:Carvana:8274752": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:45.641572+00:00",
+    "enriched_at": "2026-12-10T22:41:33.712140+00:00",
     "external_id": "8274752",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -90810,7 +90851,7 @@
     "salary_period": "hour",
     "salary_text": "$18.00 - $22.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:48-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8274762": {
@@ -90885,7 +90926,7 @@
   },
   "greenhouse:Carvana:8274794": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:45.632618+00:00",
+    "enriched_at": "2026-12-10T22:41:33.724329+00:00",
     "external_id": "8274794",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -90896,7 +90937,7 @@
     "salary_period": "hour",
     "salary_text": "$22.00 - $26.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:51-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8274795": {
@@ -91949,7 +91990,7 @@
   },
   "greenhouse:Carvana:8280312": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:48.355821+00:00",
+    "enriched_at": "2026-12-10T22:41:33.934239+00:00",
     "external_id": "8280312",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -91960,7 +92001,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:51-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8281385": {
@@ -92198,7 +92239,7 @@
   },
   "greenhouse:Carvana:8282206": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:39.730871+00:00",
+    "enriched_at": "2026-12-10T22:41:33.071179+00:00",
     "external_id": "8282206",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -92211,7 +92252,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T11:51:52-05:00",
     "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8282232": {
@@ -94821,7 +94862,7 @@
   },
   "greenhouse:Carvana:8303446": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.545787+00:00",
+    "enriched_at": "2026-12-10T22:41:33.864398+00:00",
     "external_id": "8303446",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -94832,7 +94873,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 to $39.00 per hour",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:51-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8303617": {
@@ -100073,7 +100114,7 @@
   },
   "greenhouse:Carvana:8331293": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.812413+00:00",
+    "enriched_at": "2026-12-10T22:41:33.422158+00:00",
     "external_id": "8331293",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -100084,7 +100125,7 @@
     "salary_period": "hour",
     "salary_text": "$20.00 - $25.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:53-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8331296": {
@@ -100157,7 +100198,7 @@
   },
   "greenhouse:Carvana:8331325": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.869594+00:00",
+    "enriched_at": "2026-12-10T22:41:33.364931+00:00",
     "external_id": "8331325",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -100168,12 +100209,12 @@
     "salary_period": "hour",
     "salary_text": "$25.00 - $32.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:54-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8331344": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:43.053386+00:00",
+    "enriched_at": "2026-12-10T22:41:33.519203+00:00",
     "external_id": "8331344",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -100184,7 +100225,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:54-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8331347": {
@@ -100379,7 +100420,7 @@
   },
   "greenhouse:Carvana:8331547": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.075948+00:00",
+    "enriched_at": "2026-12-10T22:41:33.775654+00:00",
     "external_id": "8331547",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -100393,7 +100434,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T10:11:58-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8331548": {
@@ -100884,7 +100925,7 @@
   },
   "greenhouse:Carvana:8334462": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:57.762360+00:00",
+    "enriched_at": "2026-12-10T22:41:33.039253+00:00",
     "external_id": "8334462",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -100895,7 +100936,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T10:59:21-05:00",
+    "source_updated_at": "2026-12-10T14:03:05-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8334511": {
@@ -103225,7 +103266,7 @@
   },
   "greenhouse:Carvana:8346129": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.891803+00:00",
+    "enriched_at": "2026-12-10T22:41:33.375274+00:00",
     "external_id": "8346129",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -103236,7 +103277,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:55-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8346161": {
@@ -106080,7 +106121,7 @@
   },
   "greenhouse:Carvana:8350028": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.834329+00:00",
+    "enriched_at": "2026-12-10T22:41:33.383512+00:00",
     "external_id": "8350028",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -106091,7 +106132,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:56-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8350031": {
@@ -108708,7 +108749,7 @@
   },
   "greenhouse:Carvana:8365985": {
     "company": "Carvana",
-    "enriched_at": "2026-11-09T22:32:43.810591+00:00",
+    "enriched_at": "2026-12-10T22:41:33.254936+00:00",
     "external_id": "8365985",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -108719,7 +108760,7 @@
     "salary_period": "hour",
     "salary_text": "$15.00 - $16.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-09T10:31:25-05:00",
+    "source_updated_at": "2026-12-10T14:06:47-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8366015": {
@@ -109209,7 +109250,7 @@
   },
   "greenhouse:Carvana:8368649": {
     "company": "Carvana",
-    "enriched_at": "2026-11-19T07:26:20.136282+00:00",
+    "enriched_at": "2026-12-10T22:41:33.746812+00:00",
     "external_id": "8368649",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -109220,7 +109261,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-18T23:13:38-05:00",
+    "source_updated_at": "2026-12-10T15:23:38-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8368710": {
@@ -109442,7 +109483,7 @@
   },
   "greenhouse:Carvana:8369015": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:38.075288+00:00",
+    "enriched_at": "2026-12-10T22:41:32.903479+00:00",
     "external_id": "8369015",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -109453,7 +109494,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:56-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8369049": {
@@ -110851,7 +110892,7 @@
   },
   "greenhouse:Carvana:8382854": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:37.826897+00:00",
+    "enriched_at": "2026-12-10T22:41:32.804681+00:00",
     "external_id": "8382854",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -110862,7 +110903,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T11:25:29-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8382856": {
@@ -111059,7 +111100,7 @@
   },
   "greenhouse:Carvana:8382901": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:57.647531+00:00",
+    "enriched_at": "2026-12-10T22:41:32.783370+00:00",
     "external_id": "8382901",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -111070,7 +111111,7 @@
     "salary_period": "hour",
     "salary_text": "$17.00 - $18.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T13:42:13-05:00",
+    "source_updated_at": "2026-12-10T11:25:14-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8382905": {
@@ -111267,7 +111308,7 @@
   },
   "greenhouse:Carvana:8383058": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:26.521027+00:00",
+    "enriched_at": "2026-12-10T22:41:32.708724+00:00",
     "external_id": "8383058",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -111278,7 +111319,7 @@
     "salary_period": "hour",
     "salary_text": "$20.00 - $31.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T13:55:09-05:00",
+    "source_updated_at": "2026-12-10T16:18:51-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8383059": {
@@ -111912,7 +111953,7 @@
   },
   "greenhouse:Carvana:8383404": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:47.021253+00:00",
+    "enriched_at": "2026-12-10T22:41:33.884197+00:00",
     "external_id": "8383404",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -111923,7 +111964,7 @@
     "salary_period": "hour",
     "salary_text": "$19-$22 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:57-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8383410": {
@@ -114095,7 +114136,7 @@
   },
   "greenhouse:Carvana:8394435": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.885134+00:00",
+    "enriched_at": "2026-12-10T22:41:33.391771+00:00",
     "external_id": "8394435",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -114106,7 +114147,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:58-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8394439": {
@@ -114476,7 +114517,7 @@
   },
   "greenhouse:Carvana:8396267": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:37.942482+00:00",
+    "enriched_at": "2026-12-10T22:41:32.832100+00:00",
     "external_id": "8396267",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -114487,7 +114528,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:02:58-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8396281": {
@@ -115133,7 +115174,7 @@
   },
   "greenhouse:Carvana:8400091": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:48.396412+00:00",
+    "enriched_at": "2026-12-10T22:41:33.943839+00:00",
     "external_id": "8400091",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -115148,7 +115189,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T09:35:46-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8400095": {
@@ -115190,7 +115231,7 @@
   },
   "greenhouse:Carvana:8400303": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.937502+00:00",
+    "enriched_at": "2026-12-10T22:41:33.466271+00:00",
     "external_id": "8400303",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -115201,7 +115242,7 @@
     "salary_period": "hour",
     "salary_text": "$20.00 - $31.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T00:59:20-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8400360": {
@@ -115498,7 +115539,7 @@
   },
   "greenhouse:Carvana:8402071": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:28.070464+00:00",
+    "enriched_at": "2026-12-10T22:41:33.063197+00:00",
     "external_id": "8402071",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -115509,7 +115550,7 @@
     "salary_period": "hour",
     "salary_text": "$15-$16 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T15:37:06-05:00",
+    "source_updated_at": "2026-12-10T13:29:51-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8402090": {
@@ -116441,7 +116482,7 @@
   },
   "greenhouse:Carvana:8403446": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:45.299422+00:00",
+    "enriched_at": "2026-12-10T22:41:33.669851+00:00",
     "external_id": "8403446",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -116452,7 +116493,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:00-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8403465": {
@@ -116505,7 +116546,7 @@
   },
   "greenhouse:Carvana:8403471": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:38.121945+00:00",
+    "enriched_at": "2026-12-10T22:41:32.911858+00:00",
     "external_id": "8403471",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -116516,12 +116557,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T17:40:47-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8403472": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:37.911052+00:00",
+    "enriched_at": "2026-12-10T22:41:32.813645+00:00",
     "external_id": "8403472",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -116532,7 +116573,7 @@
     "salary_period": "hour",
     "salary_text": "$18 - $21 / Hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:00-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8403475": {
@@ -116993,7 +117034,7 @@
   },
   "greenhouse:Carvana:8403919": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:37.926043+00:00",
+    "enriched_at": "2026-12-10T22:41:32.822618+00:00",
     "external_id": "8403919",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -117004,7 +117045,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:01-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8403960": {
@@ -117305,7 +117346,7 @@
   },
   "greenhouse:Carvana:8404271": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:43.036479+00:00",
+    "enriched_at": "2026-12-10T22:41:33.510782+00:00",
     "external_id": "8404271",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -117316,7 +117357,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 to $39.00 per hour",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:02-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8404281": {
@@ -118369,7 +118410,7 @@
   },
   "greenhouse:Carvana:8405745": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:39.828829+00:00",
+    "enriched_at": "2026-12-10T22:41:33.082499+00:00",
     "external_id": "8405745",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -118382,7 +118423,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T11:51:54-05:00",
     "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8405748": {
@@ -118457,7 +118498,7 @@
   },
   "greenhouse:Carvana:8406141": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:38.068674+00:00",
+    "enriched_at": "2026-12-10T22:41:32.895212+00:00",
     "external_id": "8406141",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -118468,7 +118509,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:02-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8406175": {
@@ -118915,7 +118956,7 @@
   },
   "greenhouse:Carvana:8406910": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.519264+00:00",
+    "enriched_at": "2026-12-10T22:41:33.845144+00:00",
     "external_id": "8406910",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -118926,7 +118967,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 - $39.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:03-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8406918": {
@@ -119036,7 +119077,7 @@
   },
   "greenhouse:Carvana:8407242": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:38.061807+00:00",
+    "enriched_at": "2026-12-10T22:41:32.886571+00:00",
     "external_id": "8407242",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119047,7 +119088,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:04-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8407261": {
@@ -119108,7 +119149,7 @@
   },
   "greenhouse:Carvana:8407333": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.482134+00:00",
+    "enriched_at": "2026-12-10T22:41:33.312908+00:00",
     "external_id": "8407333",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119119,7 +119160,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 - $27.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T17:53:55-05:00",
+    "source_updated_at": "2026-12-10T14:03:05-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8407348": {
@@ -119495,7 +119536,7 @@
   },
   "greenhouse:Carvana:8412149": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:27.942952+00:00",
+    "enriched_at": "2026-12-10T22:41:32.978352+00:00",
     "external_id": "8412149",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119506,12 +119547,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T15:25:03-05:00",
+    "source_updated_at": "2026-12-10T14:03:05-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8412212": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.533208+00:00",
+    "enriched_at": "2026-12-10T22:41:33.855722+00:00",
     "external_id": "8412212",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119522,7 +119563,7 @@
     "salary_period": "hour",
     "salary_text": "$25.00 to $39.00 per hour",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:06-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8412269": {
@@ -119585,7 +119626,7 @@
   },
   "greenhouse:Carvana:8412329": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:44.882252+00:00",
+    "enriched_at": "2026-12-10T22:41:33.607413+00:00",
     "external_id": "8412329",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119596,7 +119637,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:08-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8412382": {
@@ -119767,7 +119808,7 @@
   },
   "greenhouse:Carvana:8412619": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:44.984612+00:00",
+    "enriched_at": "2026-12-10T22:41:33.637880+00:00",
     "external_id": "8412619",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -119778,7 +119819,7 @@
     "salary_period": "hour",
     "salary_text": "$18.00- $20.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T11:19:21-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8412620": {
@@ -120044,7 +120085,7 @@
   },
   "greenhouse:Carvana:8414403": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:44.803132+00:00",
+    "enriched_at": "2026-12-10T22:41:33.590376+00:00",
     "external_id": "8414403",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120055,7 +120096,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:08-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8414417": {
@@ -120246,7 +120287,7 @@
   },
   "greenhouse:Carvana:8415047": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:38.876201+00:00",
+    "enriched_at": "2026-12-10T22:41:33.055221+00:00",
     "external_id": "8415047",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120257,7 +120298,7 @@
     "salary_period": "hour",
     "salary_text": "$17-$18 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T09:01:40-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8415076": {
@@ -120422,7 +120463,7 @@
   },
   "greenhouse:Carvana:8415697": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.847659+00:00",
+    "enriched_at": "2026-12-10T22:41:33.400008+00:00",
     "external_id": "8415697",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120433,7 +120474,7 @@
     "salary_period": "hour",
     "salary_text": "$20.00 - $31.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:08-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8415734": {
@@ -120522,7 +120563,7 @@
   },
   "greenhouse:Carvana:8417028": {
     "company": "Carvana",
-    "enriched_at": "2026-12-02T02:27:00.930018+00:00",
+    "enriched_at": "2026-12-10T22:41:32.860415+00:00",
     "external_id": "8417028",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120533,7 +120574,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T12:26:37-05:00",
+    "source_updated_at": "2026-12-10T14:03:10-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8417121": {
@@ -120806,7 +120847,7 @@
   },
   "greenhouse:Carvana:8417655": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:43.016278+00:00",
+    "enriched_at": "2026-12-10T22:41:33.485768+00:00",
     "external_id": "8417655",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120817,7 +120858,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T11:38:31-05:00",
+    "source_updated_at": "2026-12-10T14:03:10-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8417684": {
@@ -120956,7 +120997,7 @@
   },
   "greenhouse:Carvana:8418008": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:27.527426+00:00",
+    "enriched_at": "2026-12-10T22:41:32.869436+00:00",
     "external_id": "8418008",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -120967,7 +121008,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T09:09:37-05:00",
+    "source_updated_at": "2026-12-10T14:03:11-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8418071": {
@@ -121252,7 +121293,7 @@
   },
   "greenhouse:Carvana:8421310": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.917040+00:00",
+    "enriched_at": "2026-12-10T22:41:33.432407+00:00",
     "external_id": "8421310",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -121263,7 +121304,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T12:57:45-05:00",
+    "source_updated_at": "2026-12-10T14:03:12-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8421406": {
@@ -121364,7 +121405,7 @@
   },
   "greenhouse:Carvana:8421614": {
     "company": "Carvana",
-    "enriched_at": "2026-12-03T07:17:40.792313+00:00",
+    "enriched_at": "2026-12-10T22:41:32.849565+00:00",
     "external_id": "8421614",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -121375,7 +121416,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-02T14:28:39-05:00",
+    "source_updated_at": "2026-12-10T14:03:13-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8429632": {
@@ -121990,7 +122031,7 @@
   },
   "greenhouse:Carvana:8430103": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.945889+00:00",
+    "enriched_at": "2026-12-10T22:41:33.873367+00:00",
     "external_id": "8430103",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -122001,7 +122042,7 @@
     "salary_period": "hour",
     "salary_text": "$26-$41 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T12:30:41-05:00",
+    "source_updated_at": "2026-12-10T14:03:13-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8430144": {
@@ -122038,7 +122079,7 @@
   },
   "greenhouse:Carvana:8430152": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:42.946277+00:00",
+    "enriched_at": "2026-12-10T22:41:33.477251+00:00",
     "external_id": "8430152",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -122049,7 +122090,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T12:35:52-05:00",
+    "source_updated_at": "2026-12-10T16:44:53-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8430153": {
@@ -122166,7 +122207,7 @@
   },
   "greenhouse:Carvana:8430193": {
     "company": "Carvana",
-    "enriched_at": "2026-12-01T02:03:46.473826+00:00",
+    "enriched_at": "2026-12-10T22:41:33.828213+00:00",
     "external_id": "8430193",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -122177,7 +122218,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-30T12:47:57-05:00",
+    "source_updated_at": "2026-12-10T14:03:14-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8430194": {
@@ -122744,7 +122785,7 @@
   },
   "greenhouse:Carvana:8431137": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.504121+00:00",
+    "enriched_at": "2026-12-10T22:41:33.334549+00:00",
     "external_id": "8431137",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -122755,7 +122796,7 @@
     "salary_period": "hour",
     "salary_text": "$18.50-$20.50 Hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T09:31:47-05:00",
+    "source_updated_at": "2026-12-10T14:03:15-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8431171": {
@@ -123058,7 +123099,7 @@
   },
   "greenhouse:Carvana:8433701": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T20:51:19.364391+00:00",
+    "enriched_at": "2026-12-10T22:41:33.736532+00:00",
     "external_id": "8433701",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -123069,12 +123110,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-04T11:29:26-05:00",
+    "source_updated_at": "2026-12-10T14:03:16-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8433759": {
     "company": "Carvana",
-    "enriched_at": "2026-12-02T02:27:01.318741+00:00",
+    "enriched_at": "2026-12-10T22:41:33.615655+00:00",
     "external_id": "8433759",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -123090,12 +123131,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T11:52:57-05:00",
+    "source_updated_at": "2026-12-10T16:32:51-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8433826": {
     "company": "Carvana",
-    "enriched_at": "2026-12-02T02:27:01.504021+00:00",
+    "enriched_at": "2026-12-10T22:41:33.900913+00:00",
     "external_id": "8433826",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -123106,7 +123147,7 @@
     "salary_period": "hour",
     "salary_text": "$19.00 - $23.00/hour",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T11:37:36-05:00",
+    "source_updated_at": "2026-12-10T14:03:16-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8433851": {
@@ -123237,7 +123278,7 @@
   },
   "greenhouse:Carvana:8434708": {
     "company": "Carvana",
-    "enriched_at": "2026-12-02T02:27:00.993563+00:00",
+    "enriched_at": "2026-12-10T22:41:33.047221+00:00",
     "external_id": "8434708",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -123248,7 +123289,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:55:18-05:00",
+    "source_updated_at": "2026-12-10T09:00:48-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8434853": {
@@ -123693,7 +123734,7 @@
   },
   "greenhouse:Carvana:8435672": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.579480+00:00",
+    "enriched_at": "2026-12-10T22:41:33.440834+00:00",
     "external_id": "8435672",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -123704,7 +123745,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T16:18:57-05:00",
+    "source_updated_at": "2026-12-10T14:03:17-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8435902": {
@@ -124037,7 +124078,7 @@
   },
   "greenhouse:Carvana:8438466": {
     "company": "Carvana",
-    "enriched_at": "2026-12-03T07:17:41.067539+00:00",
+    "enriched_at": "2026-12-10T22:41:33.457910+00:00",
     "external_id": "8438466",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124048,7 +124089,7 @@
     "salary_period": "hour",
     "salary_text": "$24-$36 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-02T12:52:45-05:00",
+    "source_updated_at": "2026-12-10T14:03:18-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8438473": {
@@ -124069,7 +124110,7 @@
   },
   "greenhouse:Carvana:8438477": {
     "company": "Carvana",
-    "enriched_at": "2026-12-03T07:17:41.059808+00:00",
+    "enriched_at": "2026-12-10T22:41:33.410490+00:00",
     "external_id": "8438477",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124080,7 +124121,7 @@
     "salary_period": "hour",
     "salary_text": "$22.00 - $35.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-02T12:56:54-05:00",
+    "source_updated_at": "2026-12-10T14:03:19-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8438479": {
@@ -124137,7 +124178,7 @@
   },
   "greenhouse:Carvana:8438501": {
     "company": "Carvana",
-    "enriched_at": "2026-12-03T07:17:41.047833+00:00",
+    "enriched_at": "2026-12-10T22:41:33.355792+00:00",
     "external_id": "8438501",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124148,7 +124189,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-02T13:02:13-05:00",
+    "source_updated_at": "2026-12-10T14:03:19-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8438513": {
@@ -124217,7 +124258,7 @@
   },
   "greenhouse:Carvana:8438547": {
     "company": "Carvana",
-    "enriched_at": "2026-12-03T07:17:41.226377+00:00",
+    "enriched_at": "2026-12-10T22:41:33.819564+00:00",
     "external_id": "8438547",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124228,7 +124269,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-02T13:11:00-05:00",
+    "source_updated_at": "2026-12-10T14:03:20-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8438549": {
@@ -124469,7 +124510,7 @@
   },
   "greenhouse:Carvana:8438756": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T20:51:18.967382+00:00",
+    "enriched_at": "2026-12-10T22:41:32.840884+00:00",
     "external_id": "8438756",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124480,7 +124521,7 @@
     "salary_period": "hour",
     "salary_text": "$21.00 - $32.50 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-04T11:42:24-05:00",
+    "source_updated_at": "2026-12-10T14:03:21-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8438802": {
@@ -124902,7 +124943,7 @@
   },
   "greenhouse:Carvana:8442484": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:57.551955+00:00",
+    "enriched_at": "2026-12-10T22:41:32.717722+00:00",
     "external_id": "8442484",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124913,7 +124954,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T11:21:19-05:00",
+    "source_updated_at": "2026-12-10T11:02:01-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8442522": {
@@ -124934,7 +124975,7 @@
   },
   "greenhouse:Carvana:8442531": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:28.216340+00:00",
+    "enriched_at": "2026-12-10T22:41:33.178711+00:00",
     "external_id": "8442531",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -124945,7 +124986,7 @@
     "salary_period": "hour",
     "salary_text": "$20.00 - $25.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T13:59:17-05:00",
+    "source_updated_at": "2026-12-10T16:03:52-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8442534": {
@@ -125522,7 +125563,7 @@
   },
   "greenhouse:Carvana:8442938": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:58.465495+00:00",
+    "enriched_at": "2026-12-10T22:41:33.563222+00:00",
     "external_id": "8442938",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -125532,17 +125573,17 @@
       "legal"
     ],
     "salary_currency": "USD",
-    "salary_max": 17.0,
-    "salary_min": 16.5,
+    "salary_max": 19.0,
+    "salary_min": 18.5,
     "salary_period": "hour",
-    "salary_text": "$16.50-$17 hourly",
+    "salary_text": "$18.50-$19 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T12:31:53-05:00",
+    "source_updated_at": "2026-12-10T10:05:35-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8442958": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:58.483189+00:00",
+    "enriched_at": "2026-12-10T22:41:33.577189+00:00",
     "external_id": "8442958",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -125552,12 +125593,12 @@
       "legal"
     ],
     "salary_currency": "USD",
-    "salary_max": 18.0,
-    "salary_min": 17.5,
+    "salary_max": 20.0,
+    "salary_min": 19.5,
     "salary_period": "hour",
-    "salary_text": "$17.50-$18 hourly",
+    "salary_text": "$19.50-$20 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T12:37:31-05:00",
+    "source_updated_at": "2026-12-10T10:06:38-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8442990": {
@@ -126387,7 +126428,7 @@
   },
   "greenhouse:Carvana:8444166": {
     "company": "Carvana",
-    "enriched_at": "2026-12-04T07:57:57.750815+00:00",
+    "enriched_at": "2026-12-10T22:41:33.006122+00:00",
     "external_id": "8444166",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -126398,7 +126439,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-03T17:06:37-05:00",
+    "source_updated_at": "2026-12-10T14:03:22-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8444167": {
@@ -127923,7 +127964,7 @@
   },
   "greenhouse:Carvana:8458008": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:27.862672+00:00",
+    "enriched_at": "2026-12-10T22:41:32.996866+00:00",
     "external_id": "8458008",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -127934,7 +127975,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T11:14:08-05:00",
+    "source_updated_at": "2026-12-10T14:03:23-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8458060": {
@@ -127955,7 +127996,7 @@
   },
   "greenhouse:Carvana:8458063": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.920762+00:00",
+    "enriched_at": "2026-12-10T22:41:33.892514+00:00",
     "external_id": "8458063",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -127966,12 +128007,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T13:53:05-05:00",
+    "source_updated_at": "2026-12-10T14:03:24-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8458102": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:27.847846+00:00",
+    "enriched_at": "2026-12-10T22:41:32.987609+00:00",
     "external_id": "8458102",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -127982,7 +128023,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T11:15:42-05:00",
+    "source_updated_at": "2026-12-10T14:03:25-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8458117": {
@@ -128007,7 +128048,7 @@
   },
   "greenhouse:Carvana:8458118": {
     "company": "Carvana",
-    "enriched_at": "2026-12-10T03:02:28.480981+00:00",
+    "enriched_at": "2026-12-10T22:41:33.324881+00:00",
     "external_id": "8458118",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -128018,7 +128059,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T11:16:36-05:00",
+    "source_updated_at": "2026-12-10T14:03:26-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8458125": {
@@ -128105,7 +128146,7 @@
   },
   "greenhouse:Carvana:8458246": {
     "company": "Carvana",
-    "enriched_at": "2026-12-08T02:01:30.782647+00:00",
+    "enriched_at": "2026-12-10T22:41:33.678273+00:00",
     "external_id": "8458246",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -128115,12 +128156,12 @@
       "legal"
     ],
     "salary_currency": "USD",
-    "salary_max": 20.0,
+    "salary_max": 19.0,
     "salary_min": 18.0,
     "salary_period": "hour",
-    "salary_text": "$18-$20 hourly",
+    "salary_text": "$18-$19 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T14:27:51-05:00",
+    "source_updated_at": "2026-12-10T15:19:22-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8458262": {
@@ -128675,7 +128716,7 @@
   },
   "greenhouse:Carvana:8463676": {
     "company": "Carvana",
-    "enriched_at": "2026-12-09T11:20:59.813586+00:00",
+    "enriched_at": "2026-12-10T22:41:33.293006+00:00",
     "external_id": "8463676",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -128686,7 +128727,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T18:40:15-05:00",
+    "source_updated_at": "2026-12-10T14:03:27-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8463734": {
@@ -128796,7 +128837,7 @@
   },
   "greenhouse:Carvana:8464023": {
     "company": "Carvana",
-    "enriched_at": "2026-12-09T11:20:59.695442+00:00",
+    "enriched_at": "2026-12-10T22:41:32.943429+00:00",
     "external_id": "8464023",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -128807,7 +128848,7 @@
     "salary_period": "hour",
     "salary_text": "$17.00 - $21.00 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T18:41:05-05:00",
+    "source_updated_at": "2026-12-10T14:03:28-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8464035": {
@@ -128940,7 +128981,7 @@
   },
   "greenhouse:Carvana:8464337": {
     "company": "Carvana",
-    "enriched_at": "2026-12-09T11:20:59.680121+00:00",
+    "enriched_at": "2026-12-10T22:41:32.878242+00:00",
     "external_id": "8464337",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -128951,7 +128992,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T14:12:28-05:00",
+    "source_updated_at": "2026-12-10T14:03:28-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8464366": {
@@ -129081,7 +129122,7 @@
   },
   "greenhouse:Carvana:8464661": {
     "company": "Carvana",
-    "enriched_at": "2026-12-09T11:20:59.770341+00:00",
+    "enriched_at": "2026-12-10T22:41:33.156478+00:00",
     "external_id": "8464661",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -129094,7 +129135,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T15:21:52-05:00",
+    "source_updated_at": "2026-12-10T16:17:11-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8464887": {
@@ -129757,6 +129798,691 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-09T19:02:33-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473229": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.527475+00:00",
+    "external_id": "8473229",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T14:36:18-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473300": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.543934+00:00",
+    "external_id": "8473300",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 17.0,
+    "salary_min": 16.0,
+    "salary_period": "hour",
+    "salary_text": "$16-$17 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T10:05:45-05:00",
+    "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473307": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.740138+00:00",
+    "external_id": "8473307",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T10:11:44-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473313": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.167371+00:00",
+    "external_id": "8473313",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T10:13:29-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473352": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.922484+00:00",
+    "external_id": "8473352",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T10:28:56-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473367": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.799374+00:00",
+    "external_id": "8473367",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 14.5,
+    "salary_min": 14.0,
+    "salary_period": "hour",
+    "salary_text": "$14-$14.50 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T10:32:48-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473413": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.344305+00:00",
+    "external_id": "8473413",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:02:57-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473419": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.774730+00:00",
+    "external_id": "8473419",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:06:28-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473437": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.647926+00:00",
+    "external_id": "8473437",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 29.5,
+    "salary_min": 19.5,
+    "salary_period": "hour",
+    "salary_text": "$19.50 - $29.50 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:33:24-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473443": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.129023+00:00",
+    "external_id": "8473443",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 19.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19.00 per hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:23:21-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473447": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.790077+00:00",
+    "external_id": "8473447",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:21:46-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473448": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.968571+00:00",
+    "external_id": "8473448",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 23.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19 - $23 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:22:16-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473455": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.658905+00:00",
+    "external_id": "8473455",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 29.5,
+    "salary_min": 19.5,
+    "salary_period": "hour",
+    "salary_text": "$19.50 - $29.50 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:33:32-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473456": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.756459+00:00",
+    "external_id": "8473456",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:24:39-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473507": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.751335+00:00",
+    "external_id": "8473507",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 21.5,
+    "salary_min": 19.5,
+    "salary_period": "hour",
+    "salary_text": "$19.50 - $21.50 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:39:14-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473542": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.728379+00:00",
+    "external_id": "8473542",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 21.5,
+    "salary_min": 19.5,
+    "salary_period": "hour",
+    "salary_text": "$19.50 - $21.50 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:41:35-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473566": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.302819+00:00",
+    "external_id": "8473566",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:50:38-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473569": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.957861+00:00",
+    "external_id": "8473569",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 17.0,
+    "salary_period": "hour",
+    "salary_text": "$17.00 - $21.00 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:54:35-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473580": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.911179+00:00",
+    "external_id": "8473580",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T12:08:40-05:00",
+    "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473591": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.117104+00:00",
+    "external_id": "8473591",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T12:08:07-05:00",
+    "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473652": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.216646+00:00",
+    "external_id": "8473652",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T12:20:02-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473656": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.226164+00:00",
+    "external_id": "8473656",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T12:25:24-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473769": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.598718+00:00",
+    "external_id": "8473769",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T13:00:02-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473805": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.105019+00:00",
+    "external_id": "8473805",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19-$21 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T13:10:08-05:00",
+    "sponsorship_evidence": "</em>This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473836": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.275378+00:00",
+    "external_id": "8473836",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T13:25:03-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473839": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.207171+00:00",
+    "external_id": "8473839",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T13:26:43-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8473906": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.535954+00:00",
+    "external_id": "8473906",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 18.0,
+    "salary_min": 17.0,
+    "salary_period": "hour",
+    "salary_text": "$17-$18 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T13:49:23-05:00",
+    "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474003": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.551996+00:00",
+    "external_id": "8474003",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 17.0,
+    "salary_min": 16.0,
+    "salary_period": "hour",
+    "salary_text": "$16.00 - $17.00 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T14:11:34-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474401": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.235674+00:00",
+    "external_id": "8474401",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:04:53-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474412": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.923087+00:00",
+    "external_id": "8474412",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:15:10-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474415": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.188168+00:00",
+    "external_id": "8474415",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:14:13-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474418": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.691657+00:00",
+    "external_id": "8474418",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:16:08-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474426": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.197772+00:00",
+    "external_id": "8474426",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:19:29-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474432": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.702499+00:00",
+    "external_id": "8474432",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 17.0,
+    "salary_min": 16.0,
+    "salary_period": "hour",
+    "salary_text": "$16.00 - $17.00 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:22:16-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474435": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.628421+00:00",
+    "external_id": "8474435",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:24:14-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474437": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.245233+00:00",
+    "external_id": "8474437",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 16.0,
+    "salary_min": 15.0,
+    "salary_period": "hour",
+    "salary_text": "$15.00 - $16.00 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:26:32-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474439": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.284218+00:00",
+    "external_id": "8474439",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:28:15-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474452": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:33.766074+00:00",
+    "external_id": "8474452",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:31:11-05:00",
+    "sponsorship_evidence": "This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474581": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.933361+00:00",
+    "external_id": "8474581",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "human resources",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:54:13-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474592": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.793341+00:00",
+    "external_id": "8474592",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T17:08:17-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8474602": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-10T22:41:32.763346+00:00",
+    "external_id": "8474602",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T17:07:03-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
   "greenhouse:Coupang:3887444": {
@@ -135400,6 +136126,29 @@
     "source_updated_at": "2026-12-01T13:33:03-05:00",
     "sponsorship_evidence": ""
   },
+  "greenhouse:DoorDash:7283360": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.406671+00:00",
+    "external_id": "7283360",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 75.0,
+    "salary_min": 75.0,
+    "salary_period": "month",
+    "salary_text": "$75/month",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T14:24:11-05:00",
+    "sponsorship_evidence": ""
+  },
   "greenhouse:DoorDash:7306668": {
     "company": "DoorDash",
     "enriched_at": "2026-12-08T18:21:40.201227+00:00",
@@ -136184,6 +136933,29 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-08-28T17:12:06-04:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:7520707": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.426276+00:00",
+    "external_id": "7520707",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 75.0,
+    "salary_min": 75.0,
+    "salary_period": "month",
+    "salary_text": "$75/month",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:43:56-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:7525219": {
@@ -144306,7 +145078,7 @@
   },
   "greenhouse:DoorDash:8096911": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-08T18:21:38.380433+00:00",
+    "enriched_at": "2026-12-10T22:38:45.288595+00:00",
     "external_id": "8096911",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -144326,7 +145098,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T03:18:13-05:00",
+    "source_updated_at": "2026-12-10T17:16:34-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8096944": {
@@ -152795,7 +153567,7 @@
   },
   "greenhouse:DoorDash:8265033": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:06.966442+00:00",
+    "enriched_at": "2026-12-10T22:38:45.341855+00:00",
     "external_id": "8265033",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -152809,8 +153581,7 @@
       "procurement",
       "recruiting",
       "compliance",
-      "legal",
-      "contracts"
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -152818,7 +153589,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-10T08:01:05-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8265444": {
@@ -154492,7 +155263,7 @@
   },
   "greenhouse:DoorDash:8319110": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:05.383034+00:00",
+    "enriched_at": "2026-12-10T22:38:45.252122+00:00",
     "external_id": "8319110",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -154510,7 +155281,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-10T10:00:53-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8319116": {
@@ -155790,7 +156561,7 @@
   },
   "greenhouse:DoorDash:8359503": {
     "company": "DoorDash",
-    "enriched_at": "2026-11-12T00:41:34.946136+00:00",
+    "enriched_at": "2026-12-10T22:38:45.445775+00:00",
     "external_id": "8359503",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -155808,7 +156579,7 @@
     "salary_period": "month",
     "salary_text": "$75/month",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-11T14:55:02-05:00",
+    "source_updated_at": "2026-12-10T16:44:55-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8359599": {
@@ -155962,7 +156733,7 @@
   },
   "greenhouse:DoorDash:8360390": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:05.359292+00:00",
+    "enriched_at": "2026-12-10T22:38:45.233816+00:00",
     "external_id": "8360390",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -155980,7 +156751,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-10T10:02:05-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8360552": {
@@ -156429,7 +157200,7 @@
   },
   "greenhouse:DoorDash:8384214": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-10T02:59:08.105783+00:00",
+    "enriched_at": "2026-12-10T22:38:45.322104+00:00",
     "external_id": "8384214",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -156450,7 +157221,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-09T16:52:32-05:00",
+    "source_updated_at": "2026-12-10T15:52:02-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8384411": {
@@ -156629,7 +157400,7 @@
   },
   "greenhouse:DoorDash:8394370": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:05.394971+00:00",
+    "enriched_at": "2026-12-10T22:38:45.270404+00:00",
     "external_id": "8394370",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -156647,25 +157418,24 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-10T09:58:00-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8396300": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:07.447960+00:00",
+    "enriched_at": "2026-12-10T22:38:45.358104+00:00",
     "external_id": "8396300",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "SQL",
       "Excel",
       "audit",
       "logistics",
       "sales",
-      "CRM",
       "recruiting",
       "compliance",
-      "legal"
+      "legal",
+      "contracts"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -156673,7 +157443,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-10T17:21:41-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8396696": {
@@ -157819,7 +158589,7 @@
   },
   "greenhouse:DoorDash:8458310": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-08T18:21:40.943472+00:00",
+    "enriched_at": "2026-12-10T22:38:45.465345+00:00",
     "external_id": "8458310",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -157837,7 +158607,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-08T10:29:03-05:00",
+    "source_updated_at": "2026-12-10T10:12:08-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8463800": {
@@ -157940,6 +158710,126 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-09T05:28:58-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8471550": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.483216+00:00",
+    "external_id": "8471550",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T01:40:34-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8471575": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.390863+00:00",
+    "external_id": "8471575",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 75.0,
+    "salary_min": 75.0,
+    "salary_period": "month",
+    "salary_text": "$75/month",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T15:09:32-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8472859": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.374780+00:00",
+    "external_id": "8472859",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T08:44:56-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8473322": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.212407+00:00",
+    "external_id": "8473322",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "supply chain",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T16:04:04-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8474545": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-10T22:38:45.305320+00:00",
+    "external_id": "8474545",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "data science",
+      "Excel",
+      "audit",
+      "risk management",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T17:03:06-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:3083308": {
@@ -164274,7 +165164,7 @@
   },
   "greenhouse:Oscar Health:8154908": {
     "company": "Oscar Health",
-    "enriched_at": "2026-12-02T02:27:01.960629+00:00",
+    "enriched_at": "2026-12-10T22:41:34.115892+00:00",
     "external_id": "8154908",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -164289,17 +165179,17 @@
       "contracts"
     ],
     "salary_currency": "USD",
-    "salary_max": 120629.0,
-    "salary_min": 91908.0,
+    "salary_max": 123006.0,
+    "salary_min": 93719.0,
     "salary_period": "year",
-    "salary_text": "$91,908 - $120,629 per year",
+    "salary_text": "$93,719 - $123,006 per year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T15:38:10-05:00",
+    "source_updated_at": "2026-12-10T13:10:18-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8154911": {
     "company": "Oscar Health",
-    "enriched_at": "2026-12-02T02:27:01.968833+00:00",
+    "enriched_at": "2026-12-10T22:41:34.127495+00:00",
     "external_id": "8154911",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -164314,12 +165204,12 @@
       "contracts"
     ],
     "salary_currency": "USD",
-    "salary_max": 108566.0,
-    "salary_min": 82717.0,
+    "salary_max": 111823.0,
+    "salary_min": 85199.0,
     "salary_period": "year",
-    "salary_text": "$82,717 - $108,566 per year",
+    "salary_text": "$85,199 - $111,823 per year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T15:38:10-05:00",
+    "source_updated_at": "2026-12-10T13:11:39-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8157105": {
@@ -167371,7 +168261,7 @@
   },
   "greenhouse:Oscar Health:8257089": {
     "company": "Oscar Health",
-    "enriched_at": "2026-12-02T02:27:01.945822+00:00",
+    "enriched_at": "2026-12-10T22:41:34.106019+00:00",
     "external_id": "8257089",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -167383,12 +168273,12 @@
       "legal"
     ],
     "salary_currency": "USD",
-    "salary_max": 260820.0,
-    "salary_min": 198720.0,
+    "salary_max": 265958.0,
+    "salary_min": 202634.0,
     "salary_period": "year",
-    "salary_text": "$198,720 - $260,820 per year",
+    "salary_text": "$202,634 - $265,958 per year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T15:43:45-05:00",
+    "source_updated_at": "2026-12-10T13:36:27-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8257508": {
@@ -169761,7 +170651,7 @@
   },
   "greenhouse:Oscar Health:8394175": {
     "company": "Oscar Health",
-    "enriched_at": "2026-12-05T07:46:16.013026+00:00",
+    "enriched_at": "2026-12-10T22:41:34.085206+00:00",
     "external_id": "8394175",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -169782,7 +170672,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-04T16:06:36-05:00",
+    "source_updated_at": "2026-12-10T13:08:00-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8394185": {
@@ -170659,7 +171549,7 @@
   },
   "greenhouse:Oscar Health:8448211": {
     "company": "Oscar Health",
-    "enriched_at": "2026-12-05T07:46:16.023676+00:00",
+    "enriched_at": "2026-12-10T22:41:34.095608+00:00",
     "external_id": "8448211",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -170680,7 +171570,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-04T16:26:00-05:00",
+    "source_updated_at": "2026-12-10T13:07:45-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8448443": {
@@ -170773,6 +171663,27 @@
     "salary_text": "$101,844 - $133,670 per year",
     "source": "greenhouse",
     "source_updated_at": "2026-12-08T13:13:46-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Oscar Health:8448659": {
+    "company": "Oscar Health",
+    "enriched_at": "2026-12-10T22:41:34.138956+00:00",
+    "external_id": "8448659",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 199468.0,
+    "salary_min": 145068.0,
+    "salary_period": "year",
+    "salary_text": "$145,068 - $199,468 per year",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-10T11:45:18-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:8458688": {
@@ -252366,6 +253277,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": "g 3+ years of experience in the Auto Finance industry At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
   },
+  "workday:Capital One:/job/Annandale-VA/Full-Time-Branch-Ambassador---Annandale_R1007338-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.628374+00:00",
+    "external_id": "/job/Annandale-VA/Full-Time-Branch-Ambassador---Annandale_R1007338-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "audit",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "king for? Let\u2019s build the future of banking together! At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
   "workday:Capital One:/job/Annapolis-MD/Full-Time-Branch-Ambassador---Annapolis_R246286": {
     "company": "Capital One",
     "enriched_at": "2026-08-29T07:04:29.744939+00:00",
@@ -258947,6 +259880,30 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Capital One:/job/McLean-VA/Data-Engineer-5_R1007431-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.574030+00:00",
+    "external_id": "/job/McLean-VA/Data-Engineer-5_R1007431-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "SQL",
+      "analytics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
+  },
   "workday:Capital One:/job/McLean-VA/Director--Business-Card---Payments-Finance--FP-A-_R1005433-1": {
     "company": "Capital One",
     "enriched_at": "2026-12-05T07:44:41.240360+00:00",
@@ -260130,6 +261087,35 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-5---Sr-Manager--Individual-Contributor----Enterprise-Technology--AWS--Java--GoLang--Spring-Boot-_R1007216-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.616805+00:00",
+    "external_id": "/job/McLean-VA/Full-Stack-Engineer-5---Sr-Manager--Individual-Contributor----Enterprise-Technology--AWS--Java--GoLang--Spring-Boot-_R1007216-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Go",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-5_R1004611-2": {
     "company": "Capital One",
@@ -268526,7 +269512,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1": {
     "company": "Capital One",
-    "enriched_at": "2026-11-03T14:12:07.451179+00:00",
+    "enriched_at": "2026-12-10T22:39:27.539249+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Scientist---Credit-Line-Increase-Program_R1002337-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -268538,7 +269524,8 @@
       "data science",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -269455,6 +270442,28 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Capital One:/job/McLean-VA/Senior-Director--Compliance_R1006171-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.606215+00:00",
+    "external_id": "/job/McLean-VA/Senior-Director--Compliance_R1006171-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "audit",
+      "risk management",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "erred Qualifications: Juris Doctor or Master\u2019s degree At this time, Capital one will not sponsor a new applicant for employment authorization for this position."
   },
   "workday:Capital One:/job/McLean-VA/Senior-Director--Crisis-Management_R999142-2": {
     "company": "Capital One",
@@ -270475,6 +271484,32 @@
       "analytics",
       "recruiting",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Capital One:/job/McLean-VA/Senior-Manager-Front-end-Engineer_R1007345-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.589752+00:00",
+    "external_id": "/job/McLean-VA/Senior-Manager-Front-end-Engineer_R1007345-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "TypeScript",
+      "React",
+      "data science",
+      "analytics",
+      "risk management",
+      "recruiting",
+      "compliance",
+      "legal",
+      "contracts"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -272031,6 +273066,64 @@
     "company": "Capital One",
     "enriched_at": "2026-12-05T07:44:43.362527+00:00",
     "external_id": "/job/New-York-NY/Full-Stack-Engineer-4--Bank-Technology-_R1004522-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.562840+00:00",
+    "external_id": "/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.551654+00:00",
+    "external_id": "/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
@@ -275886,6 +276979,31 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "least 1 year experience working with external vendors At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
+  },
+  "workday:Capital One:/job/Plano-TX/Business-Manager---Auto-Strategy_R246105": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.644898+00:00",
+    "external_id": "/job/Plano-TX/Business-Manager---Auto-Strategy_R246105",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "accounting",
+      "risk management",
+      "mechanical engineering",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Capital One:/job/Plano-TX/Business-Manager_R248901-1": {
     "company": "Capital One",
@@ -281090,6 +282208,28 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
+  },
+  "workday:Capital One:/job/Plano-TX/Principal-Associate--Project-Manager_R1007376-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.527832+00:00",
+    "external_id": "/job/Plano-TX/Principal-Associate--Project-Manager_R1007376-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "risk management",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anagement PMP, Lean, Agile or Six Sigma certification At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
   },
   "workday:Capital One:/job/Plano-TX/Principal-Associate--Risk-Advisor--Auto-_R248647-2": {
     "company": "Capital One",
@@ -288560,6 +289700,30 @@
     "source_updated_at": "",
     "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
   },
+  "workday:Capital One:/job/San-Jose-CA/AI-Engineer-3_R1007403-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.581976+00:00",
+    "external_id": "/job/San-Jose-CA/AI-Engineer-3_R1007403-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "AWS",
+      "electrical engineering",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 199400.0,
+    "salary_min": 187075.0,
+    "salary_period": "year",
+    "salary_text": "$187,075 to $199,400 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
   "workday:Capital One:/job/San-Jose-CA/Full-Stack-Engineer-5_R1007013-1": {
     "company": "Capital One",
     "enriched_at": "2026-12-08T01:59:14.576649+00:00",
@@ -288799,6 +289963,28 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "automotive financing or advertising media industries At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
+  },
+  "workday:Capital One:/job/Seattle-WA/Senior-Director--Solutions-Architecture_R1007461-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-10T22:39:27.518836+00:00",
+    "external_id": "/job/Seattle-WA/Senior-Director--Solutions-Architecture_R1007461-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "analytics",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "At this time, Capital One will not sponsor a new applicant for employment authorization for this position."
   },
   "workday:Capital One:/job/Shirley-NY/Full-Time-Branch-Ambassador---Eastern-Suffolk-Area_R1006292-2": {
     "company": "Capital One",
@@ -634597,6 +635783,31 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Mastercard:/job/New-York-City-New-York/Lead-Software-Engineer_R-294264": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-10T22:39:35.839833+00:00",
+    "external_id": "/job/New-York-City-New-York/Lead-Software-Engineer_R-294264",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Java",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "PostgreSQL",
+      "talent acquisition",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Mastercard:/job/New-York-City-New-York/Manager---Commercial-Partnerships_R-287175-1": {
     "company": "Mastercard",
     "enriched_at": "2026-09-21T22:00:21.676408+00:00",
@@ -635781,6 +636992,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Mastercard:/job/OFallon-Missouri/Engineer-II--Security-Infrastructure-Engineering---Architecture_R-295834-1": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-10T22:39:35.839506+00:00",
+    "external_id": "/job/OFallon-Missouri/Engineer-II--Security-Infrastructure-Engineering---Architecture_R-295834-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Mastercard:/job/OFallon-Missouri/Lead--AI-Security-Engineer_R-282736-1": {
     "company": "Mastercard",
     "enriched_at": "2026-08-17T13:07:25.793516+00:00",
@@ -636634,6 +637861,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Mastercard:/job/OFallon-Missouri/Manager--Controller--Technology_R-294747-1": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-10T22:39:35.839771+00:00",
+    "external_id": "/job/OFallon-Missouri/Manager--Controller--Technology_R-294747-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Mastercard:/job/OFallon-Missouri/Manager--Finance-Business-Partner_R-289292": {
     "company": "Mastercard",
     "enriched_at": "2026-09-18T20:55:51.756869+00:00",
@@ -637200,6 +638443,22 @@
       "Docker",
       "Kubernetes"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/OFallon-Missouri/Principal-Software-Engineer_R-289170": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-10T22:39:35.855257+00:00",
+    "external_id": "/job/OFallon-Missouri/Principal-Software-Engineer_R-289170",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -638257,7 +639516,7 @@
   },
   "workday:Mastercard:/job/OFallon-Missouri/Senior-Software-Engineer_R-289666": {
     "company": "Mastercard",
-    "enriched_at": "2026-10-26T22:41:53.480649+00:00",
+    "enriched_at": "2026-12-10T22:39:35.855332+00:00",
     "external_id": "/job/OFallon-Missouri/Senior-Software-Engineer_R-289666",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -640590,6 +641849,22 @@
     "company": "Mastercard",
     "enriched_at": "2026-10-16T21:09:44.183160+00:00",
     "external_id": "/job/Purchase-New-York/Manager--Business-Administration_R-291000",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/Purchase-New-York/Manager--Business-Development--Global-Small-Business-Ecosystem-Activation-_R-291778": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-10T22:39:35.839662+00:00",
+    "external_id": "/job/Purchase-New-York/Manager--Business-Development--Global-Small-Business-Ecosystem-Activation-_R-291778",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -1204478,6 +1205753,29 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/California---San-Francisco/Director--Agentic-Onboarding_JR370555": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.888241+00:00",
+    "external_id": "/job/California---San-Francisco/Director--Agentic-Onboarding_JR370555",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "risk management",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 261500.0,
+    "salary_min": 164000.0,
+    "salary_period": "year",
+    "salary_text": "$164,000 - $261,500 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/California---San-Francisco/Director--Data-Quality---Trust_JR368431": {
     "company": "Salesforce",
     "enriched_at": "2026-12-04T20:48:56.249338+00:00",
@@ -1205569,6 +1206867,31 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/California---San-Francisco/Manager--Treasury_JR370429": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.943708+00:00",
+    "external_id": "/job/California---San-Francisco/Manager--Treasury_JR370429",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "accounting",
+      "tax",
+      "sales",
+      "CRM",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 177600.0,
+    "salary_min": 117400.0,
+    "salary_period": "year",
+    "salary_text": "$117,400 - $177,600 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/California---San-Francisco/Marketing-Operations-Associate-Analyst_JR357952-1": {
     "company": "Salesforce",
     "enriched_at": "2026-08-27T22:15:29.805937+00:00",
@@ -1205897,6 +1207220,28 @@
     "salary_min": 148500.0,
     "salary_period": "year",
     "salary_text": "$148,500 - $223,900 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/California---San-Francisco/Product-Marketing-Director_JR370583": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:54.006786+00:00",
+    "external_id": "/job/California---San-Francisco/Product-Marketing-Director_JR370583",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 261500.0,
+    "salary_min": 164000.0,
+    "salary_period": "year",
+    "salary_text": "$164,000 - $261,500 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1206382,6 +1207727,31 @@
     "salary_min": 150100.0,
     "salary_period": "year",
     "salary_text": "$150,100 - $227,000 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:54.057199+00:00",
+    "external_id": "/job/California---San-Francisco/Senior-Data-Engineer--Salesforce-Data-Health-Insights_JR370149",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "AWS",
+      "artificial intelligence",
+      "data science",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 223900.0,
+    "salary_min": 148500.0,
+    "salary_period": "year",
+    "salary_text": "$148,500 - $223,900 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1207045,6 +1208415,28 @@
       "sales",
       "CRM",
       "digital marketing",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 223900.0,
+    "salary_min": 148500.0,
+    "salary_period": "year",
+    "salary_text": "$148,500 - $223,900 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/California---San-Francisco/Senior-Software-Engineering---SIEM-Platform_JR370680": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.909255+00:00",
+    "external_id": "/job/California---San-Francisco/Senior-Software-Engineering---SIEM-Platform_JR370680",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
       "recruiting",
       "legal"
     ],
@@ -1208628,6 +1210020,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/California---San-Francisco/VP--Head-of-Engineering--Listen-Labs_JR371569-1": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.989789+00:00",
+    "external_id": "/job/California---San-Francisco/VP--Head-of-Engineering--Listen-Labs_JR371569-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 451700.0,
+    "salary_min": 257500.0,
+    "salary_period": "year",
+    "salary_text": "$257,500 - $451,700 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/California---San-Francisco/VP--Software-Engineering_JR351980": {
     "company": "Salesforce",
     "enriched_at": "2026-08-28T22:19:00.658933+00:00",
@@ -1209398,6 +1210812,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/Georgia---Atlanta/Sr-Analyst--GTM---Adoption-Product-Marketing_JR370140": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.926155+00:00",
+    "external_id": "/job/Georgia---Atlanta/Sr-Analyst--GTM---Adoption-Product-Marketing_JR370140",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/Georgia---Remote/Qualified-Success-Architect---Global-SMB-Team_JR357072": {
     "company": "Salesforce",
     "enriched_at": "2026-08-21T18:55:33.484790+00:00",
@@ -1209618,6 +1211054,30 @@
     "salary_min": 143400.0,
     "salary_period": "year",
     "salary_text": "$143,400 - $216,900 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/Illinois---Chicago/Content-Marketing-Director_JR370581": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:53.975156+00:00",
+    "external_id": "/job/Illinois---Chicago/Content-Marketing-Director_JR370581",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "analytics",
+      "sales",
+      "CRM",
+      "SEO",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 261500.0,
+    "salary_min": 164000.0,
+    "salary_period": "year",
+    "salary_text": "$164,000 - $261,500 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1210480,6 +1211940,27 @@
     "keywords": [
       "artificial intelligence",
       "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:54.072541+00:00",
+    "external_id": "/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
       "CRM",
       "recruiting",
       "legal"
@@ -1212457,6 +1213938,31 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Salesforce:/job/Texas---Austin/Analytics-Engineer_JR370566": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:54.035477+00:00",
+    "external_id": "/job/Texas---Austin/Analytics-Engineer_JR370566",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "artificial intelligence",
+      "data science",
+      "analytics",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Salesforce:/job/Texas---Austin/Digital-Success-Analytics-Engineer_JR362928-1": {
     "company": "Salesforce",
     "enriched_at": "2026-10-16T16:38:24.319716+00:00",
@@ -1213547,6 +1215053,28 @@
     "salary_min": 155700.0,
     "salary_period": "year",
     "salary_text": "$155,700 - $208,300 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Salesforce:/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian--Greenfield-_JR370150": {
+    "company": "Salesforce",
+    "enriched_at": "2026-12-10T22:38:54.021564+00:00",
+    "external_id": "/job/Virginia---Mclean/Named-Account-Executive--Federal-Civilian--Greenfield-_JR370150",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 189350.0,
+    "salary_min": 141500.0,
+    "salary_period": "year",
+    "salary_text": "$141,500 - $189,350 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1215290,16 +1216818,22 @@
   },
   "workday:Salesforce:/job/Washington---Seattle/Manager--Technical-Community-Growth--MuleSoft---Agent-Fabric_JR368860": {
     "company": "Salesforce",
-    "enriched_at": "2026-11-24T22:25:34.884406+00:00",
+    "enriched_at": "2026-12-10T22:38:53.958506+00:00",
     "external_id": "/job/Washington---Seattle/Manager--Technical-Community-Growth--MuleSoft---Agent-Fabric_JR368860",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "CRM",
+      "recruiting",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 177600.0,
+    "salary_min": 117400.0,
+    "salary_period": "year",
+    "salary_text": "$117,400 - $177,600 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
