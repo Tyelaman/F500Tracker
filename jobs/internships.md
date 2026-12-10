@@ -1,6 +1,6 @@
 # F500Tracker internships
 
-Last updated: December 09, 2026 at 11:21 UTC
+Last updated: December 10, 2026 at 03:02 UTC
 
 Current internships: 351
 
