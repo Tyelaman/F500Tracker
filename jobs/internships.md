@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 11, 2026 at 15:06 UTC
+Last updated: December 12, 2026 at 09:34 UTC
 
-Current internships: 350
+Current internships: 349
 
 ## Categories
 
-[Software & IT (35)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (51)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (217)](#other)
+[Software & IT (35)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (51)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (216)](#other)
 
 <a id="software-it"></a>
 
@@ -233,7 +233,7 @@ Open positions: 3
 
 ## Other
 
-Open positions: 217
+Open positions: 216
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -242,7 +242,6 @@ Open positions: 217
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 63 | Capital One | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | McLean, VA | Other | Not disclosed | data science · Excel · financial modeling · accounting · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1) |
 | 63 | Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | Other | Not disclosed | Excel · financial modeling · accounting · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1) |
-| 63 | Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028 | New York, NY | Other | Not disclosed | Excel · financial modeling · accounting · sales · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
 | 39 | Morgan Stanley | Intern | Chicago, Illinois, United States of America | Other | $20/hr | sales · recruiting | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1) |
 | 396 | Analog Devices | Enterprise Applications Management Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553) |
