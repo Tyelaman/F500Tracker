@@ -134459,7 +134459,7 @@
   },
   "greenhouse:Coupang:8364554": {
     "company": "Coupang",
-    "enriched_at": "2026-11-26T08:14:44.919059+00:00",
+    "enriched_at": "2026-12-13T21:30:53.083385+00:00",
     "external_id": "8364554",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134477,7 +134477,7 @@
     "salary_period": "year",
     "salary_text": "$174,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-11-25T19:26:00-05:00",
+    "source_updated_at": "2026-12-13T13:38:55-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8376965": {
@@ -197742,6 +197742,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AlbanyNY/Field-Service-Customer-Engineer-II---Etch_R2621238": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.381724+00:00",
+    "external_id": "/job/AlbanyNY/Field-Service-Customer-Engineer-II---Etch_R2621238",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AlbanyNY/Process-Integration-Engineer-IV_R2626687": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-24T19:14:46.700417+00:00",
@@ -197770,6 +197789,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/AustinTX/APP-Program-Management--Advanced-Purchasing-Program-Manager-_R2634147": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405849+00:00",
+    "external_id": "/job/AustinTX/APP-Program-Management--Advanced-Purchasing-Program-Manager-_R2634147",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -199927,6 +199962,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AustinTX/Materials-Project-Manager--B4-_R2620803-1": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405665+00:00",
+    "external_id": "/job/AustinTX/Materials-Project-Manager--B4-_R2620803-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AustinTX/Materials-Project-Manager-New-College-Grad--Bachelor-s--Austin--TX-_R2627788": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-17T04:36:43.609159+00:00",
@@ -200117,6 +200168,42 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AustinTX/Product-Configuration-Engineer---Supply-chain_R2633177": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.389793+00:00",
+    "external_id": "/job/AustinTX/Product-Configuration-Engineer---Supply-chain_R2633177",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "supply chain",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/AustinTX/REQ-1202623_R2635351": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405622+00:00",
+    "external_id": "/job/AustinTX/REQ-1202623_R2635351",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AustinTX/SAP-Solutions-Architect-BTP_R2626862": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-22T02:09:10.950527+00:00",
@@ -200269,7 +200356,7 @@
   },
   "workday:Applied Materials:/job/AustinTX/Supply-Chain-Project-Manager--B4-_R2633186": {
     "company": "Applied Materials",
-    "enriched_at": "2026-12-06T20:33:41.051149+00:00",
+    "enriched_at": "2026-12-13T21:34:08.381467+00:00",
     "external_id": "/job/AustinTX/Supply-Chain-Project-Manager--B4-_R2633186",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -200287,7 +200374,7 @@
   },
   "workday:Applied Materials:/job/AustinTX/Sustaining-Engineer_R2611203": {
     "company": "Applied Materials",
-    "enriched_at": "2026-12-06T20:33:41.061927+00:00",
+    "enriched_at": "2026-12-13T21:34:08.381641+00:00",
     "external_id": "/job/AustinTX/Sustaining-Engineer_R2611203",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -200340,15 +200427,11 @@
   },
   "workday:Applied Materials:/job/AustinTX/Test-Engineer-II_R2633152": {
     "company": "Applied Materials",
-    "enriched_at": "2026-12-06T20:33:41.051265+00:00",
+    "enriched_at": "2026-12-13T21:34:08.381574+00:00",
     "external_id": "/job/AustinTX/Test-Engineer-II_R2633152",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "CAD",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -201319,6 +201402,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/GloucesterMA/Process-Technician_R2635434": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405717+00:00",
+    "external_id": "/job/GloucesterMA/Process-Technician_R2635434",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/GloucesterMA/Process-Technician_R2635435-1": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405754+00:00",
+    "external_id": "/job/GloucesterMA/Process-Technician_R2635435-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/GloucesterMA/Product-Marketing-II-New-College-Grad--Gloucester--MA-_R2625755": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-18T19:09:30.775018+00:00",
@@ -201428,6 +201543,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/HillsboroOR/Manager-III--Customer-Engineer_R2619437": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.389724+00:00",
+    "external_id": "/job/HillsboroOR/Manager-III--Customer-Engineer_R2619437",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -201575,6 +201706,28 @@
     "h1b_status": "unknown",
     "keywords": [
       "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/KalispellMT/Electrical-Engineer-IV_R2635193": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.396897+00:00",
+    "external_id": "/job/KalispellMT/Electrical-Engineer-IV_R2635193",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "mechanical engineering",
+      "electrical engineering",
+      "procurement",
+      "sales",
+      "compliance"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -203024,6 +203177,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Engineering-Technician-II_R2635457": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.381694+00:00",
+    "external_id": "/job/Santa-ClaraCA/Engineering-Technician-II_R2635457",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/Santa-ClaraCA/Engineering-Technician-T3_R2626541": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-21T02:09:41.019571+00:00",
@@ -203450,7 +203619,7 @@
   },
   "workday:Applied Materials:/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565": {
     "company": "Applied Materials",
-    "enriched_at": "2026-12-06T20:33:41.061885+00:00",
+    "enriched_at": "2026-12-13T21:34:08.381605+00:00",
     "external_id": "/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -203880,16 +204049,11 @@
   },
   "workday:Applied Materials:/job/Santa-ClaraCA/Mechanical-Engineer_R2626550": {
     "company": "Applied Materials",
-    "enriched_at": "2026-08-19T02:04:15.167405+00:00",
+    "enriched_at": "2026-12-13T21:34:08.405822+00:00",
     "external_id": "/job/Santa-ClaraCA/Mechanical-Engineer_R2626550",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "mechanical engineering",
-      "CAD",
-      "procurement",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -204819,6 +204983,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Process-Technician-IV----T4-_R2633860": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.389761+00:00",
+    "external_id": "/job/Santa-ClaraCA/Process-Technician-IV----T4-_R2633860",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/Santa-ClaraCA/Process-Technician_R2626621": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-20T19:14:26.561349+00:00",
@@ -205271,6 +205451,22 @@
       "sales",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Senior-Director--Head-of-Service-Business-Unit_R2621583": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-13T21:34:08.405779+00:00",
+    "external_id": "/job/Santa-ClaraCA/Senior-Director--Head-of-Service-Business-Unit_R2621583",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -261631,7 +261827,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-06T07:29:53.390811+00:00",
+    "enriched_at": "2026-12-13T21:31:34.869813+00:00",
     "external_id": "/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -261967,7 +262163,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-06T20:30:07.657938+00:00",
+    "enriched_at": "2026-12-13T21:31:34.861081+00:00",
     "external_id": "/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -261980,7 +262176,8 @@
       "machine learning",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -623883,17 +624080,11 @@
   },
   "workday:Marathon Petroleum:/job/Anacortes-Washington/Electrical-Reliability-Engineer_00023851": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-10T19:48:00.135623+00:00",
+    "enriched_at": "2026-12-13T21:32:35.461104+00:00",
     "external_id": "/job/Anacortes-Washington/Electrical-Reliability-Engineer_00023851",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "Excel",
-      "electrical engineering",
-      "human resources",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624319,13 +624510,11 @@
   },
   "workday:Marathon Petroleum:/job/Cadiz-Ohio/Transport-Driver---Crude-Oil_00025464": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-29T20:31:04.923272+00:00",
+    "enriched_at": "2026-12-13T21:32:35.433805+00:00",
     "external_id": "/job/Cadiz-Ohio/Transport-Driver---Crude-Oil_00025464",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "human resources"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -624903,6 +625092,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Carson-California/Project-Controls-Manager_00025666": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.446822+00:00",
+    "external_id": "/job/Carson-California/Project-Controls-Manager_00025666",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Carson-California/Project-Controls-Specialist---Cost---Scheduler_00023784": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-11-05T06:49:59.947291+00:00",
@@ -624939,6 +625144,25 @@
       "procurement",
       "human resources",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Carson-California/Refining-Project-Engineering-Manager_00025665-1": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.452580+00:00",
+    "external_id": "/job/Carson-California/Refining-Project-Engineering-Manager_00025665-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "human resources"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -625017,6 +625241,22 @@
       "Excel",
       "human resources"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Carson-California/Training-Specialist_00025575": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.475218+00:00",
+    "external_id": "/job/Carson-California/Training-Specialist_00025575",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -625759,6 +625999,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Detroit-Michigan/Environmental-Specialist-Engineer_00025652": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.446852+00:00",
+    "external_id": "/job/Detroit-Michigan/Environmental-Specialist-Engineer_00025652",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "human resources",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Detroit-Michigan/Instrument-Mechanic_00023306-1": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-01T22:45:18.974833+00:00",
@@ -626088,6 +626348,22 @@
     "keywords": [
       "human resources"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/El-Paso-Texas/Terminal-Operator_00025588": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.468653+00:00",
+    "external_id": "/job/El-Paso-Texas/Terminal-Operator_00025588",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -627220,6 +627496,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Findlay-Ohio/Office-Services-Processor---Warehouse_00025610": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.461167+00:00",
+    "external_id": "/job/Findlay-Ohio/Office-Services-Processor---Warehouse_00025610",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Findlay-Ohio/Operations-Research-Engineer-1_00022581": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-08-28T22:22:34.857281+00:00",
@@ -627884,6 +628176,40 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Garyville-Louisiana/Area-Team-Process-Controls-Engineer_00025601": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.461288+00:00",
+    "external_id": "/job/Garyville-Louisiana/Area-Team-Process-Controls-Engineer_00025601",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "human resources"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Garyville-Louisiana/Control-Systems-Engineer_00025604": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.461244+00:00",
+    "external_id": "/job/Garyville-Louisiana/Control-Systems-Engineer_00025604",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Garyville-Louisiana/Electrical---Instrument-Project-Engineer_00023296": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-08-19T18:56:28.704886+00:00",
@@ -627945,16 +628271,11 @@
   },
   "workday:Marathon Petroleum:/job/Garyville-Louisiana/IT-Refining-On-Site-Manager_00023743": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-10-28T05:45:33.510793+00:00",
+    "enriched_at": "2026-12-13T21:32:35.433702+00:00",
     "external_id": "/job/Garyville-Louisiana/IT-Refining-On-Site-Manager_00023743",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "human resources",
-      "compliance",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -628179,6 +628500,26 @@
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-15T17:05:19.849352+00:00",
     "external_id": "/job/Home---GA/Territory-Manager_00024657-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales",
+      "human resources",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Home---GA/Territory-Manager_00025681": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.433899+00:00",
+    "external_id": "/job/Home---GA/Territory-Manager_00025681",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -628519,6 +628860,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Houston-Texas/Strategic-Finance-Director_00025590": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.438902+00:00",
+    "external_id": "/job/Houston-Texas/Strategic-Finance-Director_00025590",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Houston-Texas/Trader---Products_00024815": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-26T22:43:38.652344+00:00",
@@ -628616,6 +628973,22 @@
     "salary_min": 29.14,
     "salary_period": "hour",
     "salary_text": "$29.14 - $38.56 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Indianapolis-Indiana/Inspection-Services-Technician_00025584": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.468761+00:00",
+    "external_id": "/job/Indianapolis-Indiana/Inspection-Services-Technician_00025584",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -628768,16 +629141,32 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
-  "workday:Marathon Petroleum:/job/Jal-New-Mexico/Sour-Gas-Maintenance-Mechanic---14-14-Rotation_00025352": {
+  "workday:Marathon Petroleum:/job/Jal-New-Mexico/Sour-Gas-Field-Operator---14-14-Rotation_00025607": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-29T20:31:04.859257+00:00",
-    "external_id": "/job/Jal-New-Mexico/Sour-Gas-Maintenance-Mechanic---14-14-Rotation_00025352",
+    "enriched_at": "2026-12-13T21:32:35.468791+00:00",
+    "external_id": "/job/Jal-New-Mexico/Sour-Gas-Field-Operator---14-14-Rotation_00025607",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
       "human resources",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Jal-New-Mexico/Sour-Gas-Maintenance-Mechanic---14-14-Rotation_00025352": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.446778+00:00",
+    "external_id": "/job/Jal-New-Mexico/Sour-Gas-Maintenance-Mechanic---14-14-Rotation_00025352",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -628913,6 +629302,22 @@
       "human resources",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Kenai-Alaska/Instrument-Technician_00025574": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.475246+00:00",
+    "external_id": "/job/Kenai-Alaska/Instrument-Technician_00025574",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -629508,6 +629913,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Martinsville-Illinois/Inspection-Services-Technician_00025585-1": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.468728+00:00",
+    "external_id": "/job/Martinsville-Illinois/Inspection-Services-Technician_00025585-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/McAlester-Oklahoma/Board-Operator_00024647": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-20T17:06:32.473746+00:00",
@@ -629930,6 +630351,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Robinson-Illinois/Personal-Safety-Professional_00025677": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.438938+00:00",
+    "external_id": "/job/Robinson-Illinois/Personal-Safety-Professional_00025677",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "human resources",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Robinson-Illinois/Process-Controls-Engineer-III-Senior-Process-Controls-Engineer_00025116": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-11-11T14:31:19.366799+00:00",
@@ -630079,6 +630520,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Safford-Arizona/Transport-Driver_00025664": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.461206+00:00",
+    "external_id": "/job/Safford-Arizona/Transport-Driver_00025664",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Salt-Lake-City-Utah/Area-Inspector_00025014": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-29T22:48:33.439911+00:00",
@@ -630090,6 +630547,22 @@
       "compliance",
       "contracts"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marathon Petroleum:/job/Salt-Lake-City-Utah/Environmental-Specialist_00025673": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-13T21:32:35.461072+00:00",
+    "external_id": "/job/Salt-Lake-City-Utah/Environmental-Specialist_00025673",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -630285,14 +630758,11 @@
   },
   "workday:Marathon Petroleum:/job/Salt-Lake-City-Utah/Senior-Project-Manager_00025434": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-29T20:31:04.960255+00:00",
+    "enriched_at": "2026-12-13T21:32:35.468696+00:00",
     "external_id": "/job/Salt-Lake-City-Utah/Senior-Project-Manager_00025434",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "Excel",
-      "human resources"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -630300,7 +630770,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Must be proficient in Microsoft Products: Word, Excel, and Outlook Must be authorized to work in the US on a full-time indefinite basis without the need for employment visa sponsorship now or in the future A valid driver\u2019s license is required PREFERRED QUALIFICATIONS: Bachelor\u2019s "
+    "sponsorship_evidence": ""
   },
   "workday:Marathon Petroleum:/job/Salt-Lake-City-Utah/Senior-Security-Specialist_00024659": {
     "company": "Marathon Petroleum",
@@ -631449,16 +631919,11 @@
   },
   "workday:Marathon Petroleum:/job/Texas-City-Texas/Major-Projects-Electrical-Engineer_00025252-1": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-12T23:41:39.234791+00:00",
+    "enriched_at": "2026-12-13T21:32:35.433845+00:00",
     "external_id": "/job/Texas-City-Texas/Major-Projects-Electrical-Engineer_00025252-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "electrical engineering",
-      "human resources",
-      "compliance",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -934201,6 +934666,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/AZ---Bullhead-City/Teller_R243681-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.434896+00:00",
+    "external_id": "/job/AZ---Bullhead-City/Teller_R243681-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/AZ---Chandler-85226/Personal-Banker_R242248-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-26T21:33:05.974154+00:00",
@@ -934221,6 +934702,22 @@
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-26T21:33:05.974097+00:00",
     "external_id": "/job/AZ---Phoenix-85032/Teller_R242250-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/AZ---Pinetop/Personal-Banker_R243693-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.414784+00:00",
+    "external_id": "/job/AZ---Pinetop/Personal-Banker_R243693-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -934392,6 +934889,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/CA---Temecula-92591/Regional-Client-Experience-Associate_R243286-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.491754+00:00",
+    "external_id": "/job/CA---Temecula-92591/Regional-Client-Experience-Associate_R243286-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/CO---Arvada-80004/Personal-Banker---Universal---64th---Ward_R234367-1": {
     "company": "PNC Financial Services Group",
@@ -934809,6 +935322,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/DE---Middletown/Regional-Client-Experience-Associate_R242942-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.425400+00:00",
+    "external_id": "/job/DE---Middletown/Regional-Client-Experience-Associate_R242942-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/DE---Newark-19716/Wealth-Advisor---PNC-Wealth-Management_R231874-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-10-10T21:57:24.269902+00:00",
@@ -934817,6 +935346,25 @@
     "h1b_status": "does_not_support_h1b",
     "keywords": [
       "financial modeling",
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/DE---Wilmington-19808/Regional-Client-Experience-Associate_R242940-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415402+00:00",
+    "external_id": "/job/DE---Wilmington-19808/Regional-Client-Experience-Associate_R242940-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
       "risk management",
       "sales"
     ],
@@ -934850,6 +935398,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/FL---Ocala-34471/Regional-Client-Experience-Associate_R243071-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.444246+00:00",
+    "external_id": "/job/FL---Ocala-34471/Regional-Client-Experience-Associate_R243071-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/FL---Sarasota-34236/Branch-Manager_R230262-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-06T06:56:44.405089+00:00",
@@ -934870,6 +935437,54 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/FL---Sarasota-34236/Senior-Relationship-Strategist---PNC-Private-Bank_R204104-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415177+00:00",
+    "external_id": "/job/FL---Sarasota-34236/Senior-Relationship-Strategist---PNC-Private-Bank_R204104-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/IL---Berwyn/Bilingual-Spanish-Regional-Client-Experience-Associate_R242760": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415296+00:00",
+    "external_id": "/job/IL---Berwyn/Bilingual-Spanish-Regional-Client-Experience-Associate_R242760",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/IL---Berwyn/Bilingual-Spanish-Teller_R244212-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415249+00:00",
+    "external_id": "/job/IL---Berwyn/Bilingual-Spanish-Teller_R244212-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/IL---Chicago-60606/Construction-Project-Lead_R240228-1": {
     "company": "PNC Financial Services Group",
@@ -934928,6 +935543,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/IN---Fort-Wayne-46802/Client-Experience-Associate_R243860-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.491791+00:00",
+    "external_id": "/job/IN---Fort-Wayne-46802/Client-Experience-Associate_R243860-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/MA---Boston-02110/Wealth-Advisor---PNC-Wealth-Management_R231949-1": {
     "company": "PNC Financial Services Group",
@@ -935005,6 +935636,45 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/MD---Forestville/Regional-Client-Experience-Associate---Penn-Mar_R243575-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.482048+00:00",
+    "external_id": "/job/MD---Forestville/Regional-Client-Experience-Associate---Penn-Mar_R243575-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/MD---Olney/Teller_R244209-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.453571+00:00",
+    "external_id": "/job/MD---Olney/Teller_R244209-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/MD---Taneytown/Personal-Banker_R233590-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-09-12T20:47:11.799789+00:00",
@@ -935027,14 +935697,11 @@
   },
   "workday:PNC Financial Services Group:/job/NC---Charlotte-28210/Virtual-Premier-Banker---PNC-Wealth-Management_R234347-2": {
     "company": "PNC Financial Services Group",
-    "enriched_at": "2026-11-26T21:33:05.734201+00:00",
+    "enriched_at": "2026-12-13T21:33:45.414947+00:00",
     "external_id": "/job/NC---Charlotte-28210/Virtual-Premier-Banker---PNC-Wealth-Management_R234347-2",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "risk management",
-      "sales"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -935042,18 +935709,15 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/NC---Raleigh-27601/Credit-Risk-Review-Advisor_R241194-1": {
     "company": "PNC Financial Services Group",
-    "enriched_at": "2026-11-26T21:33:05.715022+00:00",
+    "enriched_at": "2026-12-13T21:33:45.414906+00:00",
     "external_id": "/job/NC---Raleigh-27601/Credit-Risk-Review-Advisor_R241194-1",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "analytics",
-      "risk management"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -935061,7 +935725,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/NJ---Cherry-Hill-08002/Wealth-Advisor---PNC-Wealth-Management_R231951-1": {
     "company": "PNC Financial Services Group",
@@ -935082,6 +935746,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/NJ---Franklin-Park/Regional-Client-Experience-Associate_R242877-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.491821+00:00",
+    "external_id": "/job/NJ---Franklin-Park/Regional-Client-Experience-Associate_R242877-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/NJ---Glen-Ridge/Client-Experience-Associate_R239710-1": {
     "company": "PNC Financial Services Group",
@@ -935124,14 +935804,11 @@
   },
   "workday:PNC Financial Services Group:/job/NJ---Little-Falls-07424/Business-Development-Manager---Financial-Wellness-Solutions_R225158-2": {
     "company": "PNC Financial Services Group",
-    "enriched_at": "2026-11-26T21:33:05.854570+00:00",
+    "enriched_at": "2026-12-13T21:33:45.415095+00:00",
     "external_id": "/job/NJ---Little-Falls-07424/Business-Development-Manager---Financial-Wellness-Solutions_R225158-2",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "risk management",
-      "sales"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -935139,7 +935816,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/OH---Cleveland-44135/D-I-Analyst-Sr_R235552-1": {
     "company": "PNC Financial Services Group",
@@ -935225,14 +935902,11 @@
   },
   "workday:PNC Financial Services Group:/job/PA---Philadelphia-19103/Relationship-Management-III---Business-Credit_R236431-1": {
     "company": "PNC Financial Services Group",
-    "enriched_at": "2026-11-26T21:33:05.833308+00:00",
+    "enriched_at": "2026-12-13T21:33:45.415024+00:00",
     "external_id": "/job/PA---Philadelphia-19103/Relationship-Management-III---Business-Credit_R236431-1",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "risk management",
-      "sales"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -935240,7 +935914,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/PA---Philadelphia-19103/Relationship-Manager-III---Business-Credit_R236358-1": {
     "company": "PNC Financial Services Group",
@@ -935302,6 +935976,24 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/Business-Analytics-Lead_R243400-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.425467+00:00",
+    "external_id": "/job/PA---Pittsburgh-15222/Business-Analytics-Lead_R243400-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/D-I-Analyst-Sr_R235554-1": {
     "company": "PNC Financial Services Group",
@@ -935438,6 +936130,77 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/TX---Colleyville/Regional-Client-Experience-Associate_R243151-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.434917+00:00",
+    "external_id": "/job/TX---Colleyville/Regional-Client-Experience-Associate_R243151-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/TX---Cypress/Client-Experience-Associate_R243897-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415340+00:00",
+    "external_id": "/job/TX---Cypress/Client-Experience-Associate_R243897-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/TX---Dallas-75228/Personal-Banker_R241702-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.472746+00:00",
+    "external_id": "/job/TX---Dallas-75228/Personal-Banker_R241702-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/TX---Dallas-75243/Teller_R242388-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.425446+00:00",
+    "external_id": "/job/TX---Dallas-75243/Teller_R242388-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/TX---Georgetown-78628/Personal-Banker_R242273-2": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-26T21:33:05.975110+00:00",
@@ -935521,6 +936284,25 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/VA---Annandale/Regional-Client-Experience-Associate---Annandale_R243014-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.463040+00:00",
+    "external_id": "/job/VA---Annandale/Regional-Client-Experience-Associate---Annandale_R243014-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
   "workday:PNC Financial Services Group:/job/VA---Arlington-22201/Personal-Banker---Arlington_R242506-1": {
     "company": "PNC Financial Services Group",
@@ -935642,6 +936424,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/WI---Milwaukee-53202/Client-Experience-Associate_R243862-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.425496+00:00",
+    "external_id": "/job/WI---Milwaukee-53202/Client-Experience-Associate_R243862-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/WI---Wauwatosa-53226/Personal-Banker_R231847-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-08-14T23:13:31.009198+00:00",
@@ -935681,6 +936482,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/WI---Whitefish-Bay/Client-Experience-Associate_R243857-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-13T21:33:45.415371+00:00",
+    "external_id": "/job/WI---Whitefish-Bay/Client-Experience-Associate_R243857-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PayPal:/job/Austin-Texas-United-States-of-America/Data-Engineering-Manager_R0138565": {
     "company": "PayPal",
