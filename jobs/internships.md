@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 13, 2026 at 21:34 UTC
+Last updated: December 14, 2026 at 14:04 UTC
 
-Current internships: 354
+Current internships: 353
 
 ## Categories
 
-[Software & IT (35)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (51)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (10)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (218)](#other)
+[Software & IT (35)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (10)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (218)](#other)
 
 <a id="software-it"></a>
 
@@ -87,13 +87,12 @@ Open positions: 2
 
 ## Engineering
 
-Open positions: 51
+Open positions: 50
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 329 | DoorDash | Mechanical Engineering, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Excel · audit · mechanical engineering · CAD · SolidWorks | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8313401) |
 | 329 | DoorDash | Electrical Engineer, Intern - Labs (Summer 2027) | Oakland, CA | Engineering | Not disclosed | Python · C++ · Excel · audit · electrical engineering | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8274095) |
-| 396 | Analog Devices | Mechanical Engineer - Advanced Robotics Intern | US, MA, Wilmington | Engineering | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Mechanical-Engineer---Advanced-Robotics-Intern_R268505) |
 | 125 | Micron Technology | Intern - HVM Area Manufacturing Engineer (AME) | Boise, ID - Main Site | Engineering | Not disclosed | Python · SQL | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168) |
 | 125 | Micron Technology | Intern - YE-Electrical Failure Analysis Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · SQL · machine learning · artificial intelligence · data science | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538) |
 | 125 | Micron Technology | Intern - ID1 Manufacturing Engineer | Boise, ID - ID1 | Engineering | Not disclosed | Python · Java · artificial intelligence · analytics · Excel | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---ID1/Intern---ID1-Manufacturing-Engineer_JR113287) |
@@ -246,13 +245,13 @@ Open positions: 218
 | 63 | Capital One | Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2028 | McLean, VA | Other | Not disclosed | data science · Excel · financial modeling · accounting · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Investment-Banking-Summer-Internship-Analyst---KippsDeSanto---Summer-2028_R1006809-1) |
 | 63 | Capital One | Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 | New York, NY | Other | Not disclosed | Excel · financial modeling · accounting · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 39 | Morgan Stanley | Intern | Chicago, Illinois, United States of America | Other | $20/hr | sales · recruiting | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1) |
 | 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | — | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
+| 396 | Analog Devices | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | Other | Not disclosed | artificial intelligence · Excel | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) |
+| 396 | Analog Devices | Design Evaluation Engineering Intern | US, MA, Wilmington | Other | Not disclosed | Python · C# | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
+| 396 | Analog Devices | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | Other | Not disclosed | mechanical engineering · electrical engineering · CAD · SolidWorks | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925) |
 | 294 | S&P Global | Commercial Intern | New York, NY | Other | Not disclosed | Python · SQL · analytics · Excel · supply chain | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Commercial-Intern_332675) |
 | 294 | S&P Global | Summer Intern, Americas Client Coverage | New York, NY | Other | Not disclosed | analytics · Excel · supply chain · sales · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Commercial-Intern_332673-1) |
-| 39 | Morgan Stanley | Intern | Chicago, Illinois, United States of America | Other | $20/hr | sales · recruiting | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1) |
-| 396 | Analog Devices | Enterprise Applications Management Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553) |
-| 396 | Analog Devices | Product Applications Intern | US, CO, Colorado Springs, Centennial | Other | Not disclosed | Python | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465) |
-| 396 | Analog Devices | PCB Design Co-Op (Jan-June) | US, MA, Chelmsford, Elizabeth | Other | Not disclosed | mechanical engineering · electrical engineering · CAD · compliance | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870) |
 | 476 | Marvell Technology | Corporate Philanthropy Intern, Bachelor's - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Corporate-Philanthropy-Intern--Bachelor-s---Summer-2027_2605558-1) |
 | 476 | Marvell Technology | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
 | 19 | Centene | Strategic Provider Partnerships Undergraduate Summer Intern | Remote-MO | Other | Not disclosed | — | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Undergraduate-Summer-Intern_1667831) |

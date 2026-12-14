@@ -13537,7 +13537,7 @@
   },
   "greenhouse:Block:5498563008": {
     "company": "Block",
-    "enriched_at": "2026-12-08T01:58:30.304187+00:00",
+    "enriched_at": "2026-12-14T14:00:27.749483+00:00",
     "external_id": "5498563008",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -13554,7 +13554,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-07T11:07:34-05:00",
+    "source_updated_at": "2026-12-14T07:31:43-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Block:5499406008": {
@@ -71664,7 +71664,7 @@
   },
   "greenhouse:Carvana:8211212": {
     "company": "Carvana",
-    "enriched_at": "2026-10-21T17:31:27.933332+00:00",
+    "enriched_at": "2026-12-14T14:03:32.275624+00:00",
     "external_id": "8211212",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -71675,7 +71675,7 @@
     "salary_period": "hour",
     "salary_text": "$16-$17 hourly",
     "source": "greenhouse",
-    "source_updated_at": "2026-10-21T09:46:39-04:00",
+    "source_updated_at": "2026-12-13T23:55:27-05:00",
     "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
   },
   "greenhouse:Carvana:8211345": {
@@ -132109,6 +132109,58 @@
     "source_updated_at": "2026-12-11T17:30:26-05:00",
     "sponsorship_evidence": "This role is not eligible for visa sponsorship."
   },
+  "greenhouse:Carvana:8484866": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-14T14:03:32.285622+00:00",
+    "external_id": "8484866",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T08:36:43-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8484868": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-14T14:03:32.268413+00:00",
+    "external_id": "8484868",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T08:39:24-05:00",
+    "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
+  },
+  "greenhouse:Carvana:8484903": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-14T14:03:32.280634+00:00",
+    "external_id": "8484903",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 16.0,
+    "salary_min": 15.0,
+    "salary_period": "hour",
+    "salary_text": "$15-$16 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T08:53:47-05:00",
+    "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
+  },
   "greenhouse:Coupang:3887444": {
     "company": "Coupang",
     "enriched_at": "2026-10-01T13:12:16.514579+00:00",
@@ -133438,7 +133490,7 @@
   },
   "greenhouse:Coupang:8118774": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.416697+00:00",
+    "enriched_at": "2026-12-14T14:00:27.446892+00:00",
     "external_id": "8118774",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -133457,7 +133509,7 @@
     "salary_period": "year",
     "salary_text": "$132,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:05:47-05:00",
+    "source_updated_at": "2026-12-13T20:23:18-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8120779": {
@@ -133531,7 +133583,7 @@
   },
   "greenhouse:Coupang:8124210": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.528650+00:00",
+    "enriched_at": "2026-12-14T14:00:27.518939+00:00",
     "external_id": "8124210",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -133548,7 +133600,7 @@
     "salary_period": "year",
     "salary_text": "$209,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:05:44-05:00",
+    "source_updated_at": "2026-12-13T20:23:14-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8140987": {
@@ -134125,7 +134177,7 @@
   },
   "greenhouse:Coupang:8274425": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.431243+00:00",
+    "enriched_at": "2026-12-14T14:00:27.456318+00:00",
     "external_id": "8274425",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134140,12 +134192,12 @@
     "salary_period": "year",
     "salary_text": "$132,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:02-05:00",
+    "source_updated_at": "2026-12-13T20:23:34-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8275829": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.547669+00:00",
+    "enriched_at": "2026-12-14T14:00:27.540387+00:00",
     "external_id": "8275829",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134163,7 +134215,7 @@
     "salary_period": "year",
     "salary_text": "$159,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:05-05:00",
+    "source_updated_at": "2026-12-13T20:23:38-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8283587": {
@@ -134210,6 +134262,30 @@
     "salary_text": "$89,000/year",
     "source": "greenhouse",
     "source_updated_at": "2026-10-30T22:47:08-04:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Coupang:8302815": {
+    "company": "Coupang",
+    "enriched_at": "2026-12-14T14:00:27.558098+00:00",
+    "external_id": "8302815",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Java",
+      "C++",
+      "Go",
+      "Kubernetes",
+      "tax",
+      "logistics",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 164000.0,
+    "salary_min": 164000.0,
+    "salary_period": "year",
+    "salary_text": "$164,000/year",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T00:15:50-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8304755": {
@@ -134286,7 +134362,7 @@
   },
   "greenhouse:Coupang:8319602": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.623426+00:00",
+    "enriched_at": "2026-12-14T14:00:27.587931+00:00",
     "external_id": "8319602",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134307,12 +134383,12 @@
     "salary_period": "year",
     "salary_text": "$164,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:09-05:00",
+    "source_updated_at": "2026-12-13T20:23:41-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8335707": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.405045+00:00",
+    "enriched_at": "2026-12-14T14:00:27.439185+00:00",
     "external_id": "8335707",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134331,7 +134407,7 @@
     "salary_period": "year",
     "salary_text": "$140,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:17-05:00",
+    "source_updated_at": "2026-12-13T20:23:49-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8347854": {
@@ -134411,7 +134487,7 @@
   },
   "greenhouse:Coupang:8356962": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.606938+00:00",
+    "enriched_at": "2026-12-14T14:00:27.577314+00:00",
     "external_id": "8356962",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134431,12 +134507,12 @@
     "salary_period": "year",
     "salary_text": "$164K/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:21-05:00",
+    "source_updated_at": "2026-12-13T20:23:53-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8360398": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.587355+00:00",
+    "enriched_at": "2026-12-14T14:00:27.564606+00:00",
     "external_id": "8360398",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134454,7 +134530,7 @@
     "salary_period": "year",
     "salary_text": "$155K/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:14-05:00",
+    "source_updated_at": "2026-12-13T20:23:45-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8364554": {
@@ -134579,7 +134655,7 @@
   },
   "greenhouse:Coupang:8416336": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.496240+00:00",
+    "enriched_at": "2026-12-14T14:00:27.497893+00:00",
     "external_id": "8416336",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134600,12 +134676,12 @@
     "salary_period": "year",
     "salary_text": "$164,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:32-05:00",
+    "source_updated_at": "2026-12-13T20:24:06-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8416347": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.473513+00:00",
+    "enriched_at": "2026-12-14T14:00:27.483181+00:00",
     "external_id": "8416347",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134627,7 +134703,7 @@
     "salary_period": "year",
     "salary_text": "$164,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:29-05:00",
+    "source_updated_at": "2026-12-13T20:24:01-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8416349": {
@@ -134806,7 +134882,7 @@
   },
   "greenhouse:Coupang:8460897": {
     "company": "Coupang",
-    "enriched_at": "2026-12-13T04:23:54.448996+00:00",
+    "enriched_at": "2026-12-14T14:00:27.467659+00:00",
     "external_id": "8460897",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -134825,7 +134901,32 @@
     "salary_period": "year",
     "salary_text": "$186,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-12T20:06:43-05:00",
+    "source_updated_at": "2026-12-13T20:24:16-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Coupang:8475776": {
+    "company": "Coupang",
+    "enriched_at": "2026-12-14T14:00:27.531243+00:00",
+    "external_id": "8475776",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "Excel",
+      "tax",
+      "logistics",
+      "human resources",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 89000.0,
+    "salary_min": 89000.0,
+    "salary_period": "year",
+    "salary_text": "$89,000/year",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T02:53:55-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:3236374": {
@@ -157005,7 +157106,7 @@
   },
   "greenhouse:DoorDash:8329317": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-02T02:24:05.347610+00:00",
+    "enriched_at": "2026-12-14T14:00:28.224460+00:00",
     "external_id": "8329317",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -157023,7 +157124,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-01T13:33:03-05:00",
+    "source_updated_at": "2026-12-14T04:15:28-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8330681": {
@@ -160607,7 +160708,7 @@
   },
   "greenhouse:DoorDash:8475888": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-11T15:02:28.420219+00:00",
+    "enriched_at": "2026-12-14T14:00:28.280441+00:00",
     "external_id": "8475888",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -160627,12 +160728,12 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-11T01:31:32-05:00",
+    "source_updated_at": "2026-12-14T08:41:53-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8476061": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-12T09:32:22.947214+00:00",
+    "enriched_at": "2026-12-14T14:00:28.269251+00:00",
     "external_id": "8476061",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -160652,7 +160753,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-11T15:30:57-05:00",
+    "source_updated_at": "2026-12-14T05:14:00-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8476229": {
@@ -160726,6 +160827,77 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-11T15:18:48-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8484388": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-14T14:00:28.258908+00:00",
+    "external_id": "8484388",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T03:05:59-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8484396": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-14T14:00:28.235679+00:00",
+    "external_id": "8484396",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T03:16:03-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8484637": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-14T14:00:28.246677+00:00",
+    "external_id": "8484637",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "sales",
+      "CRM",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-14T06:25:51-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:3083308": {
@@ -173624,6 +173796,90 @@
     "salary_text": "$244,850 - $321,366 per year",
     "source": "greenhouse",
     "source_updated_at": "2026-12-09T18:31:14-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Oscar Health:8484226": {
+    "company": "Oscar Health",
+    "enriched_at": "2026-12-14T14:03:32.419072+00:00",
+    "external_id": "8484226",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19.00 - $21.00 per hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-13T23:19:29-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Oscar Health:8484227": {
+    "company": "Oscar Health",
+    "enriched_at": "2026-12-14T14:03:32.424818+00:00",
+    "external_id": "8484227",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19.00 - $21.00 per hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-13T23:20:09-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Oscar Health:8484228": {
+    "company": "Oscar Health",
+    "enriched_at": "2026-12-14T14:03:32.430524+00:00",
+    "external_id": "8484228",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19.00 - $21.00 per hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-13T23:20:57-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:Oscar Health:8484229": {
+    "company": "Oscar Health",
+    "enriched_at": "2026-12-14T14:03:32.413239+00:00",
+    "external_id": "8484229",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 21.0,
+    "salary_min": 19.0,
+    "salary_period": "hour",
+    "salary_text": "$19.00 - $21.00 per hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-13T23:21:49-05:00",
     "sponsorship_evidence": ""
   },
   "workday:3M:/job/DE-Kempten/Ausbildung---Chemielaborant--m-w---_R01168133-1": {
@@ -190628,6 +190884,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Analog Devices:/job/US-CA-Home-Office/Staff-Design-Engineer--RF-Design-Engineering_R269693": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.625278+00:00",
+    "external_id": "/job/US-CA-Home-Office/Staff-Design-Engineer--RF-Design-Engineering_R269693",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "electrical engineering"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Analog Devices:/job/US-CA-Milpitas-Tasman/Domain-Lead-Recruiter_R268399": {
     "company": "Analog Devices",
     "enriched_at": "2026-11-02T16:05:58.217448+00:00",
@@ -191046,6 +191320,26 @@
     "salary_min": null,
     "salary_period": "",
     "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-CA-San-Jose-Rio-Robles/Construction-Project-Manager_R269997": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.603199+00:00",
+    "external_id": "/job/US-CA-San-Jose-Rio-Robles/Construction-Project-Manager_R269997",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "procurement",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 207931.0,
+    "salary_min": 174138.0,
+    "salary_period": "year",
+    "salary_text": "$174,138 - $207,931 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -191646,6 +191940,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Analog Devices:/job/US-CA-San-Jose-Rio-Robles/Senior-Failu-Analysis-Engineer_R269690": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.646775+00:00",
+    "external_id": "/job/US-CA-San-Jose-Rio-Robles/Senior-Failu-Analysis-Engineer_R269690",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Analog Devices:/job/US-CA-San-Jose-Rio-Robles/Senior-Field-Technical-Leader--Consumer_R266738": {
     "company": "Analog Devices",
     "enriched_at": "2026-09-28T23:30:07.563083+00:00",
@@ -191969,6 +192279,30 @@
     "salary_min": null,
     "salary_period": "",
     "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Data-Engineering_R269987": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.610729+00:00",
+    "external_id": "/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Data-Engineering_R269987",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "data science",
+      "analytics",
+      "electrical engineering"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 190457.0,
+    "salary_min": 169768.0,
+    "salary_period": "year",
+    "salary_text": "$169,768 - $190,457 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -192475,6 +192809,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Analog Devices:/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.589281+00:00",
+    "external_id": "/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "Excel"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Analog Devices:/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371": {
     "company": "Analog Devices",
     "enriched_at": "2026-11-09T22:32:59.234219+00:00",
@@ -192610,6 +192963,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Analog Devices:/job/US-MA-Chelmsford-Alpha/Electromechanical-Assembler_R268846": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.640424+00:00",
+    "external_id": "/job/US-MA-Chelmsford-Alpha/Electromechanical-Assembler_R268846",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Analog Devices:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1": {
     "company": "Analog Devices",
     "enriched_at": "2026-12-09T11:21:22.330401+00:00",
@@ -192710,6 +193079,27 @@
     "keywords": [
       "accounting",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.646830+00:00",
+    "external_id": "/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "mechanical engineering",
+      "electrical engineering",
+      "CAD",
+      "SolidWorks"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -193723,6 +194113,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Analog Devices:/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.596614+00:00",
+    "external_id": "/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "C#"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Analog Devices:/job/US-MA-Wilmington/Development-Manager--Cloud-Technologies---Regulated-Software--MedTech-_R261937": {
     "company": "Analog Devices",
     "enriched_at": "2026-10-13T00:54:00.066655+00:00",
@@ -194064,6 +194473,38 @@
     "keywords": [
       "Excel"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-MA-Wilmington/Equipment-Maintenance-Technician--Wafer-Fab_R269935": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.652911+00:00",
+    "external_id": "/job/US-MA-Wilmington/Equipment-Maintenance-Technician--Wafer-Fab_R269935",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-MA-Wilmington/Equipment-Maintenance-Technician--Wafer-Fab_R269955": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.632309+00:00",
+    "external_id": "/job/US-MA-Wilmington/Equipment-Maintenance-Technician--Wafer-Fab_R269955",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -194814,6 +195255,27 @@
     "salary_min": null,
     "salary_period": "",
     "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Analog Devices:/job/US-MA-Wilmington/Senior-Engineer--Embedded-Software_R269985": {
+    "company": "Analog Devices",
+    "enriched_at": "2026-12-14T14:03:55.617979+00:00",
+    "external_id": "/job/US-MA-Wilmington/Senior-Engineer--Embedded-Software_R269985",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "C#",
+      "Docker",
+      "electrical engineering"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 209715.0,
+    "salary_min": 186160.0,
+    "salary_period": "year",
+    "salary_text": "$186,160 - $209,715 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -200740,6 +201202,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/BillericaMA/Technical-Publication-II_R2633179": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-14T14:03:50.127636+00:00",
+    "external_id": "/job/BillericaMA/Technical-Publication-II_R2633179",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/Birch-GroveMT/Production-Control-Material-Handler-III----O3-_R2626214-1": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-22T02:09:10.942123+00:00",
@@ -203575,6 +204055,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/Santa-ClaraCA/IT-Functional-Analyst---Laboratory-Operations---Digital-Solutions_R2635574": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-14T14:03:50.134614+00:00",
+    "external_id": "/job/Santa-ClaraCA/IT-Functional-Analyst---Laboratory-Operations---Digital-Solutions_R2635574",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "audit",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/Santa-ClaraCA/Industrial-Engineer-New-College-Grad--Master-s--Santa-Clara--CA-_R2630069": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-21T21:56:44.405680+00:00",
@@ -206112,6 +206612,24 @@
     "h1b_status": "unknown",
     "keywords": [
       "supply chain",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Systems-Engineer-IV_R2635456": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-14T14:03:50.146270+00:00",
+    "external_id": "/job/Santa-ClaraCA/Systems-Engineer-IV_R2635456",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
       "sales"
     ],
     "salary_currency": "",
@@ -281606,6 +282124,35 @@
     "source_updated_at": "",
     "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
   },
+  "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--TypeScript--Python--and-AWS-_R1007564-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-14T14:01:17.783306+00:00",
+    "external_id": "/job/Plano-TX/Full-stack-Engineer-4--TypeScript--Python--and-AWS-_R1007564-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1001304-2": {
     "company": "Capital One",
     "enriched_at": "2026-11-10T19:43:30.890839+00:00",
@@ -288944,6 +289491,35 @@
     "company": "Capital One",
     "enriched_at": "2026-12-12T09:33:08.799821+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1004939-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1007560-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-14T14:01:17.791193+00:00",
+    "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1007560-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
@@ -445145,6 +445721,48 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/All-California-United-States-of-America/Enterprise-Account-Manager_1216123-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.895708+00:00",
+    "external_id": "/job/All-California-United-States-of-America/Enterprise-Account-Manager_1216123-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain",
+      "sales",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/All-California-United-States-of-America/Enterprise-Account-Manager_1218894-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.870738+00:00",
+    "external_id": "/job/All-California-United-States-of-America/Enterprise-Account-Manager_1218894-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain",
+      "sales",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/All-California-United-States-of-America/Enterprise-Sales-Director---NorCal_1212430-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-09-15T05:05:38.480601+00:00",
@@ -446358,6 +446976,22 @@
       "CRM",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/All-Massachusetts-United-States-of-America/Commercial-Account-Manager-II--Networking-Intermediate_1215543-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951574+00:00",
+    "external_id": "/job/All-Massachusetts-United-States-of-America/Commercial-Account-Manager-II--Networking-Intermediate_1215543-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -448840,14 +449474,11 @@
   },
   "workday:Hewlett Packard Enterprise:/job/Chippewa-Falls-Wisconsin-United-States-of-America/AI-Test-and-Lab-Engineering---ONSITE--Chippewa-Falls--WI-_1212426-2": {
     "company": "Hewlett Packard Enterprise",
-    "enriched_at": "2026-09-22T21:31:56.861178+00:00",
+    "enriched_at": "2026-12-14T14:03:41.951672+00:00",
     "external_id": "/job/Chippewa-Falls-Wisconsin-United-States-of-America/AI-Test-and-Lab-Engineering---ONSITE--Chippewa-Falls--WI-_1212426-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "electrical engineering",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -450320,7 +450951,7 @@
   },
   "workday:Hewlett Packard Enterprise:/job/Durham-North-Carolina-United-States-of-America/Associate-Sales-Engineer-Graduate_1217409": {
     "company": "Hewlett Packard Enterprise",
-    "enriched_at": "2026-10-23T05:01:44.630018+00:00",
+    "enriched_at": "2026-12-14T14:03:41.844000+00:00",
     "external_id": "/job/Durham-North-Carolina-United-States-of-America/Associate-Sales-Engineer-Graduate_1217409",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -450834,6 +451465,25 @@
     "h1b_status": "unknown",
     "keywords": [
       "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/Frisco-Texas-United-States-of-America/IAM-Senior-Engineer-Public-Key-Infrastructure--PKI-_1219358-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.882531+00:00",
+    "external_id": "/job/Frisco-Texas-United-States-of-America/IAM-Senior-Engineer-Public-Key-Infrastructure--PKI-_1219358-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance",
       "legal"
     ],
     "salary_currency": "",
@@ -451934,6 +452584,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/New-York-New-York-United-States-of-America/SLED-Inside-Sales-Account-Manager-II_1215882-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951475+00:00",
+    "external_id": "/job/New-York-New-York-United-States-of-America/SLED-Inside-Sales-Account-Manager-II_1215882-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Oklahoma-City-Oklahoma-United-States-of-America/Senior-Technology-Consultant_1208837-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-09-02T21:21:21.022315+00:00",
@@ -452141,6 +452809,22 @@
       "sales",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/Puteaux-Hauts-de-Seine-France/Private-Cloud-Support-Specialist---Consultant-e--Cloud-Priv-H-F_1216370-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951402+00:00",
+    "external_id": "/job/Puteaux-Hauts-de-Seine-France/Private-Cloud-Support-Specialist---Consultant-e--Cloud-Priv-H-F_1216370-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -454855,6 +455539,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/E2E-Digital-L2C-Architect_1216332-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951630+00:00",
+    "external_id": "/job/Spring-Texas-United-States-of-America/E2E-Digital-L2C-Architect_1216332-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/EE-Hardware-III_1215887-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-10-19T22:35:50.097633+00:00",
@@ -456335,6 +457035,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/SEC-Reporting-Senior-Analyst_1217659": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951533+00:00",
+    "external_id": "/job/Spring-Texas-United-States-of-America/SEC-Reporting-Senior-Analyst_1217659",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/Sales-Support-Analyst-I--SLED-Programs_1208992-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-10-19T04:51:46.818792+00:00",
@@ -456980,6 +457696,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/Vice-President--HR-Technology---AI-Enablement_1220343-1": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.937194+00:00",
+    "external_id": "/job/Spring-Texas-United-States-of-America/Vice-President--HR-Technology---AI-Enablement_1220343-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "procurement",
+      "human resources",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Spring-Texas-United-States-of-America/Warehousing-Logistics-Sourcing-Intelligence-Manager--Houston--TX-_1209705-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-10-06T18:40:25.113691+00:00",
@@ -457480,6 +458216,25 @@
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-09-18T04:55:15.813964+00:00",
     "external_id": "/job/Sunnyvale-California-United-States-of-America/Distinguished-Technologist--VLSI-Engineering_1215195-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "electrical engineering",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.907304+00:00",
+    "external_id": "/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-I---0T1011_1214966",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -459447,6 +460202,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Senior-Systems-Software-Engineer--Linux---Yocto_1218327-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.860597+00:00",
+    "external_id": "/job/Sunnyvale-California-United-States-of-America/Senior-Systems-Software-Engineer--Linux---Yocto_1218327-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Senior-Technical-Marketing-Engineer---Data-Center_1217468-1": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-11-12T23:52:29.060773+00:00",
@@ -459761,7 +460535,7 @@
   },
   "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Sr-Manager--Hardware-Engineering_1210720-2": {
     "company": "Hewlett Packard Enterprise",
-    "enriched_at": "2026-09-02T21:21:20.984823+00:00",
+    "enriched_at": "2026-12-14T14:03:41.917339+00:00",
     "external_id": "/job/Sunnyvale-California-United-States-of-America/Sr-Manager--Hardware-Engineering_1210720-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -460123,6 +460897,30 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer_1207779-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.928898+00:00",
+    "external_id": "/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer_1207779-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "Go",
+      "AWS",
+      "GCP",
+      "Docker",
+      "Terraform",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/Technical-Program-Manager_1214547-2": {
     "company": "Hewlett Packard Enterprise",
     "enriched_at": "2026-09-25T21:47:19.994348+00:00",
@@ -460268,6 +461066,22 @@
       "electrical engineering",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Hewlett Packard Enterprise:/job/Sunnyvale-California-United-States-of-America/VP--Commercial-Architecture--Operations---Intelligence_1220016-2": {
+    "company": "Hewlett Packard Enterprise",
+    "enriched_at": "2026-12-14T14:03:41.951328+00:00",
+    "external_id": "/job/Sunnyvale-California-United-States-of-America/VP--Commercial-Architecture--Operations---Intelligence_1220016-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -637698,17 +638512,11 @@
   },
   "workday:Mastercard:/job/Arlington-Virginia/Lead-Data-Engineer_R-292773": {
     "company": "Mastercard",
-    "enriched_at": "2026-10-19T22:23:16.676745+00:00",
+    "enriched_at": "2026-12-14T14:01:27.345914+00:00",
     "external_id": "/job/Arlington-Virginia/Lead-Data-Engineer_R-292773",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "SQL",
-      "AWS",
-      "Azure",
-      "analytics"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -641121,7 +641929,7 @@
   },
   "workday:Mastercard:/job/OFallon-Missouri/Manager--Legal-Compliance_R-291937": {
     "company": "Mastercard",
-    "enriched_at": "2026-12-04T07:55:40.273856+00:00",
+    "enriched_at": "2026-12-14T14:01:27.345654+00:00",
     "external_id": "/job/OFallon-Missouri/Manager--Legal-Compliance_R-291937",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -641129,6 +641937,22 @@
       "compliance",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/OFallon-Missouri/Manager--Mergers-and-Acquisitions_R-296374": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-14T14:01:27.345868+00:00",
+    "external_id": "/job/OFallon-Missouri/Manager--Mergers-and-Acquisitions_R-296374",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -642121,6 +642945,31 @@
       "SQL",
       "AWS",
       "analytics",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/OFallon-Missouri/Senior-DevOps-Platform-Engineer_R-294917-1": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-14T14:01:27.346006+00:00",
+    "external_id": "/job/OFallon-Missouri/Senior-DevOps-Platform-Engineer_R-294917-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
       "compliance"
     ],
     "salary_currency": "",
@@ -644268,7 +645117,7 @@
   },
   "workday:Mastercard:/job/Purchase-New-York/Director--FP-A---Commercial_R-294015-1": {
     "company": "Mastercard",
-    "enriched_at": "2026-12-04T07:55:40.273801+00:00",
+    "enriched_at": "2026-12-14T14:01:27.345821+00:00",
     "external_id": "/job/Purchase-New-York/Director--FP-A---Commercial_R-294015-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -645722,6 +646571,22 @@
       "sales",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/Purchase-New-York/Vice-President--Controller---Services-and-Marketing_R-295473-1": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-14T14:01:27.345950+00:00",
+    "external_id": "/job/Purchase-New-York/Vice-President--Controller---Services-and-Marketing_R-295473-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -692206,7 +693071,7 @@
   },
   "workday:Morgan Stanley:/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.698836+00:00",
+    "enriched_at": "2026-12-14T14:02:34.902888+00:00",
     "external_id": "/job/1-New-York-Plaza/VP--Department-Manager--Client-Onboarding_PT-JR046231-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -692294,16 +693159,19 @@
   },
   "workday:Morgan Stanley:/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.738768+00:00",
+    "enriched_at": "2026-12-14T14:02:34.957230+00:00",
     "external_id": "/job/750-Seventh-Ave--NY/Engineering-Lead---Equities-Derivatives-Technology---Executive-Director_PT-JR037125",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "risk management",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 250000.0,
+    "salary_min": 250000.0,
+    "salary_period": "year",
+    "salary_text": "$250,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -694191,7 +695059,7 @@
   },
   "workday:Morgan Stanley:/job/Beavercreek-Ohio-United-States-of-America/Registered-Client-Relationship-Analyst_JR046409": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.714820+00:00",
+    "enriched_at": "2026-12-14T14:02:34.922436+00:00",
     "external_id": "/job/Beavercreek-Ohio-United-States-of-America/Registered-Client-Relationship-Analyst_JR046409",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -694667,7 +695535,7 @@
   },
   "workday:Morgan Stanley:/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.703266+00:00",
+    "enriched_at": "2026-12-14T14:02:34.908422+00:00",
     "external_id": "/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -694882,7 +695750,7 @@
   },
   "workday:Morgan Stanley:/job/Charleston-South-Carolina-United-States-of-America/Registered-Client-Service-Associate_JR045261": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.731658+00:00",
+    "enriched_at": "2026-12-14T14:02:34.943045+00:00",
     "external_id": "/job/Charleston-South-Carolina-United-States-of-America/Registered-Client-Service-Associate_JR045261",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -696356,7 +697224,7 @@
   },
   "workday:Morgan Stanley:/job/Denver-Colorado-United-States-of-America/Client-Service-Associate_JR042543": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.692938+00:00",
+    "enriched_at": "2026-12-14T14:02:34.895350+00:00",
     "external_id": "/job/Denver-Colorado-United-States-of-America/Client-Service-Associate_JR042543",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -696670,7 +697538,7 @@
   },
   "workday:Morgan Stanley:/job/Garden-City-New-York-United-States-of-America/Client-Relationship-Analyst_JR036497-2": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.738886+00:00",
+    "enriched_at": "2026-12-14T14:02:34.974728+00:00",
     "external_id": "/job/Garden-City-New-York-United-States-of-America/Client-Relationship-Analyst_JR036497-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -697389,7 +698257,7 @@
   },
   "workday:Morgan Stanley:/job/Kansas-City-Missouri-United-States-of-America/Client-Relationship-Analyst_JR046401-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.709943+00:00",
+    "enriched_at": "2026-12-14T14:02:34.916408+00:00",
     "external_id": "/job/Kansas-City-Missouri-United-States-of-America/Client-Relationship-Analyst_JR046401-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -698240,16 +699108,20 @@
   },
   "workday:Morgan Stanley:/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.738824+00:00",
+    "enriched_at": "2026-12-14T14:02:34.961843+00:00",
     "external_id": "/job/Menlo-Park-California-United-States-of-America/Wealth-Management-Analyst_JR041910",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "Excel",
+      "digital marketing",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 125000.0,
+    "salary_min": 125000.0,
+    "salary_period": "year",
+    "salary_text": "$125k per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -698338,7 +699210,7 @@
   },
   "workday:Morgan Stanley:/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.720888+00:00",
+    "enriched_at": "2026-12-14T14:02:34.929866+00:00",
     "external_id": "/job/Middleton-Massachusetts-United-States-of-America/Client-Service-Associate_JR045645",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -698909,18 +699781,21 @@
   },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/Alternative-Investments-Sales-Desk-Associate_PT-JR045323-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.738685+00:00",
+    "enriched_at": "2026-12-14T14:02:34.951397+00:00",
     "external_id": "/job/New-York-New-York-United-States-of-America/Alternative-Investments-Sales-Desk-Associate_PT-JR045323-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "sales"
+      "Excel",
+      "sales",
+      "CRM",
+      "recruiting"
     ],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "salary_currency": "USD",
+    "salary_max": 115000.0,
+    "salary_min": 115000.0,
+    "salary_period": "year",
+    "salary_text": "$115,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -701672,16 +702547,20 @@
   },
   "workday:Morgan Stanley:/job/New-York-New-York-United-States-of-America/International-Registered-CSA_JR040613-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.738855+00:00",
+    "enriched_at": "2026-12-14T14:02:34.968095+00:00",
     "external_id": "/job/New-York-New-York-United-States-of-America/International-Registered-CSA_JR040613-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
-    "salary_currency": "",
-    "salary_max": null,
-    "salary_min": null,
-    "salary_period": "",
-    "salary_text": "",
+    "keywords": [
+      "Excel",
+      "logistics",
+      "recruiting"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 90000.0,
+    "salary_min": 90000.0,
+    "salary_period": "year",
+    "salary_text": "$90,000 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -708327,7 +709206,7 @@
   },
   "workday:Morgan Stanley:/job/West-Des-Moines-Iowa-United-States-of-America/Wealth-Management-Associate_JR041929-1": {
     "company": "Morgan Stanley",
-    "enriched_at": "2026-12-06T20:31:39.725618+00:00",
+    "enriched_at": "2026-12-14T14:02:34.935662+00:00",
     "external_id": "/job/West-Des-Moines-Iowa-United-States-of-America/Wealth-Management-Associate_JR041929-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -936525,18 +937404,16 @@
   },
   "workday:PayPal:/job/Austin-Texas-United-States-of-America/Director--Experience-Design-Systems_R0137762": {
     "company": "PayPal",
-    "enriched_at": "2026-11-09T22:24:56.860647+00:00",
+    "enriched_at": "2026-12-14T14:01:53.009684+00:00",
     "external_id": "/job/Austin-Texas-United-States-of-America/Director--Experience-Design-Systems_R0137762",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "legal"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 294250.0,
-    "salary_min": 198000.0,
-    "salary_period": "year",
-    "salary_text": "$198,000.00 - $294,250.00 Annually",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -937782,6 +938659,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PayPal:/job/New-York-City-New-York-United-States-of-America/Director--Compliance_R0138533": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009645+00:00",
+    "external_id": "/job/New-York-City-New-York-United-States-of-America/Director--Compliance_R0138533",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PayPal:/job/New-York-City-New-York-United-States-of-America/Director--Content_R0137764": {
     "company": "PayPal",
     "enriched_at": "2026-10-21T21:45:49.705346+00:00",
@@ -938225,6 +939120,22 @@
     "salary_min": 116500.0,
     "salary_period": "year",
     "salary_text": "$116,500.00 - $173,250.00 Annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PayPal:/job/New-York-City-New-York-United-States-of-America/Manager--Business-Operations_R0139566": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009774+00:00",
+    "external_id": "/job/New-York-City-New-York-United-States-of-America/Manager--Business-Operations_R0139566",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -938683,6 +939594,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PayPal:/job/New-York-City-New-York-United-States-of-America/Sr-Manager--GTM_R0139761": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009346+00:00",
+    "external_id": "/job/New-York-City-New-York-United-States-of-America/Sr-Manager--GTM_R0139761",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PayPal:/job/New-York-City-New-York-United-States-of-America/Sr-Manager--Product-Marketing_R0137821": {
     "company": "PayPal",
     "enriched_at": "2026-09-21T22:01:40.782038+00:00",
@@ -938918,6 +939845,22 @@
     "salary_min": 178500.0,
     "salary_period": "year",
     "salary_text": "$178,500.00 - $265,100.00 Annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PayPal:/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009516+00:00",
+    "external_id": "/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -939625,6 +940568,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PayPal:/job/San-Jose-California-United-States-of-America/Senior-Product-Manager_R0139481": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009825+00:00",
+    "external_id": "/job/San-Jose-California-United-States-of-America/Senior-Product-Manager_R0139481",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PayPal:/job/San-Jose-California-United-States-of-America/Senior-Program-Manager_R0138529": {
     "company": "PayPal",
     "enriched_at": "2026-10-16T21:11:32.197996+00:00",
@@ -939888,6 +940847,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "without sponsorship."
   },
+  "workday:PayPal:/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer--Fraud-Protection_R0139332": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009560+00:00",
+    "external_id": "/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer--Fraud-Protection_R0139332",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PayPal:/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0137213": {
     "company": "PayPal",
     "enriched_at": "2026-08-14T22:33:48.877057+00:00",
@@ -939977,18 +940952,16 @@
   },
   "workday:PayPal:/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139190": {
     "company": "PayPal",
-    "enriched_at": "2026-12-03T07:15:56.970466+00:00",
+    "enriched_at": "2026-12-14T14:01:53.009610+00:00",
     "external_id": "/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139190",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "data science"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 212850.0,
-    "salary_min": 143500.0,
-    "salary_period": "year",
-    "salary_text": "$143,500.00 - $212,850.00 Annually",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -941415,6 +942388,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PayPal:/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139326": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009476+00:00",
+    "external_id": "/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer_R0139326",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PayPal:/job/San-Jose-California-United-States-of-America/Technical-Product-Manager-Lead_R0137862": {
     "company": "PayPal",
     "enriched_at": "2026-09-22T04:57:40.286288+00:00",
@@ -941629,6 +942618,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "without sponsorship."
+  },
+  "workday:PayPal:/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624": {
+    "company": "PayPal",
+    "enriched_at": "2026-12-14T14:01:53.009873+00:00",
+    "external_id": "/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PayPal:/job/Scottsdale-Arizona-United-States-of-America/Sr-Analyst--Operations_R0137783": {
     "company": "PayPal",
@@ -1210274,7 +1211279,7 @@
   },
   "workday:Salesforce:/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234": {
     "company": "Salesforce",
-    "enriched_at": "2026-09-25T04:56:45.727071+00:00",
+    "enriched_at": "2026-12-14T14:00:39.215134+00:00",
     "external_id": "/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1210292,10 +1211297,10 @@
       "legal"
     ],
     "salary_currency": "USD",
-    "salary_max": 452500.0,
-    "salary_min": 247800.0,
+    "salary_max": 287910.0,
+    "salary_min": 157640.0,
     "salary_period": "year",
-    "salary_text": "$247,800 - $452,500 annually",
+    "salary_text": "$157,640 - $287,910 annually",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
