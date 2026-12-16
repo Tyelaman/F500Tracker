@@ -7,18 +7,18 @@
 
 F500Tracker is an automated pipeline that discovers U.S.-based internships and full-time positions from Fortune 500 career sites, enriches them with salary, skills, categories, and posting-level visa sponsorship signals, and publishes searchable job data.
 
-Last updated: **December 16, 2026 at 08:35 UTC**
+Last updated: **December 16, 2026 at 21:06 UTC**
 
 | Public metric | Count |
 |---|---:|
 | Tracked Fortune 500 companies | 55 |
-| Internships | 353 |
-| Full-time positions | 14115 |
-| Total current jobs | 14468 |
-| Jobs with disclosed salary | 1173 |
+| Internships | 354 |
+| Full-time positions | 14124 |
+| Total current jobs | 14478 |
+| Jobs with disclosed salary | 1155 |
 | Sponsorship-supported jobs | 0 |
-| Jobs explicitly not offering sponsorship | 2016 |
-| Jobs where sponsorship is not specified | 12452 |
+| Jobs explicitly not offering sponsorship | 2007 |
+| Jobs where sponsorship is not specified | 12471 |
 
 [Internships](jobs/internships.md) · [Full-time roles](jobs/full-time.md) · [Searchable site](https://tyelaman.github.io/F500Tracker/) · [Public JSON](data/jobs.json)
 
