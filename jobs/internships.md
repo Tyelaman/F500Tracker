@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 17, 2026 at 05:53 UTC
+Last updated: December 17, 2026 at 13:03 UTC
 
-Current internships: 351
+Current internships: 347
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (10)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (215)](#other)
+[Software & IT (36)](#software-it) · [Data & AI (5)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (214)](#other)
 
 <a id="software-it"></a>
 
@@ -166,13 +166,10 @@ Open positions: 6
 
 ## Sales & Marketing
 
-Open positions: 10
+Open positions: 7
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 294 | S&P Global | Summer intern, Marketing | New York, NY | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Summer-intern--Marketing_332677) |
-| 294 | S&P Global | Summer Intern, Americas Sales Strategy | New York, NY | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Americas-Sales-Strategy-Intern_332674-1) |
-| 294 | S&P Global | Summer intern, Inside Sales | New York, NY | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Summer-intern--Inside-Sales_332676-1) |
 | 99 | Nike | NIKE, Inc. Marketing Vanguard Program (MVP) Graduate Internship | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Marketing-Vanguard-Program--MVP--Graduate-Internship_R-91139) |
 | 125 | Micron Technology | Intern - Sales Strategy and Operations | San Jose, CA | Sales & Marketing | Not disclosed | analytics · Excel · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Sales-Strategy-and-Operations-Summer-Intern_JR116055) |
 | 125 | Micron Technology | Intern - Sales Development | Boise, ID - Main Site | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · CRM | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SDR_JR112775) |
@@ -236,7 +233,7 @@ Open positions: 3
 
 ## Other
 
-Open positions: 215
+Open positions: 214
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -244,14 +241,13 @@ Open positions: 215
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 34 | Humana | Humana Technology Internship – Summer 2027 | Louisville, KY | Other | Not disclosed | — | Not specified | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Louisville-KY/Humana-Technology-Internship---Summer-2027_R-424692-1) |
 | 88 | Intel | Facilities Technician Intern | US, Arizona, Phoenix | Other | Not disclosed | Excel · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975) |
 | 39 | Morgan Stanley | Intern | Chicago, Illinois, United States of America | Other | $20/hr | sales · recruiting | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1) |
 | 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | — | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
 | 396 | Analog Devices | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | Other | Not disclosed | artificial intelligence · Excel | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) |
 | 396 | Analog Devices | Design Evaluation Engineering Intern | US, MA, Wilmington | Other | Not disclosed | Python · C# | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
 | 396 | Analog Devices | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | Other | Not disclosed | mechanical engineering · electrical engineering · CAD · SolidWorks | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925) |
-| 294 | S&P Global | Commercial Intern | New York, NY | Other | Not disclosed | Python · SQL · analytics · Excel · supply chain | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Commercial-Intern_332675) |
-| 294 | S&P Global | Summer Intern, Americas Client Coverage | New York, NY | Other | Not disclosed | analytics · Excel · supply chain · sales · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/Commercial-Intern_332673-1) |
 | 476 | Marvell Technology | Corporate Philanthropy Intern, Bachelor's - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Corporate-Philanthropy-Intern--Bachelor-s---Summer-2027_2605558-1) |
 | 476 | Marvell Technology | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) |
 | 19 | Centene | Strategic Provider Partnerships Undergraduate Summer Intern | Remote-MO | Other | Not disclosed | — | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Undergraduate-Summer-Intern_1667831) |

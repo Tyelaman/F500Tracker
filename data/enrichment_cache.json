@@ -159591,11 +159591,13 @@
   },
   "greenhouse:DoorDash:8294468": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:48.959124+00:00",
+    "enriched_at": "2026-12-17T13:00:10.154902+00:00",
     "external_id": "8294468",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
+      "Python",
+      "Java",
       "SQL",
       "machine learning",
       "Excel",
@@ -159603,8 +159605,7 @@
       "logistics",
       "recruiting",
       "compliance",
-      "legal",
-      "contracts"
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -159612,7 +159613,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-17T07:25:45-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8300638": {
@@ -164443,7 +164444,7 @@
   },
   "greenhouse:DoorDash:8487052": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:47.486436+00:00",
+    "enriched_at": "2026-12-17T13:00:10.199780+00:00",
     "external_id": "8487052",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -164462,7 +164463,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T14:10:35-05:00",
+    "source_updated_at": "2026-12-17T07:58:08-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8487105": {
@@ -164663,7 +164664,7 @@
   },
   "greenhouse:DoorDash:8491494": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:47.445624+00:00",
+    "enriched_at": "2026-12-17T13:00:10.190127+00:00",
     "external_id": "8491494",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -164684,7 +164685,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-17T06:14:38-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8491506": {
@@ -164763,7 +164764,7 @@
   },
   "greenhouse:DoorDash:8493494": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:45.521585+00:00",
+    "enriched_at": "2026-12-17T13:00:10.146290+00:00",
     "external_id": "8493494",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -164782,7 +164783,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-17T02:01:11-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8493506": {
@@ -165083,6 +165084,101 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-17T00:41:07-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8497573": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-17T13:00:10.163448+00:00",
+    "external_id": "8497573",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 2.0,
+    "salary_min": 2.0,
+    "salary_period": "hour",
+    "salary_text": "$2/hour",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-17T02:46:46-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8497577": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-17T13:00:10.181255+00:00",
+    "external_id": "8497577",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-17T06:29:24-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8497589": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-17T13:00:10.136917+00:00",
+    "external_id": "8497589",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-17T03:44:02-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8497884": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-17T13:00:10.172101+00:00",
+    "external_id": "8497884",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "Excel",
+      "audit",
+      "logistics",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-17T07:50:10-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Oscar Health:3083308": {
@@ -187238,7 +187334,7 @@
   },
   "workday:Allstate:/job/US---Remote/Risk--Data---AI-Software-Engineer--Remote--US-_R36643-1": {
     "company": "Allstate",
-    "enriched_at": "2026-11-14T18:05:15.149141+00:00",
+    "enriched_at": "2026-12-17T13:02:34.408039+00:00",
     "external_id": "/job/US---Remote/Risk--Data---AI-Software-Engineer--Remote--US-_R36643-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -187308,7 +187404,7 @@
   },
   "workday:Allstate:/job/US---Remote/Senior-AI-Software-Engineer_R36143-1": {
     "company": "Allstate",
-    "enriched_at": "2026-10-13T22:56:23.333943+00:00",
+    "enriched_at": "2026-12-17T13:02:34.394793+00:00",
     "external_id": "/job/US---Remote/Senior-AI-Software-Engineer_R36143-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -188030,6 +188126,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/US---Remote/Sourcing-Lead-Consultant_R37838": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.442830+00:00",
+    "external_id": "/job/US---Remote/Sourcing-Lead-Consultant_R37838",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/US---Remote/Specialty-Operations-Claims--Property---Casualty-Reinsurance--Senior-Consultant-II_R36339": {
     "company": "Allstate",
     "enriched_at": "2026-10-23T17:17:47.930842+00:00",
@@ -188684,6 +188796,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/USA---CA-Remote/Bodily-Injury-Adjuster--Remote_R37959": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.378859+00:00",
+    "external_id": "/job/USA---CA-Remote/Bodily-Injury-Adjuster--Remote_R37959",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/USA---CA-Remote/Claims-Team-Leader_R33611": {
     "company": "Allstate",
     "enriched_at": "2026-09-16T21:28:55.706592+00:00",
@@ -189009,6 +189140,24 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---DE-Remote/Territory-Sales-Manager--Delaware-_R38107": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.442861+00:00",
+    "external_id": "/job/USA---DE-Remote/Territory-Sales-Manager--Delaware-_R38107",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/USA---FL-Remote/Attorney-Represented-Bodily-Injury-Adjuster_R33182": {
     "company": "Allstate",
@@ -190709,6 +190858,29 @@
     "h1b_status": "does_not_support_h1b",
     "keywords": [
       "artificial intelligence",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---IL-Remote/Product-Engineer---Data---Reporting-Engineer_R37782-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.436136+00:00",
+    "external_id": "/job/USA---IL-Remote/Product-Engineer---Data---Reporting-Engineer_R37782-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "SQL",
+      "Azure",
+      "analytics",
+      "Excel",
       "compliance",
       "contracts"
     ],
@@ -192423,6 +192595,50 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/USA---NY-Remote/Expert-Trial-Attorney--Bodily-Injury-Litigation--Hybrid---New-York-Metro-Hudson-Valley--NY-_R38091": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.412880+00:00",
+    "external_id": "/job/USA---NY-Remote/Expert-Trial-Attorney--Bodily-Injury-Litigation--Hybrid---New-York-Metro-Hudson-Valley--NY-_R38091",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "risk management",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---NY-Remote/Expert-Trial-Attorney--PIP-SIU--Remote---New-York-_R37872-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.421036+00:00",
+    "external_id": "/job/USA---NY-Remote/Expert-Trial-Attorney--PIP-SIU--Remote---New-York-_R37872-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "risk management",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
   "workday:Allstate:/job/USA---NY-Remote/Field-Auto-Appraiser---Brooklyn--NY_R36184": {
     "company": "Allstate",
     "enriched_at": "2026-10-17T04:34:16.928433+00:00",
@@ -192769,6 +192985,28 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Allstate:/job/USA---NY-Remote/Senior-Trial-Attorney--Hybrid---New-York-Metro-Hudson-Valley--NY-_R37869": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.428983+00:00",
+    "external_id": "/job/USA---NY-Remote/Senior-Trial-Attorney--Hybrid---New-York-Metro-Hudson-Valley--NY-_R37869",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "risk management",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
   "workday:Allstate:/job/USA---NY-Remote/Senior-Trial-Attorney--Hybrid---New-York-Metro-_R34797": {
     "company": "Allstate",
@@ -193650,6 +193888,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Allstate:/job/USA---TX-Remote/Catastrophe-Property-Inside-Adjuster_R37817": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.401476+00:00",
+    "external_id": "/job/USA---TX-Remote/Catastrophe-Property-Inside-Adjuster_R37817",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 104000.0,
+    "salary_min": 50000.0,
+    "salary_period": "year",
+    "salary_text": "$50,000.00 - $104,000.00 / Annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
   "workday:Allstate:/job/USA---TX-Remote/Claim-Adjuster---CST_R35788": {
     "company": "Allstate",
     "enriched_at": "2026-10-06T18:37:31.961212+00:00",
@@ -194287,6 +194544,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/USA---TX-Remote/Senior-Trial-Attorney--Hybrid---Houston--TX-_R37778-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.442783+00:00",
+    "external_id": "/job/USA---TX-Remote/Senior-Trial-Attorney--Hybrid---Houston--TX-_R37778-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Allstate:/job/USA---TX-Remote/Senior-Trial-Attorney--Remote---Dallas--TX-_R37133": {
     "company": "Allstate",
     "enriched_at": "2026-12-01T02:01:38.880322+00:00",
@@ -194370,6 +194643,26 @@
     "keywords": [
       "Excel",
       "risk management",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---TX-Remote/Travel-Adjuster---Field-Estimating---Remote--Central-or-Mountain-Time-Zone-_R38200-1": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-17T13:02:34.386780+00:00",
+    "external_id": "/job/USA---TX-Remote/Travel-Adjuster---Field-Estimating---Remote--Central-or-Mountain-Time-Zone-_R38200-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
       "compliance",
       "legal",
       "contracts"
@@ -265972,7 +266265,7 @@
   },
   "workday:Capital One:/job/Jackson-MS/Area-Sales-Manager---Jackson--Mississippi_R1005167-1": {
     "company": "Capital One",
-    "enriched_at": "2026-11-12T23:38:37.569559+00:00",
+    "enriched_at": "2026-12-17T13:00:59.069398+00:00",
     "external_id": "/job/Jackson-MS/Area-Sales-Manager---Jackson--Mississippi_R1005167-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -265980,6 +266273,7 @@
       "sales",
       "recruiting",
       "compliance",
+      "legal",
       "contracts"
     ],
     "salary_currency": "",
@@ -268052,6 +268346,35 @@
     "company": "Capital One",
     "enriched_at": "2026-12-05T07:44:41.501740+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--GoLang--AWS-_R1003153",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Python",
+      "Java",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      "Rust",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ing coding standards and design patterns across teams At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e."
+  },
+  "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1": {
+    "company": "Capital One",
+    "enriched_at": "2026-12-17T13:00:59.074398+00:00",
+    "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
@@ -468773,6 +469096,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Fort-Myers-FL/Medicare-Field-Sales---Lee-County_R-440636": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094220+00:00",
+    "external_id": "/job/Fort-Myers-FL/Medicare-Field-Sales---Lee-County_R-440636",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Fort-Myers-FL/Medicare-Sales-Field-Agent---Lee-County_R-402748": {
     "company": "Humana",
     "enriched_at": "2026-09-28T23:20:29.449345+00:00",
@@ -470090,29 +470431,19 @@
   },
   "workday:Humana:/job/Louisville-KY/Humana-Technology-Internship---Summer-2027_R-424692-1": {
     "company": "Humana",
-    "enriched_at": "2026-10-08T23:24:18.218043+00:00",
+    "enriched_at": "2026-12-17T13:02:05.094265+00:00",
     "external_id": "/job/Louisville-KY/Humana-Technology-Internship---Summer-2027_R-424692-1",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "Python",
-      "Java",
-      "C#",
-      "JavaScript",
-      "SQL",
-      "machine learning",
-      "data science",
-      "analytics",
-      "compliance"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 96800.0,
-    "salary_min": 37440.0,
-    "salary_period": "year",
-    "salary_text": "$37,440 - $96,800 per year",
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Humana does not provide visa sponsorship or support for OPT/CPT/J1 for this internship position ."
+    "sponsorship_evidence": ""
   },
   "workday:Humana:/job/Louisville-KY/Internal-Auditor_R-430068-1": {
     "company": "Humana",
@@ -471446,6 +471777,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Milwaukee-WI/Care-Coach---Milwaukee-County--WI_R-440119": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094047+00:00",
+    "external_id": "/job/Milwaukee-WI/Care-Coach---Milwaukee-County--WI_R-440119",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Milwaukee-WI/Case-Manager--Eau-Claire_R-429137": {
     "company": "Humana",
     "enriched_at": "2026-09-04T16:25:14.653814+00:00",
@@ -471897,6 +472244,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Naples-FL/Medicare-Field-Sales---Collier_R-440640": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094177+00:00",
+    "external_id": "/job/Naples-FL/Medicare-Field-Sales---Collier_R-440640",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Nashville-TN/Administrative-Assistant_R-425637": {
     "company": "Humana",
     "enriched_at": "2026-10-02T22:17:34.143751+00:00",
@@ -472002,6 +472367,22 @@
     "salary_min": 106900.0,
     "salary_period": "year",
     "salary_text": "$106,900 - $147,000 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Neillsville-WI/Case-Manager---Neillsville--WI_R-438959": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094756+00:00",
+    "external_id": "/job/Neillsville-WI/Case-Manager---Neillsville--WI_R-438959",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -472935,6 +473316,22 @@
     "salary_min": 84700.0,
     "salary_period": "year",
     "salary_text": "$84,700 - $145,500 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-District-of-Columbia/Assistant-General-Counsel--Clinical-Operations_R-436546-1": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094688+00:00",
+    "external_id": "/job/Remote-District-of-Columbia/Assistant-General-Counsel--Clinical-Operations_R-436546-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -476403,6 +476800,54 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Monday---Friday-_R-439673": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094312+00:00",
+    "external_id": "/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Monday---Friday-_R-439673",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Sunday---Thursday-_R-439677": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094365+00:00",
+    "external_id": "/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Sunday---Thursday-_R-439677",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Tuesday---Saturday-_R-439676": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094446+00:00",
+    "external_id": "/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Prof--Tuesday---Saturday-_R-439676",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Behavioral-Health-Professional_R-429926": {
     "company": "Humana",
     "enriched_at": "2026-09-16T04:51:56.665434+00:00",
@@ -476418,6 +476863,38 @@
     "salary_min": 65000.0,
     "salary_period": "year",
     "salary_text": "$65,000 - $88,600 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Nurse--Sunday---Thursday-_R-440014": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094512+00:00",
+    "external_id": "/job/Remote-Louisiana/Utilization-Management-Nurse--Sunday---Thursday-_R-440014",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Louisiana/Utilization-Management-Nurse--Tuesday---Saturday-_R-440015": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094581+00:00",
+    "external_id": "/job/Remote-Louisiana/Utilization-Management-Nurse--Tuesday---Saturday-_R-440015",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -477364,6 +477841,22 @@
     "salary_min": 78400.0,
     "salary_period": "year",
     "salary_text": "$78,400 - $107,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Oklahoma/Mom-s-First-Maternity--Telephonic-Nurse_R-440427": {
+    "company": "Humana",
+    "enriched_at": "2026-12-17T13:02:05.094625+00:00",
+    "external_id": "/job/Remote-Oklahoma/Mom-s-First-Maternity--Telephonic-Nurse_R-440427",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1211761,6 +1212254,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:S&P Global:/job/Dallas-TX/Specialized-Account-Services-Associate-Director--Data-Services_332844-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-17T13:01:28.234796+00:00",
+    "external_id": "/job/Dallas-TX/Specialized-Account-Services-Associate-Director--Data-Services_332844-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "supply chain",
+      "sales",
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:S&P Global:/job/Dallas-TX/Sr-Financial-Data-Researcher_325788-1": {
     "company": "S&P Global",
     "enriched_at": "2026-09-02T21:06:15.567463+00:00",
@@ -1211938,7 +1212453,7 @@
   },
   "workday:S&P Global:/job/Houston-TX/Associate-Director---Chemicals-Consulting_332480-1": {
     "company": "S&P Global",
-    "enriched_at": "2026-11-09T06:26:51.862348+00:00",
+    "enriched_at": "2026-12-17T13:01:28.224492+00:00",
     "external_id": "/job/Houston-TX/Associate-Director---Chemicals-Consulting_332480-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1212256,14 +1212771,13 @@
   },
   "workday:S&P Global:/job/IN---GURUGRAM-DLF-DOWNTOWN-BLOCK-4-FL-1112/Regulatory-Reporting-Product-Manager_329909-2": {
     "company": "S&P Global",
-    "enriched_at": "2026-11-04T19:49:05.848605+00:00",
+    "enriched_at": "2026-12-17T13:01:28.244131+00:00",
     "external_id": "/job/IN---GURUGRAM-DLF-DOWNTOWN-BLOCK-4-FL-1112/Regulatory-Reporting-Product-Manager_329909-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
       "SQL",
       "supply chain",
-      "sales",
       "compliance"
     ],
     "salary_currency": "",
@@ -1212789,7 +1213303,7 @@
   },
   "workday:S&P Global:/job/IN---MUMBAI-PHOENIX-PARAGON-PLAZA/Lead-Software-Engineer--Data-Engineer-_325737-1": {
     "company": "S&P Global",
-    "enriched_at": "2026-11-26T08:15:54.564925+00:00",
+    "enriched_at": "2026-12-17T13:01:28.195242+00:00",
     "external_id": "/job/IN---MUMBAI-PHOENIX-PARAGON-PLAZA/Lead-Software-Engineer--Data-Engineer-_325737-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1213003,6 +1213517,28 @@
       "Excel",
       "supply chain",
       "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:S&P Global:/job/Nashville-TN/Data-Researcher--Data-Content-Management_333367-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-17T13:01:28.205102+00:00",
+    "external_id": "/job/Nashville-TN/Data-Researcher--Data-Content-Management_333367-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "financial modeling",
+      "accounting",
+      "supply chain",
       "compliance"
     ],
     "salary_currency": "",
@@ -1215604,7 +1216140,7 @@
   },
   "workday:S&P Global:/job/New-York-NY/Senior-Analyst--Corporates-Ratings---Media--Telecommunications-and-Business-Services--New-York_332042-1": {
     "company": "S&P Global",
-    "enriched_at": "2026-10-17T04:27:16.372093+00:00",
+    "enriched_at": "2026-12-17T13:01:28.212642+00:00",
     "external_id": "/job/New-York-NY/Senior-Analyst--Corporates-Ratings---Media--Telecommunications-and-Business-Services--New-York_332042-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1309418,6 +1309954,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Austin-TX/Relationship-Banker---Senior-Relationship-Banker---Mopac_R0122962": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.274839+00:00",
+    "external_id": "/job/Austin-TX/Relationship-Banker---Senior-Relationship-Banker---Mopac_R0122962",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Austin-TX/Universal-Banker---Lakeline_R0118317-1": {
     "company": "Truist Financial",
     "enriched_at": "2026-08-25T02:03:59.520493+00:00",
@@ -1310490,6 +1311042,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Boca-Raton-FL/Premier-Advisor--Market-Development---Boca-Raton--FL_R0122947": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302277+00:00",
+    "external_id": "/job/Boca-Raton-FL/Premier-Advisor--Market-Development---Boca-Raton--FL_R0122947",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Boca-Raton-FL/Premier-Team-Director---Ft-Lauderdale--Boca-Raton--West-Palm-Beach_R0118484": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-03T16:38:12.728406+00:00",
@@ -1311283,6 +1311851,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Butner-NC/Relationship-Banker-or-Senior-Relationship-Banker---Spanish-Preferred---Butner_R0122944": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.296402+00:00",
+    "external_id": "/job/Butner-NC/Relationship-Banker-or-Senior-Relationship-Banker---Spanish-Preferred---Butner_R0122944",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
+  },
   "workday:Truist Financial:/job/Calhoun-KY/Branch-Leader--Western-Kentucky-Area_R0120298": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-30T22:32:12.824811+00:00",
@@ -1311931,6 +1312520,22 @@
       "tax",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Charleston-SC/Retail-Mortgage-Loan-Originator_R0122940": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302423+00:00",
+    "external_id": "/job/Charleston-SC/Retail-Mortgage-Loan-Originator_R0122940",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1312616,6 +1313221,22 @@
     "keywords": [
       "tax"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Charlotte-NC/Aircraft-Captain_R0122913": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302597+00:00",
+    "external_id": "/job/Charlotte-NC/Aircraft-Captain_R0122913",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1314753,6 +1315374,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Charlotte-NC/Real-Estate-Operations-Manager_R0122047": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302322+00:00",
+    "external_id": "/job/Charlotte-NC/Real-Estate-Operations-Manager_R0122047",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Charlotte-NC/Regulatory-Policy-Manager_R0116546": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-19T22:35:35.600924+00:00",
@@ -1314913,6 +1315550,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Charlotte-NC/Risk-Finance-Data-Management-Manager-II_R0122945": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302110+00:00",
+    "external_id": "/job/Charlotte-NC/Risk-Finance-Data-Management-Manager-II_R0122945",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1315166,6 +1315819,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Charlotte-NC/Senior-HR-Reporting---Analytics-Consultant_R0122798": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302179+00:00",
+    "external_id": "/job/Charlotte-NC/Senior-HR-Reporting---Analytics-Consultant_R0122798",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Charlotte-NC/Senior-Operations-Consultant--Promotions-Program-Office_R0119466": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-21T22:13:11.853525+00:00",
@@ -1315325,6 +1315996,22 @@
       "tax",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Charlotte-NC/Software-Engineer-III_R0122946": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302397+00:00",
+    "external_id": "/job/Charlotte-NC/Software-Engineer-III_R0122946",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1317785,6 +1318472,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Cookeville-TN/Client-Care-Servicing-Specialist-Consumer-ASC_R0121885": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.280564+00:00",
+    "external_id": "/job/Cookeville-TN/Client-Care-Servicing-Specialist-Consumer-ASC_R0121885",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Coppell-TX/Branch-Leader---Coppell_R0117920": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-19T22:35:35.498456+00:00",
@@ -1319347,6 +1320050,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Durham-NC---125-Sherron-Road/Senior-Relationship-Banker--Saturdays-Required---Durham-Chapel-Hill-Area_R0120450": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.280488+00:00",
+    "external_id": "/job/Durham-NC---125-Sherron-Road/Senior-Relationship-Banker--Saturdays-Required---Durham-Chapel-Hill-Area_R0120450",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Durham-NC---1855-Hillandale-Road/Senior-Relationship-Banker--Saturday-Required----Durham-Chapel-Hill-Area_R0120053": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-18T20:32:26.311515+00:00",
@@ -1319575,6 +1320294,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Durham-NC/Relationship-Banker-or-Senior-Relationship-Banker--Saturday-Required----Northgate_R0122941": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.301977+00:00",
+    "external_id": "/job/Durham-NC/Relationship-Banker-or-Senior-Relationship-Banker--Saturday-Required----Northgate_R0122941",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1321895,6 +1322630,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Gainesville-VA/Relationship-Sr-Relationship-Banker-Satruday-required-----Gainesville_R0122955-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.274721+00:00",
+    "external_id": "/job/Gainesville-VA/Relationship-Sr-Relationship-Banker-Satruday-required-----Gainesville_R0122955-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Gaithersburg-MD/Universal-Banker--Saturday-Required----Muddy-Branch_R0120694": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-12T15:38:17.133858+00:00",
@@ -1324085,6 +1324836,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Highland-Village-TX/Relationship-Banker-Senior-Relationship-Banker---West-DFW---Lewisville-Area_R0122937": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.291511+00:00",
+    "external_id": "/job/Highland-Village-TX/Relationship-Banker-Senior-Relationship-Banker---West-DFW---Lewisville-Area_R0122937",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Highland-Village-TX/Universal-Banker---Highland-Village---Saturday-Required_R0120933": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-19T22:35:35.477858+00:00",
@@ -1324492,6 +1325259,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Hope-Mills-NC/Universal-Banker---Hope-Mills_R0122430": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302621+00:00",
+    "external_id": "/job/Hope-Mills-NC/Universal-Banker---Hope-Mills_R0122430",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1328201,15 +1328984,11 @@
   },
   "workday:Truist Financial:/job/Lumberton-NC/SHF-Client-Solutions-Specialist-I_R0120947": {
     "company": "Truist Financial",
-    "enriched_at": "2026-11-12T23:52:12.840625+00:00",
+    "enriched_at": "2026-12-17T13:03:19.302078+00:00",
     "external_id": "/job/Lumberton-NC/SHF-Client-Solutions-Specialist-I_R0120947",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "tax",
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1328221,15 +1329000,11 @@
   },
   "workday:Truist Financial:/job/Lumberton-NC/SHF-Client-Solutions-Specialist-I_R0121026": {
     "company": "Truist Financial",
-    "enriched_at": "2026-11-13T20:28:31.927298+00:00",
+    "enriched_at": "2026-12-17T13:03:19.302044+00:00",
     "external_id": "/job/Lumberton-NC/SHF-Client-Solutions-Specialist-I_R0121026",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "tax",
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1329045,6 +1329820,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Marlton-NJ/Bilingual--Spanish-Preferred--Relationship-Sr-Relationship-Banker--Saturday-Required----Marlton_R0122935": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302532+00:00",
+    "external_id": "/job/Marlton-NJ/Bilingual--Spanish-Preferred--Relationship-Sr-Relationship-Banker--Saturday-Required----Marlton_R0122935",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1334019,6 +1334810,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Orlando-FL/Brokerage-Registered-Client-Service-Associate--Orlando--Florida_R0122936": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302485+00:00",
+    "external_id": "/job/Orlando-FL/Brokerage-Registered-Client-Service-Associate--Orlando--Florida_R0122936",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Orlando-FL/Brokerage-Registered-Client-Service-Associate_R0116696": {
     "company": "Truist Financial",
     "enriched_at": "2026-08-31T14:00:05.060766+00:00",
@@ -1334358,6 +1335165,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Orlando-FL/Fraud-Senior-Specialist-I_R0122338": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.291567+00:00",
+    "external_id": "/job/Orlando-FL/Fraud-Senior-Specialist-I_R0122338",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "audit",
+      "tax",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "er in a client facing or backroom/operational role For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/Orlando-FL/Premier-Advisor---Orlando--FL_R0113463-1": {
     "company": "Truist Financial",
@@ -1334784,6 +1335612,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Oxford-PA/Universal-Banker-PT--20hrs--Saturday-required--Limestone-Rd_R0121964": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.286150+00:00",
+    "external_id": "/job/Oxford-PA/Universal-Banker-PT--20hrs--Saturday-required--Limestone-Rd_R0121964",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/Paducah-KY/Branch-Leader--Paducah_R0120962": {
     "company": "Truist Financial",
@@ -1336614,16 +1337463,11 @@
   },
   "workday:Truist Financial:/job/Punta-Gorda-FL/Universal-Banker---Highlands-Central-Area_R0120179": {
     "company": "Truist Financial",
-    "enriched_at": "2026-11-03T01:12:28.464917+00:00",
+    "enriched_at": "2026-12-17T13:03:19.302653+00:00",
     "external_id": "/job/Punta-Gorda-FL/Universal-Banker---Highlands-Central-Area_R0120179",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "tax",
-      "risk management",
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1337370,6 +1338214,22 @@
       "tax",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Reston-VA/Universal-Banker-PT--20hrs--Saturday-required----Plaza-America_R0122958": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.274786+00:00",
+    "external_id": "/job/Reston-VA/Universal-Banker-PT--20hrs--Saturday-required----Plaza-America_R0122958",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1338208,6 +1339068,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Richmond-VA/Universal-Banker--Sat-Required----Central-Richmond-Area_R0122673": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302690+00:00",
+    "external_id": "/job/Richmond-VA/Universal-Banker--Sat-Required----Central-Richmond-Area_R0122673",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1340071,6 +1340947,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Savannah-GA/Retail-Mortgage-Loan-Originator_R0122961": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.274991+00:00",
+    "external_id": "/job/Savannah-GA/Retail-Mortgage-Loan-Originator_R0122961",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "accounting",
+      "tax",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Travel Up to 75% For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
+  },
   "workday:Truist Financial:/job/Savannah-GA/Treasury-Sales-Consultant---Commercial_R0117404": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-14T22:01:28.378894+00:00",
@@ -1340556,6 +1341452,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Silver-Spring-MD---1700-Elton-Road/Universal-Banker--Saturday-Required----DC-Arlington---South-Montgomery-Area_R0120113": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302219+00:00",
+    "external_id": "/job/Silver-Spring-MD---1700-Elton-Road/Universal-Banker--Saturday-Required----DC-Arlington---South-Montgomery-Area_R0120113",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Silver-Spring-MD/Branch-Leader--Saturday-Required----Aspen-Hill_R0121549": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-06T19:37:40.100122+00:00",
@@ -1340925,6 +1341837,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Southaven-MS/Universal-Banker-Southaven_R0122820": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302456+00:00",
+    "external_id": "/job/Southaven-MS/Universal-Banker-Southaven_R0122820",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1342167,6 +1343095,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Tampa-FL/Relationship-Banker---SrRB---Tampa-Downtown_R0122948": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.280604+00:00",
+    "external_id": "/job/Tampa-FL/Relationship-Banker---SrRB---Tampa-Downtown_R0122948",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/Tampa-FL/Retail-Area-Leader-I-or-II---Metro-Tampa-Area_R0120916": {
     "company": "Truist Financial",
@@ -1343924,6 +1344873,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Washington-DC/Universal-Banker--Saturday-required----Kenyon-Square_R0122859": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.274903+00:00",
+    "external_id": "/job/Washington-DC/Universal-Banker--Saturday-required----Kenyon-Square_R0122859",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Waxhaw-NC/Universal-Banker---Cureton--Saturday-Required-_R0120753": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-04T20:00:46.678385+00:00",
@@ -1344916,6 +1345881,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Wilson-NC/Banking-Operations-Business-Consultant_R0121924": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302362+00:00",
+    "external_id": "/job/Wilson-NC/Banking-Operations-Business-Consultant_R0121924",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Wilson-NC/Bankruptcy-Production-Specialist-II_R0120944": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-12T23:52:12.824806+00:00",
@@ -1345062,6 +1346043,22 @@
       "tax",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Wilson-NC/Credit-Operations-Senior-Manager_R0122891-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.302146+00:00",
+    "external_id": "/job/Wilson-NC/Credit-Operations-Senior-Manager_R0122891-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1346186,6 +1347183,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Woodbridge-VA/Relationship-Sr-Relationship-Banker--Saturday-Required------Opitz-Crossing_R0122934": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-17T13:03:19.268997+00:00",
+    "external_id": "/job/Woodbridge-VA/Relationship-Sr-Relationship-Banker--Saturday-Required------Opitz-Crossing_R0122934",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/Woodbridge-VA/Universal-Banker--Saturday-Required----Mapledale-Plaza_R0118796": {
     "company": "Truist Financial",
