@@ -363269,7 +363269,7 @@
   },
   "workday:Cigna Group:/job/Marriott---The-Ritz-Carlton-Naples-280-Vanderbilt-Beach-Rd--Naples-FL/Onsite-Bilingual-RN-Health-Coach--Evernorth--Naples--FL_26014108": {
     "company": "Cigna Group",
-    "enriched_at": "2026-11-14T18:04:16.091361+00:00",
+    "enriched_at": "2026-12-19T21:17:30.019851+00:00",
     "external_id": "/job/Marriott---The-Ritz-Carlton-Naples-280-Vanderbilt-Beach-Rd--Naples-FL/Onsite-Bilingual-RN-Health-Coach--Evernorth--Naples--FL_26014108",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -365768,7 +365768,7 @@
   },
   "workday:Cigna Group:/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769": {
     "company": "Cigna Group",
-    "enriched_at": "2026-10-13T00:42:47.645715+00:00",
+    "enriched_at": "2026-12-19T21:17:30.028326+00:00",
     "external_id": "/job/Sarasota-FL/RN-Bilingual-Onsite-Health-Coach---Evernorth---Sarasota-FL_26011769",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -410490,7 +410490,7 @@
   },
   "workday:Freddie Mac:/job/Irvine-CA/Underwriting-Analyst_JR17430": {
     "company": "Freddie Mac",
-    "enriched_at": "2026-10-23T21:27:24.032380+00:00",
+    "enriched_at": "2026-12-19T21:17:55.889327+00:00",
     "external_id": "/job/Irvine-CA/Underwriting-Analyst_JR17430",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -410813,6 +410813,22 @@
       "Python",
       "Java"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Freddie Mac:/job/McLean-VA/Applied-Cryptography-PKI---Cyber-Security-Technical-Lead_JR17893": {
+    "company": "Freddie Mac",
+    "enriched_at": "2026-12-19T21:17:55.889148+00:00",
+    "external_id": "/job/McLean-VA/Applied-Cryptography-PKI---Cyber-Security-Technical-Lead_JR17893",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -412499,6 +412515,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Freddie Mac:/job/McLean-VA/Manager--Capital-Planning---Analysis_JR17890-1": {
+    "company": "Freddie Mac",
+    "enriched_at": "2026-12-19T21:17:55.889197+00:00",
+    "external_id": "/job/McLean-VA/Manager--Capital-Planning---Analysis_JR17890-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Freddie Mac:/job/McLean-VA/Model-Risk-Senior-Lead_JR17530": {
     "company": "Freddie Mac",
     "enriched_at": "2026-10-01T13:16:56.295535+00:00",
@@ -413971,6 +414003,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Freddie Mac:/job/McLean-VA/Retirement-Benefits-Professional_JR17904": {
+    "company": "Freddie Mac",
+    "enriched_at": "2026-12-19T21:17:55.889020+00:00",
+    "external_id": "/job/McLean-VA/Retirement-Benefits-Professional_JR17904",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Freddie Mac:/job/McLean-VA/Risk-Management-Graduate-Intern---Business-Summer-2027_JR17554": {
     "company": "Freddie Mac",
     "enriched_at": "2026-11-30T08:20:41.819671+00:00",
@@ -414616,17 +414664,29 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Freddie Mac:/job/McLean-VA/Senior-Software-Engineer_JR17880": {
+    "company": "Freddie Mac",
+    "enriched_at": "2026-12-19T21:17:55.889297+00:00",
+    "external_id": "/job/McLean-VA/Senior-Software-Engineer_JR17880",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Freddie Mac:/job/McLean-VA/Senior-Software-Engineering-Manager_JR17204": {
     "company": "Freddie Mac",
-    "enriched_at": "2026-09-23T04:47:21.835857+00:00",
+    "enriched_at": "2026-12-19T21:17:55.889259+00:00",
     "external_id": "/job/McLean-VA/Senior-Software-Engineering-Manager_JR17204",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "audit",
-      "compliance",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -947922,6 +947982,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/AZ---Phoenix/Senior-Banking-Advisor---PNC-Private-Bank_R244589-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493039+00:00",
+    "external_id": "/job/AZ---Phoenix/Senior-Banking-Advisor---PNC-Private-Bank_R244589-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/AZ---Pinetop/Personal-Banker_R243693-2": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.414784+00:00",
@@ -948530,6 +948606,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/DC---Washington-20006/Senior-Estate-Settlement-Advisor_R237286-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.482310+00:00",
+    "external_id": "/job/DC---Washington-20006/Senior-Estate-Settlement-Advisor_R237286-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/DE---Middletown/Regional-Client-Experience-Associate_R242942-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.425400+00:00",
@@ -948584,6 +948681,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/FL---Doral/Bilingual-Spanish---Client-Experience-Associate_R243613": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493098+00:00",
+    "external_id": "/job/FL---Doral/Bilingual-Spanish---Client-Experience-Associate_R243613",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/FL---Naples-34104/Branch-Manager_R238031-1": {
     "company": "PNC Financial Services Group",
@@ -948650,6 +948763,38 @@
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.415177+00:00",
     "external_id": "/job/FL---Sarasota-34236/Senior-Relationship-Strategist---PNC-Private-Bank_R204104-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/FL---Winter-Springs-32708/Branch-Manager_R244496-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.461203+00:00",
+    "external_id": "/job/FL---Winter-Springs-32708/Branch-Manager_R244496-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/Home-Location-FL-FLH01/Senior-Special-Assets-Manager---Midland_R244722-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493181+00:00",
+    "external_id": "/job/Home-Location-FL-FLH01/Senior-Special-Assets-Manager---Midland_R244722-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -948768,6 +948913,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/KY---Florence/Regional-Client-Experience-Associate_R244578-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.461233+00:00",
+    "external_id": "/job/KY---Florence/Regional-Client-Experience-Associate_R244578-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/MA---Boston-02110/Wealth-Advisor---PNC-Wealth-Management_R231949-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-15T19:03:46.700749+00:00",
@@ -948807,6 +948968,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/MD---Baltimore-21202/Merchant-Services-Account-Executive--Business-Banking_R243380-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.461074+00:00",
+    "external_id": "/job/MD---Baltimore-21202/Merchant-Services-Account-Executive--Business-Banking_R243380-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/MD---College-Park/Personal-Banker---College-Park_R241548-1": {
     "company": "PNC Financial Services Group",
@@ -948862,6 +949039,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/MD---Glen-Burnie/Teller_R244253-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493379+00:00",
+    "external_id": "/job/MD---Glen-Burnie/Teller_R244253-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/MD---Olney/Teller_R244209-1": {
     "company": "PNC Financial Services Group",
@@ -948955,6 +949148,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/NJ---Forked-River/Teller-Lead_R244718-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493278+00:00",
+    "external_id": "/job/NJ---Forked-River/Teller-Lead_R244718-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/NJ---Franklin-Park/Regional-Client-Experience-Associate_R242877-2": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.491821+00:00",
@@ -949026,6 +949235,54 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/NJ---Neptune/Teller_R244627-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493224+00:00",
+    "external_id": "/job/NJ---Neptune/Teller_R244627-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/NJ---Piscataway/Regional-Client-Experience-Associate_R242709-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493143+00:00",
+    "external_id": "/job/NJ---Piscataway/Regional-Client-Experience-Associate_R242709-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/NJ---Toms-River/Personal-Banker_R244720-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493252+00:00",
+    "external_id": "/job/NJ---Toms-River/Personal-Banker_R244720-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/OH---Cleveland-44135/D-I-Analyst-Sr_R235552-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-10-07T23:18:31.298453+00:00",
@@ -949078,6 +949335,26 @@
       "financial modeling",
       "risk management",
       "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/PA---Bryn-Mawr/Teller_R244723-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.471476+00:00",
+    "external_id": "/job/PA---Bryn-Mawr/Teller_R244723-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -949185,6 +949462,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/Banking-Advisor-II--MLO----PNC-Private-Bank_R241198-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.461293+00:00",
+    "external_id": "/job/PA---Pittsburgh-15222/Banking-Advisor-II--MLO----PNC-Private-Bank_R241198-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/Business-Analytics-Lead_R243400-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.425467+00:00",
@@ -949244,6 +949537,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/Operations-Analyst-Senior---PNC-Wealth-Management_R243580-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.493332+00:00",
+    "external_id": "/job/PA---Pittsburgh-15222/Operations-Analyst-Senior---PNC-Wealth-Management_R243580-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/PA---Pittsburgh-15222/Program-Manager-II--Enterprise-Strategy---Capability-Enablement_R236929-1": {
     "company": "PNC Financial Services Group",
@@ -949322,6 +949631,26 @@
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-10-17T04:36:18.010160+00:00",
     "external_id": "/job/PA---State-College-16801/Senior-Personal-Banker_R237804-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/PA---Warrington/Personal-Banker_R244726-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-19T21:19:15.461334+00:00",
+    "external_id": "/job/PA---Warrington/Personal-Banker_R244726-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
@@ -956084,6 +956413,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Analyst--PGIM-Investment-Operations---Collateral-Management---Hybrid--Newark--NJ-_R-125586-2": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-19T21:18:35.139833+00:00",
+    "external_id": "/job/Newark-NJ-USA/Analyst--PGIM-Investment-Operations---Collateral-Management---Hybrid--Newark--NJ-_R-125586-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Analyst--PGIM-Investment-Operations---Hybrid--Newark-NJ-_R-125450-2": {
     "company": "Prudential Financial",
     "enriched_at": "2026-11-28T20:02:28.724099+00:00",
@@ -956258,7 +956605,7 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Associate-Manager--Actuarial--Hybrid-_R-125529-2": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-12T09:34:29.418204+00:00",
+    "enriched_at": "2026-12-19T21:18:35.161873+00:00",
     "external_id": "/job/Newark-NJ-USA/Associate-Manager--Actuarial--Hybrid-_R-125529-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -956425,7 +956772,7 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Director--AI-Product---MarTech-Enablement_R-124814-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-12T09:34:29.456400+00:00",
+    "enriched_at": "2026-12-19T21:18:35.168936+00:00",
     "external_id": "/job/Newark-NJ-USA/Director--AI-Product---MarTech-Enablement_R-124814-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -956591,6 +956938,27 @@
       "Python",
       "AWS",
       "Azure",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Director--Investor-Relations_R-125607-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-19T21:18:35.134270+00:00",
+    "external_id": "/job/Newark-NJ-USA/Director--Investor-Relations_R-125607-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "Excel",
+      "accounting",
       "legal"
     ],
     "salary_currency": "",
@@ -958365,15 +958733,11 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM-Credit--Sr-Director-Sustainable-Investments_R-125439-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-12T09:34:29.429905+00:00",
+    "enriched_at": "2026-12-19T21:18:35.168825+00:00",
     "external_id": "/job/Newark-NJ-USA/PGIM-Credit--Sr-Director-Sustainable-Investments_R-125439-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "artificial intelligence",
-      "Excel",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -958478,6 +958842,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Sr-Director--Developer-and-Portfolio-Construction_R-125570-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-19T21:18:35.146722+00:00",
+    "external_id": "/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Sr-Director--Developer-and-Portfolio-Construction_R-125570-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "machine learning",
+      "artificial intelligence",
+      "analytics",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM-Quantitative-Solutions--Trader_R-125459-1": {
     "company": "Prudential Financial",
     "enriched_at": "2026-12-15T13:57:52.998049+00:00",
@@ -958487,6 +958873,27 @@
     "keywords": [
       "Excel",
       "accounting",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM-Real-Estate-Director--GRES--Newark--NJ-_R-125615-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-19T21:18:35.127268+00:00",
+    "external_id": "/job/Newark-NJ-USA/PGIM-Real-Estate-Director--GRES--Newark--NJ-_R-125615-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "risk management",
       "legal"
     ],
     "salary_currency": "",
@@ -958656,7 +959063,7 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Senior-Analyst--Derivatives-Trade-Operations---PGIM-Investment-Operations---Hybrid--Newark--NJ-_R-125317-3": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-11T06:27:22.766694+00:00",
+    "enriched_at": "2026-12-19T21:18:35.120213+00:00",
     "external_id": "/job/Newark-NJ-USA/Senior-Analyst--Derivatives-Trade-Operations---PGIM-Investment-Operations---Hybrid--Newark--NJ-_R-125317-3",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -958802,11 +959209,16 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Senior-Director--ETF-Capital-Markets---PGIM-Product-Development---Hybrid--Newark--NJ-_R-125557-2": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-12T09:34:29.418009+00:00",
+    "enriched_at": "2026-12-19T21:18:35.154116+00:00",
     "external_id": "/job/Newark-NJ-USA/Senior-Director--ETF-Capital-Markets---PGIM-Product-Development---Hybrid--Newark--NJ-_R-125557-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "analytics",
+      "sales",
+      "compliance",
+      "legal"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -958974,13 +959386,11 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Senior-Strategy-Analyst---PGIM-Strategy--Hybrid--Newark-NJ-_R-125285-3": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-12T09:34:29.443698+00:00",
+    "enriched_at": "2026-12-19T21:18:35.168878+00:00",
     "external_id": "/job/Newark-NJ-USA/Senior-Strategy-Analyst---PGIM-Strategy--Hybrid--Newark-NJ-_R-125285-3",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -959118,6 +959528,26 @@
     "keywords": [
       "logistics",
       "talent acquisition",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Sr-Experience-Designer_R-125599": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-19T21:18:35.112915+00:00",
+    "external_id": "/job/Newark-NJ-USA/Sr-Experience-Designer_R-125599",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "compliance",
       "legal"
     ],
     "salary_currency": "",
@@ -1376565,7 +1376995,7 @@
   },
   "workday:U.S. Bancorp:/job/Mequon-WI/Relationship-Banker-II---Mequon--WI_2026-0035769": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-11-14T18:07:13.062282+00:00",
+    "enriched_at": "2026-12-19T21:19:06.168968+00:00",
     "external_id": "/job/Mequon-WI/Relationship-Banker-II---Mequon--WI_2026-0035769",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1398875,6 +1399305,24 @@
     "keywords": [
       "Excel",
       "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/West-Milwaukee-WI/Union-Relationship-Banker-I---West-Greenfield-Walmart--WI_2026-0037550": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-19T21:19:06.162307+00:00",
+    "external_id": "/job/West-Milwaukee-WI/Union-Relationship-Banker-I---West-Greenfield-Walmart--WI_2026-0037550",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
     ],
     "salary_currency": "",
     "salary_max": null,
