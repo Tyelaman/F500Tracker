@@ -1239333,6 +1239333,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/European-Imports---Distribution-Center---Vernon---CA/Warehouse-Lead_R278028": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027687+00:00",
+    "external_id": "/job/European-Imports---Distribution-Center---Vernon---CA/Warehouse-Lead_R278028",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/European-Imports--Arlington-Heights---IL/Category-Manager_R268959": {
     "company": "Sysco",
     "enriched_at": "2026-09-29T22:26:05.425406+00:00",
@@ -1239345,6 +1239361,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/European-Imports--Arlington-Heights---IL/Forklift-Operator--Let-Down_R277557": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027642+00:00",
+    "external_id": "/job/European-Imports--Arlington-Heights---IL/Forklift-Operator--Let-Down_R277557",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1239758,14 +1239790,11 @@
   },
   "workday:Sysco:/job/Freshpoint-Central-California/Warehouse-Night-Selector_R273132": {
     "company": "Sysco",
-    "enriched_at": "2026-10-23T21:35:43.974754+00:00",
+    "enriched_at": "2026-12-19T17:04:01.027270+00:00",
     "external_id": "/job/Freshpoint-Central-California/Warehouse-Night-Selector_R273132",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1243798,7 +1243827,7 @@
   },
   "workday:Sysco:/job/Newport-Northern-California/Fish-Cutter_R249759": {
     "company": "Sysco",
-    "enriched_at": "2026-11-25T08:32:41.814652+00:00",
+    "enriched_at": "2026-12-19T17:04:01.027557+00:00",
     "external_id": "/job/Newport-Northern-California/Fish-Cutter_R249759",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1243814,14 +1243843,11 @@
   },
   "workday:Sysco:/job/Newport-Northern-California/Meat-packer_R265376": {
     "company": "Sysco",
-    "enriched_at": "2026-11-25T08:32:41.814722+00:00",
+    "enriched_at": "2026-12-19T17:04:01.027612+00:00",
     "external_id": "/job/Newport-Northern-California/Meat-packer_R265376",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1243829,7 +1243855,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
+    "sponsorship_evidence": ""
   },
   "workday:Sysco:/job/Newport-Northern-California/Night-Warehouse-Supervisor---Food-Manufacturing_R276872": {
     "company": "Sysco",
@@ -1244247,6 +1244273,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Newport-Southern-California/Product-Support-Advisor_R279602-1": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027497+00:00",
+    "external_id": "/job/Newport-Southern-California/Product-Support-Advisor_R279602-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1246357,6 +1246399,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Sygma-Virginia/Supervisor--Transportation--Non-Commercial-Drivers-License----SYGMA---US_R278215": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027960+00:00",
+    "external_id": "/job/Sygma-Virginia/Supervisor--Transportation--Non-Commercial-Drivers-License----SYGMA---US_R278215",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Sygma-Virginia/Transportation-Clerk---SYGMA---FP---US_R269840": {
     "company": "Sysco",
     "enriched_at": "2026-09-30T22:27:30.550852+00:00",
@@ -1246979,6 +1247037,22 @@
       "Excel",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-Arizona-----OpCo/Slotting-Coordinator_R279939": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027726+00:00",
+    "external_id": "/job/Sysco-Arizona-----OpCo/Slotting-Coordinator_R279939",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1249189,6 +1249263,22 @@
     "keywords": [
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-Central-Texas-CTX/Inbound-Receiver_R279927": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027916+00:00",
+    "external_id": "/job/Sysco-Central-Texas-CTX/Inbound-Receiver_R279927",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1254990,6 +1255080,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
+  "workday:Sysco:/job/Sysco-South-Florida/Product-Support-Advisor_R279134": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027869+00:00",
+    "external_id": "/job/Sysco-South-Florida/Product-Support-Advisor_R279134",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Sysco-South-Florida/Refrigeration-Technician-II_R254249": {
     "company": "Sysco",
     "enriched_at": "2026-11-02T16:01:54.659452+00:00",
@@ -1255013,6 +1255119,24 @@
     "company": "Sysco",
     "enriched_at": "2026-08-21T02:07:29.972679+00:00",
     "external_id": "/job/Sysco-South-Florida/Safety-Specialist_R262752-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-South-Florida/Sales-Consultant---Coral-Gables--Coconut-Grove--Dadeland-and-Key-Biscayne--FL_R279388": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-19T17:04:01.027769+00:00",
+    "external_id": "/job/Sysco-South-Florida/Sales-Consultant---Coral-Gables--Coconut-Grove--Dadeland-and-Key-Biscayne--FL_R279388",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [

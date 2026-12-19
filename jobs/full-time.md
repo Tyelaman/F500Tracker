@@ -1,12 +1,12 @@
 # F500Tracker full-time positions
 
-Last updated: December 19, 2026 at 12:05 UTC
+Last updated: December 19, 2026 at 17:04 UTC
 
-Current positions: 14130
+Current positions: 14133
 
 ## Categories
 
-[Software & IT (1969)](#software-it) · [Data & AI (196)](#data-ai) · [Product & Design (109)](#product-design) · [Engineering (1041)](#engineering) · [Finance & Accounting (231)](#finance-accounting) · [Sales & Marketing (1054)](#sales-marketing) · [Operations & Supply Chain (838)](#operations-supply-chain) · [People & Legal (138)](#people-legal) · [Other (8554)](#other)
+[Software & IT (1969)](#software-it) · [Data & AI (196)](#data-ai) · [Product & Design (109)](#product-design) · [Engineering (1041)](#engineering) · [Finance & Accounting (231)](#finance-accounting) · [Sales & Marketing (1053)](#sales-marketing) · [Operations & Supply Chain (840)](#operations-supply-chain) · [People & Legal (138)](#people-legal) · [Other (8556)](#other)
 
 <a id="software-it"></a>
 
@@ -3613,7 +3613,7 @@ Open positions: 231
 
 ## Sales & Marketing
 
-Open positions: 1054
+Open positions: 1053
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -3737,6 +3737,7 @@ Open positions: 1054
 | 63 | Capital One | Manager, HR Business Partner - Sales | Plano, TX | Sales & Marketing | Not disclosed | analytics · Excel · sales · human resources · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Manager--HR-Business-Partner---Sales_R1005171) |
 | 63 | Capital One | Senior Director, Client Development Ad Sales - Capital One Ad Solutions (Remote) | Richmond, VA | Sales & Marketing | Not disclosed | analytics · sales · digital marketing · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Senior-Director--Client-Development-Ad-Sales---Capital-One-Ad-Solutions--Remote-_R1002414-1) |
 | 63 | Capital One | Principal Associate, Dealer Brand Manager (Auto) | Plano, TX | Sales & Marketing | Not disclosed | sales · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Principal-Associate--Dealer-Brand-Manager--Auto-_R1002034-1) |
+| 55 | Sysco | Sales Consultant - Coral Gables, Coconut Grove, Dadeland and Key Biscayne, FL | Sysco South Florida | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-South-Florida/Sales-Consultant---Coral-Gables--Coconut-Grove--Dadeland-and-Key-Biscayne--FL_R279388) |
 | 8 | McKesson | Regional Sales Director, Laboratory Solutions Specialists | USA, IL, Remote | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-IL-Remote/Regional-Sales-Director--Laboratory-Solutions-Specialists_JR0155453) |
 | 8 | McKesson | Sr. Clinical Sales Support Consultant | USA, OH, Columbus | Sales & Marketing | Not disclosed | analytics · sales · recruiting | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-OH-Columbus/Sr-Clinical-Sales-Support-Consultant_JR0159181) |
 | 8 | McKesson | Pharmacy Sales Consultant - Washington | USA, WA, Remote | Sales & Marketing | Not disclosed | Excel · supply chain · sales · CRM · recruiting | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-WA-Remote/Pharmacy-Sales-Consultant_JR0157487) |
@@ -3758,8 +3759,6 @@ Open positions: 1054
 | 39 | Morgan Stanley | Vice President, Global Campus Manager – Sales, Trading and Research, Institutional Securities Group | New York, New York, United States of America | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/New-York-New-York-United-States-of-America/Vice-President--Global-Campus-Manager---Sales--Trading-and-Research--Institutional-Securities-Group_PT-JR047694-1) |
 | 133 | Hewlett Packard Enterprise | Associate Sales Engineer Graduate | Durham, North Carolina, United States of America | Sales & Marketing | Not disclosed | Python · sales · legal | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/Associate-Sales-Engineer-Graduate_1217409) |
 | 133 | Hewlett Packard Enterprise | SLED Inside Sales Account Manager II | New York, New York, United States of America | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/New-York-New-York-United-States-of-America/SLED-Inside-Sales-Account-Manager-II_1215882-2) |
-| 55 | Sysco | Sales Consultant | Sysco Southeast Florida | Sales & Marketing | Not disclosed | sales | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Southeast-Florida/Sales-Consultant_R277702) |
-| 55 | Sysco | Sales Consultant - Tuscaloosa, AL | Sysco Central Alabama | Sales & Marketing | Not disclosed | sales | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Central-Alabama/Sales-Consultant---Tuscaloosa--AL_R278882) |
 | 183 | 3M | Director, Strategy & Business Development – Consumer Business | US, Minnesota, Maplewood | Sales & Marketing | Not disclosed | supply chain · recruiting · compliance | No sponsorship for this position | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Director--Strategy---Business-Development_R01170955) |
 | 183 | 3M | Area Sales Manager - North EGI | IN, Delhi, New Delhi | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/IN-Delhi-New-Delhi/Area-Sales-Manager---North-EGI_R01173943) |
 | 93 | USAA | Insurance Sales & Service Rep / Licensed & Entry-Level Opportunities / Up to $2,000 Signing Bonus | Colorado Springs Campus | Sales & Marketing | Not disclosed | sales · compliance | Not specified | [Apply](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Colorado-Springs-Campus/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0122938) |
@@ -4678,7 +4677,7 @@ Open positions: 1054
 
 ## Operations & Supply Chain
 
-Open positions: 838
+Open positions: 840
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -4992,11 +4991,13 @@ Open positions: 838
 | 132 | Coupang | Inventory Control - All Shifts | Riverside, USA | Operations & Supply Chain | Not disclosed | recruiting | Not specified | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=3935034) |
 | 132 | Coupang | Operations Lead | Riverside, USA | Operations & Supply Chain | Not disclosed | recruiting · compliance | Not specified | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=4116451) |
 | 63 | Capital One | Principal Coordinator, Tech Operations | Plano, TX | Operations & Supply Chain | Not disclosed | recruiting · compliance · legal | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Principal-Coordinator--Tech-Operations_R1007354-1) |
-| 63 | Capital One | Principal Associate, Sentry Shift Supervisor Global Security Operations Center | McLean, VA | Operations & Supply Chain | Not disclosed | Excel · recruiting · compliance · contracts | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005147-1) |
 | 63 | Capital One | Principal Associate, Sentry Shift Supervisor Global Security Operations Center | Riverwoods, IL | Operations & Supply Chain | Not disclosed | Excel · recruiting · compliance · contracts | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005120) |
 | 63 | Capital One | Manager, VM-Extended Operations (Hybrid) | Richmond, VA | Operations & Supply Chain | Not disclosed | audit · recruiting · compliance · legal | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Manager--VM-Extended-Operations--Hybrid-_R1004561-1) |
 | 63 | Capital One | Senior Operations Production Coordinator - (Onsite) | Richmond, VA | Operations & Supply Chain | Not disclosed | recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Senior-Operations-Production-Coordinator----Onsite-_R1004312-1) |
 | 63 | Capital One | Principal Associate, Tech Operations | Riverwoods, IL | Operations & Supply Chain | Not disclosed | Python · AWS · Azure · GCP · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Principal-Associate--Tech-Operations_R1004178-2) |
+| 55 | Sysco | Warehouse Night Selector | Freshpoint Central California | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Freshpoint-Central-California/Warehouse-Night-Selector_R273132) |
+| 55 | Sysco | Warehouse Lead | European Imports - Distribution Center - Vernon - CA | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/European-Imports---Distribution-Center---Vernon---CA/Warehouse-Lead_R278028) |
+| 55 | Sysco | Supervisor, Transportation (Non-Commercial Drivers License) - SYGMA - US | Sygma Virginia | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sygma-Virginia/Supervisor--Transportation--Non-Commercial-Drivers-License----SYGMA---US_R278215) |
 | 8 | McKesson | Inventory Planner | USA, TX, Irving | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-TX-Irving/Inventory-Planner_JR0158998) |
 | 8 | McKesson | Lead, Commercial Operations | Irving, TX, USA - 6555 North State Highway 161 (P001) | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/Irving-TX-USA---6555-North-State-Highway-161-P001/Lead--Commercial-Operations_JR0159283) |
 | 8 | McKesson | Operations Material Handler - Specialist | USA, KY, Erlanger | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-KY-Erlanger/Operations-Material-Handler---Specialist_JR0156821-1) |
@@ -5676,7 +5677,7 @@ Open positions: 138
 
 ## Other
 
-Open positions: 8554
+Open positions: 8556
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -7345,6 +7346,13 @@ Open positions: 8554
 | 63 | Capital One | Dealer Success Manager - Memphis, TN | Memphis, TN | Other | Not disclosed | Excel · sales · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Memphis-TN/Dealer-Success-Manager---Memphis--TN_R246035-1) |
 | 63 | Capital One | Senior Business Banker - Greater DC/Northern VA Market | McLean, VA | Other | Not disclosed | recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Banker---Greater-DC-Northern-VA-Market_R240442-1) |
 | 63 | Capital One | Senior Associate, Data Science - Consumer Credit Risk Models and Data | McLean, VA | Other | Not disclosed | Python · SQL · AWS · machine learning · data science | Not specified | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R236638-1) |
+| 55 | Sysco | Product Support Advisor | Newport Southern California | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Newport-Southern-California/Product-Support-Advisor_R279602-1) |
+| 55 | Sysco | Salmon Fish Cutter/Meat Cutter | Newport Northern California | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Newport-Northern-California/Fish-Cutter_R249759) |
+| 55 | Sysco | Meat packer | Newport Northern California | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Newport-Northern-California/Meat-packer_R265376) |
+| 55 | Sysco | Forklift Operator, Let Down | European Imports- Arlington Heights - IL | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/European-Imports--Arlington-Heights---IL/Forklift-Operator--Let-Down_R277557) |
+| 55 | Sysco | Slotting Coordinator | Sysco Arizona  -  OpCo | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Arizona-----OpCo/Slotting-Coordinator_R279939) |
+| 55 | Sysco | Product Support Advisor | Sysco South Florida | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-South-Florida/Product-Support-Advisor_R279134) |
+| 55 | Sysco | Inbound Receiver | Sysco Central Texas-CTX | Other | Not disclosed | — | Not specified | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Central-Texas-CTX/Inbound-Receiver_R279927) |
 | 8 | McKesson | Associate Director, Government Relations | USA, TX, The Woodlands | Other | Not disclosed | recruiting | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-TX-The-Woodlands/Associate-Director--Government-Relations_JR0159620) |
 | 8 | McKesson | VP, Medically Integrated Dispensing | USA, TX, Irving | Other | Not disclosed | recruiting | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-TX-Irving/VP--Medically-Integrated-Dispensing_JR0158518-1) |
 | 8 | McKesson | Lead, Technology Integration | USA, TX, Irving | Other | Not disclosed | — | Not specified | [Apply](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-TX-Irving/Lead--Technology-Integration_JR0158557) |
@@ -7638,11 +7646,6 @@ Open positions: 8554
 | 136 | PNC Financial Services Group | Regional Client Experience Associate | CA - Temecula (92591) | Other | Not disclosed | — | Not specified | [Apply](https://pnc.wd5.myworkdayjobs.com/en-US/External/job/CA---Temecula-92591/Regional-Client-Experience-Associate_R243286-2) |
 | 136 | PNC Financial Services Group | Client Experience Associate | IN - Fort Wayne (46802) | Other | Not disclosed | — | Not specified | [Apply](https://pnc.wd5.myworkdayjobs.com/en-US/External/job/IN---Fort-Wayne-46802/Client-Experience-Associate_R243860-1) |
 | 136 | PNC Financial Services Group | Regional Client Experience Associate | NJ - Franklin Park | Other | Not disclosed | — | Not specified | [Apply](https://pnc.wd5.myworkdayjobs.com/en-US/External/job/NJ---Franklin-Park/Regional-Client-Experience-Associate_R242877-2) |
-| 55 | Sysco | CDL A Local Delivery Truck Driver | Sysco Oklahoma - Lawton | Other | Not disclosed | sales | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Oklahoma---Lawton/CDL-A-Local-Delivery-Truck-Driver_R278033) |
-| 55 | Sysco | Local Delivery Truck Driver (CDL A/B) (FL) | Edward Don & Company - Miramar - FL | Other | Not disclosed | sales | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Edward-Don--Company---Miramar---FL/Local-Delivery-Truck-Driver--CDL-A-B---FL-_R274424) |
-| 55 | Sysco | Fleet Maintenance Manager | Sysco Central FL  -  Ocoee | Other | Not disclosed | audit · procurement · sales · compliance · contracts | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Central-FL-----Ocoee/Fleet-Maintenance-Manager_R267156) |
-| 55 | Sysco | CDL A Delivery Driver - SYGMA - Danville, IL | Sygma Illinois | Other | $105k/yr | sales · compliance | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sygma-Illinois/CDL-A-Delivery-Driver---SYGMA---Danville--IL_R278897-1) |
-| 55 | Sysco | Maintenance Utility Worker - Fueler/Washer | Sysco Central Texas-CTX | Other | Not disclosed | sales | No sponsorship for this position | [Apply](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Central-Texas-CTX/R277Maintenance-Utility-Worker---Fueler-Washer_R277883) |
 | 84 | HP | Security Platform Engineer | Austin, Texas, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1) |
 | 84 | HP | Commercial Product Enablement Lead | Spring, Texas, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Commercial-Product-Enablement-Lead_3171158-1) |
 | 84 | HP | Administrative Assistant | Spring, Texas, United States of America | Other | Not disclosed | human resources | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Administrative-Assistant_3171775-1) |
