@@ -167590,6 +167590,30 @@
     "source_updated_at": "2026-12-18T17:44:39-05:00",
     "sponsorship_evidence": ""
   },
+  "greenhouse:DoorDash:8502481": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-19T12:01:45.481934+00:00",
+    "external_id": "8502481",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "audit",
+      "logistics",
+      "sales",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-19T01:08:30-05:00",
+    "sponsorship_evidence": ""
+  },
   "greenhouse:Oscar Health:3083308": {
     "company": "Oscar Health",
     "enriched_at": "2026-12-02T02:27:01.915302+00:00",
@@ -264364,7 +264388,7 @@
   },
   "workday:Capital One:/job/Bangalore-In/Director--Risk-Management_R1006077": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.642695+00:00",
+    "enriched_at": "2026-12-19T12:02:46.405146+00:00",
     "external_id": "/job/Bangalore-In/Director--Risk-Management_R1006077",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -264412,7 +264436,7 @@
   },
   "workday:Capital One:/job/Bangalore-In/Distinguished-AI-Engineer_R249922-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.822041+00:00",
+    "enriched_at": "2026-12-19T12:02:47.135090+00:00",
     "external_id": "/job/Bangalore-In/Distinguished-AI-Engineer_R249922-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -265293,7 +265317,7 @@
   },
   "workday:Capital One:/job/Bangalore-In/Senior-Associate--Data-Science_R1004461-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.757741+00:00",
+    "enriched_at": "2026-12-19T12:02:47.811081+00:00",
     "external_id": "/job/Bangalore-In/Senior-Associate--Data-Science_R1004461-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -265507,7 +265531,7 @@
   },
   "workday:Capital One:/job/Bangalore-In/Senior-Manager--AI-Engineer_R1004302-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.832280+00:00",
+    "enriched_at": "2026-12-19T12:02:47.143743+00:00",
     "external_id": "/job/Bangalore-In/Senior-Manager--AI-Engineer_R1004302-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -265883,7 +265907,7 @@
   },
   "workday:Capital One:/job/Bastrop-LA/Full-Time-Branch-Ambassador---Bastrop_R1001480-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.299250+00:00",
+    "enriched_at": "2026-12-19T12:02:48.989953+00:00",
     "external_id": "/job/Bastrop-LA/Full-Time-Branch-Ambassador---Bastrop_R1001480-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -265968,7 +265992,7 @@
   },
   "workday:Capital One:/job/Baton-Rouge-LA/Full-Time-Branch-Ambassador---Shenandoah_R1003993": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.377429+00:00",
+    "enriched_at": "2026-12-19T12:02:47.511469+00:00",
     "external_id": "/job/Baton-Rouge-LA/Full-Time-Branch-Ambassador---Shenandoah_R1003993",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -265989,7 +266013,7 @@
   },
   "workday:Capital One:/job/Baton-Rouge-LA/Manager---Middle-Market-Commercial-Bank-Relationship-Manager_R1005283-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.909432+00:00",
+    "enriched_at": "2026-12-19T12:02:47.188936+00:00",
     "external_id": "/job/Baton-Rouge-LA/Manager---Middle-Market-Commercial-Bank-Relationship-Manager_R1005283-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -266030,7 +266054,7 @@
   },
   "workday:Capital One:/job/Bellevue-WA/Caf-Ambassador---Bellevue_R1003582-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.277403+00:00",
+    "enriched_at": "2026-12-19T12:02:46.180083+00:00",
     "external_id": "/job/Bellevue-WA/Caf-Ambassador---Bellevue_R1003582-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -266113,7 +266137,7 @@
   },
   "workday:Capital One:/job/Bloomington-MN/Triple-Tree---Investment-Banking-Analyst_R1003989-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.320235+00:00",
+    "enriched_at": "2026-12-19T12:02:47.484088+00:00",
     "external_id": "/job/Bloomington-MN/Triple-Tree---Investment-Banking-Analyst_R1003989-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -266173,7 +266197,7 @@
   },
   "workday:Capital One:/job/Boston-MA/Caf-Ambassador---Ink-Block_R1004835-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.950876+00:00",
+    "enriched_at": "2026-12-19T12:02:46.573646+00:00",
     "external_id": "/job/Boston-MA/Caf-Ambassador---Ink-Block_R1004835-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -266297,7 +266321,7 @@
   },
   "workday:Capital One:/job/Bronx-NY/Market-Manager---Pelham-Parkway_R248288": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.548704+00:00",
+    "enriched_at": "2026-12-19T12:02:49.139392+00:00",
     "external_id": "/job/Bronx-NY/Market-Manager---Pelham-Parkway_R248288",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -266337,7 +266361,7 @@
   },
   "workday:Capital One:/job/Brooklyn-NY/Full-Time-Branch-Ambassador---Canarsie_R1005287-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.585852+00:00",
+    "enriched_at": "2026-12-19T12:02:46.984739+00:00",
     "external_id": "/job/Brooklyn-NY/Full-Time-Branch-Ambassador---Canarsie_R1005287-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -266378,7 +266402,7 @@
   },
   "workday:Capital One:/job/Cambridge-MA/Caf-Ambassador--Harvard-Square_R1005766-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.991209+00:00",
+    "enriched_at": "2026-12-19T12:02:46.606312+00:00",
     "external_id": "/job/Cambridge-MA/Caf-Ambassador--Harvard-Square_R1005766-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -266794,7 +266818,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Data-Engineer-5_R1003431-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.304572+00:00",
+    "enriched_at": "2026-12-19T12:02:48.246481+00:00",
     "external_id": "/job/Chicago-IL/Data-Engineer-5_R1003431-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -266820,7 +266844,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Dealer-Success-Manager_R1004615": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.645021+00:00",
+    "enriched_at": "2026-12-19T12:02:47.725342+00:00",
     "external_id": "/job/Chicago-IL/Dealer-Success-Manager_R1004615",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -266910,7 +266934,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-Stack-Engineer-5_R1001167-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.717480+00:00",
+    "enriched_at": "2026-12-19T12:02:47.081431+00:00",
     "external_id": "/job/Chicago-IL/Full-Stack-Engineer-5_R1001167-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -266968,7 +266992,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-4--Java--AWS--CI-CD-_R1002989-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.419279+00:00",
+    "enriched_at": "2026-12-19T12:02:48.326505+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-4--Java--AWS--CI-CD-_R1002989-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267055,7 +267079,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-4--Python--Java--Spring-Boot-_R1001970-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.956836+00:00",
+    "enriched_at": "2026-12-19T12:02:48.730008+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-4--Python--Java--Spring-Boot-_R1001970-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267140,7 +267164,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-4_R1002155-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.709917+00:00",
+    "enriched_at": "2026-12-19T12:02:48.547096+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-4_R1002155-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267169,7 +267193,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-4_R1004508-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.256953+00:00",
+    "enriched_at": "2026-12-19T12:02:47.430792+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-4_R1004508-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267227,7 +267251,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.248368+00:00",
+    "enriched_at": "2026-12-19T12:02:45.235106+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-5--Go--TypeScript-and-Angular-_R1001271-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -267314,7 +267338,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-5_R1001878-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.398569+00:00",
+    "enriched_at": "2026-12-19T12:02:45.605931+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-5_R1001878-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -267343,7 +267367,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-5_R1004018-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.054305+00:00",
+    "enriched_at": "2026-12-19T12:02:48.042304+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-5_R1004018-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -267372,7 +267396,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Full-stack-Engineer-5_R1005670": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.297243+00:00",
+    "enriched_at": "2026-12-19T12:02:46.790632+00:00",
     "external_id": "/job/Chicago-IL/Full-stack-Engineer-5_R1005670",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -267401,7 +267425,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Integration-Engineer-4--IBM-MQ-_R1002111-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.780826+00:00",
+    "enriched_at": "2026-12-19T12:02:48.606418+00:00",
     "external_id": "/job/Chicago-IL/Integration-Engineer-4--IBM-MQ-_R1002111-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267422,7 +267446,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Integration-Engineer-4--IBM-MQ-_R1003272-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.239935+00:00",
+    "enriched_at": "2026-12-19T12:02:48.191221+00:00",
     "external_id": "/job/Chicago-IL/Integration-Engineer-4--IBM-MQ-_R1003272-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -267747,7 +267771,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Manager--Project-Manager---Market-Community-Engagement-Lead---Chicago--Central-Region-_R1004206-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.897355+00:00",
+    "enriched_at": "2026-12-19T12:02:47.921799+00:00",
     "external_id": "/job/Chicago-IL/Manager--Project-Manager---Market-Community-Engagement-Lead---Chicago--Central-Region-_R1004206-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -268056,7 +268080,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Senior-Manager--Full-Stack-Engineer_R1001704-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.756360+00:00",
+    "enriched_at": "2026-12-19T12:02:48.585772+00:00",
     "external_id": "/job/Chicago-IL/Senior-Manager--Full-Stack-Engineer_R1001704-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -268302,7 +268326,7 @@
   },
   "workday:Capital One:/job/Cleveland-OH/Dealer-Success-Manager---Cleveland--OH_R249274-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.390611+00:00",
+    "enriched_at": "2026-12-19T12:02:49.042114+00:00",
     "external_id": "/job/Cleveland-OH/Dealer-Success-Manager---Cleveland--OH_R249274-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -268364,7 +268388,7 @@
   },
   "workday:Capital One:/job/Columbus-OH/Dealer-Success-Manager_R1006598-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.094878+00:00",
+    "enriched_at": "2026-12-19T12:02:46.040093+00:00",
     "external_id": "/job/Columbus-OH/Dealer-Success-Manager_R1006598-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -268406,7 +268430,7 @@
   },
   "workday:Capital One:/job/Covington-LA/Full-Time-Branch-Ambassador---Collins-Blvd_R1006970-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.690875+00:00",
+    "enriched_at": "2026-12-19T12:02:45.781266+00:00",
     "external_id": "/job/Covington-LA/Full-Time-Branch-Ambassador---Collins-Blvd_R1006970-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -268448,7 +268472,7 @@
   },
   "workday:Capital One:/job/Dallas-TX/Full-Time-Branch-Ambassador---Forest---Josey_R1001469-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.963888+00:00",
+    "enriched_at": "2026-12-19T12:02:45.941590+00:00",
     "external_id": "/job/Dallas-TX/Full-Time-Branch-Ambassador---Forest---Josey_R1001469-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -268530,7 +268554,7 @@
   },
   "workday:Capital One:/job/Denver--CO/Caf-Ambassador--Union-Station-LoDo_R1004849-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.417076+00:00",
+    "enriched_at": "2026-12-19T12:02:47.544687+00:00",
     "external_id": "/job/Denver--CO/Caf-Ambassador--Union-Station-LoDo_R1004849-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -268817,7 +268841,7 @@
   },
   "workday:Capital One:/job/Fresno-CA/Area-Sales-Manager---Fresno--CA_R1005581-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.447278+00:00",
+    "enriched_at": "2026-12-19T12:02:46.905792+00:00",
     "external_id": "/job/Fresno-CA/Area-Sales-Manager---Fresno--CA_R1005581-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -268939,7 +268963,7 @@
   },
   "workday:Capital One:/job/Gaithersburg-MD/Full-Time-Branch-Ambassador---Gaithersburg_R1004517-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.713005+00:00",
+    "enriched_at": "2026-12-19T12:02:47.784292+00:00",
     "external_id": "/job/Gaithersburg-MD/Full-Time-Branch-Ambassador---Gaithersburg_R1004517-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269021,7 +269045,7 @@
   },
   "workday:Capital One:/job/Hammond-LA/Full-Time-Branch-Ambassador---South-Morrison_R1006911-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.808230+00:00",
+    "enriched_at": "2026-12-19T12:02:45.845414+00:00",
     "external_id": "/job/Hammond-LA/Full-Time-Branch-Ambassador---South-Morrison_R1006911-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269063,7 +269087,7 @@
   },
   "workday:Capital One:/job/Hicksville-NY/Full-Time-Branch-Ambassador---Hicksville_R1004755-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.482301+00:00",
+    "enriched_at": "2026-12-19T12:02:47.600635+00:00",
     "external_id": "/job/Hicksville-NY/Full-Time-Branch-Ambassador---Hicksville_R1004755-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269268,7 +269292,7 @@
   },
   "workday:Capital One:/job/Houston-TX/Principal-Associate--Financial-Planning---Analytics_R238216": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.669450+00:00",
+    "enriched_at": "2026-12-19T12:02:49.220792+00:00",
     "external_id": "/job/Houston-TX/Principal-Associate--Financial-Planning---Analytics_R238216",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -269290,7 +269314,7 @@
   },
   "workday:Capital One:/job/Houston-TX/Principal-Project-Manager--PULSE-Implementation_R1006187-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.938776+00:00",
+    "enriched_at": "2026-12-19T12:02:45.920949+00:00",
     "external_id": "/job/Houston-TX/Principal-Project-Manager--PULSE-Implementation_R1006187-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269336,7 +269360,7 @@
   },
   "workday:Capital One:/job/Houston-TX/Senior-Data-Analyst---Global-Payment-Network_R1003241-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.146892+00:00",
+    "enriched_at": "2026-12-19T12:02:46.083047+00:00",
     "external_id": "/job/Houston-TX/Senior-Data-Analyst---Global-Payment-Network_R1003241-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -269399,7 +269423,7 @@
   },
   "workday:Capital One:/job/Irvine-CA/Caf-Coach---Irvine-Spectrum_R1006266-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.524458+00:00",
+    "enriched_at": "2026-12-19T12:02:46.330373+00:00",
     "external_id": "/job/Irvine-CA/Caf-Coach---Irvine-Spectrum_R1006266-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269503,7 +269527,7 @@
   },
   "workday:Capital One:/job/Katy-TX/Full-Time-Branch-Ambassador---Cinco-Ranch_R1002700-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.519391+00:00",
+    "enriched_at": "2026-12-19T12:02:48.398600+00:00",
     "external_id": "/job/Katy-TX/Full-Time-Branch-Ambassador---Cinco-Ranch_R1002700-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -269646,7 +269670,7 @@
   },
   "workday:Capital One:/job/Leesburg-VA/Full-Time-Branch-Ambassador---Leesburg_R1006284": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.586142+00:00",
+    "enriched_at": "2026-12-19T12:02:46.368261+00:00",
     "external_id": "/job/Leesburg-VA/Full-Time-Branch-Ambassador---Leesburg_R1006284",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269688,7 +269712,7 @@
   },
   "workday:Capital One:/job/Leesburg-VA/Market-Manager---Leesburg_R1005650-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.326431+00:00",
+    "enriched_at": "2026-12-19T12:02:46.814296+00:00",
     "external_id": "/job/Leesburg-VA/Market-Manager---Leesburg_R1005650-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -269957,7 +269981,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Associate--Corporate-Strategy-Market-Intelligence_R1003434": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.267226+00:00",
+    "enriched_at": "2026-12-19T12:02:48.214565+00:00",
     "external_id": "/job/McLean-VA/Associate--Corporate-Strategy-Market-Intelligence_R1003434",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270046,7 +270070,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Associate--S-G--Management-Programs-Team_R1005144-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.242026+00:00",
+    "enriched_at": "2026-12-19T12:02:46.757118+00:00",
     "external_id": "/job/McLean-VA/Associate--S-G--Management-Programs-Team_R1005144-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270192,7 +270216,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Business-Director--Strategy-and-Analytics--Enterprise-Products--Experiences-and-Services-Operations-_R1004623-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.602727+00:00",
+    "enriched_at": "2026-12-19T12:02:46.998683+00:00",
     "external_id": "/job/McLean-VA/Business-Director--Strategy-and-Analytics--Enterprise-Products--Experiences-and-Services-Operations-_R1004623-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -270646,7 +270670,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Data-Engineer-4--Python--PySpark--AWS-_R1001960": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.207289+00:00",
+    "enriched_at": "2026-12-19T12:02:48.915090+00:00",
     "external_id": "/job/McLean-VA/Data-Engineer-4--Python--PySpark--AWS-_R1001960",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270802,7 +270826,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--Business-Card---Payments-Finance--FP-A-_R1005433-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.979263+00:00",
+    "enriched_at": "2026-12-19T12:02:46.596666+00:00",
     "external_id": "/job/McLean-VA/Director--Business-Card---Payments-Finance--FP-A-_R1005433-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270843,7 +270867,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--Data-Scientist---Predictive-Analytics_R1006314-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.324107+00:00",
+    "enriched_at": "2026-12-19T12:02:46.205412+00:00",
     "external_id": "/job/McLean-VA/Director--Data-Scientist---Predictive-Analytics_R1006314-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -270867,7 +270891,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--FP-A--Capital-One-Shopping_R247815-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.135226+00:00",
+    "enriched_at": "2026-12-19T12:02:46.073434+00:00",
     "external_id": "/job/McLean-VA/Director--FP-A--Capital-One-Shopping_R247815-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270928,7 +270952,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--Internal-Global-Enterprise-Communications_R1006123-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.747160+00:00",
+    "enriched_at": "2026-12-19T12:02:46.478211+00:00",
     "external_id": "/job/McLean-VA/Director--Internal-Global-Enterprise-Communications_R1006123-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -270978,7 +271002,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--Product-Management---Customer-Core---Identity---Business-Core-Strategy_R1001503-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.636206+00:00",
+    "enriched_at": "2026-12-19T12:02:47.012917+00:00",
     "external_id": "/job/McLean-VA/Director--Product-Management---Customer-Core---Identity---Business-Core-Strategy_R1001503-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -271302,7 +271326,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full--Stack-Engineer-4--Python-_R1003493-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.193846+00:00",
+    "enriched_at": "2026-12-19T12:02:48.152026+00:00",
     "external_id": "/job/McLean-VA/Full--Stack-Engineer-4--Python-_R1003493-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271331,7 +271355,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer---4---Java--JavaScript--TypeScript--AWS-_R1004487-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.446213+00:00",
+    "enriched_at": "2026-12-19T12:02:47.569699+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer---4---Java--JavaScript--TypeScript--AWS-_R1004487-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271389,7 +271413,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer---4--Typescript--React--Python--AWS-_R1003186-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.408103+00:00",
+    "enriched_at": "2026-12-19T12:02:48.317190+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer---4--Typescript--React--Python--AWS-_R1003186-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271418,7 +271442,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer---4_R1002202-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.402136+00:00",
+    "enriched_at": "2026-12-19T12:02:46.251521+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer---4_R1002202-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271621,7 +271645,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--Cloud---Enterprise-Platforms-Technology-_R1005693-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.213181+00:00",
+    "enriched_at": "2026-12-19T12:02:46.733599+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--Cloud---Enterprise-Platforms-Technology-_R1005693-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271708,7 +271732,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.707928+00:00",
+    "enriched_at": "2026-12-19T12:02:45.217554+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271789,7 +271813,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Python--Java--AWS--CI-CD--GenAI---Enterprise-Platforms-Technology-_R1002048-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.015515+00:00",
+    "enriched_at": "2026-12-19T12:02:48.009053+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--Python--Java--AWS--CI-CD--GenAI---Enterprise-Platforms-Technology-_R1002048-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271876,7 +271900,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1001776-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.195321+00:00",
+    "enriched_at": "2026-12-19T12:02:48.905470+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1001776-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271905,7 +271929,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1001794-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.467778+00:00",
+    "enriched_at": "2026-12-19T12:02:45.662925+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1001794-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271934,7 +271958,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1001808-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.245529+00:00",
+    "enriched_at": "2026-12-19T12:02:47.421307+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1001808-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -271963,7 +271987,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.327410+00:00",
+    "enriched_at": "2026-12-19T12:02:45.207848+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272021,7 +272045,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1004665-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.491965+00:00",
+    "enriched_at": "2026-12-19T12:02:45.226166+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1004665-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272050,7 +272074,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.502946+00:00",
+    "enriched_at": "2026-12-19T12:02:45.245640+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4_R1005004-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272137,7 +272161,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Time-Branch-Ambassador---Mclean_R1005805-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.136458+00:00",
+    "enriched_at": "2026-12-19T12:02:46.680815+00:00",
     "external_id": "/job/McLean-VA/Full-Time-Branch-Ambassador---Mclean_R1005805-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272179,7 +272203,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--AWS--Java---Python---Enterprise-Platforms-Technology-_R1002409": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.589455+00:00",
+    "enriched_at": "2026-12-19T12:02:45.722661+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--AWS--Java---Python---Enterprise-Platforms-Technology-_R1002409",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272237,7 +272261,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Bank-Tech-_R1005707-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.265140+00:00",
+    "enriched_at": "2026-12-19T12:02:46.170192+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Bank-Tech-_R1005707-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272324,7 +272348,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Java--Python--AWS---Enterprise-Platforms-Technology-_R1002002-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.004250+00:00",
+    "enriched_at": "2026-12-19T12:02:47.999310+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Java--Python--AWS---Enterprise-Platforms-Technology-_R1002002-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272382,7 +272406,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Java--Spring-Boot--Python--CI-CD-_R1002536-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.616838+00:00",
+    "enriched_at": "2026-12-19T12:02:48.469620+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Java--Spring-Boot--Python--CI-CD-_R1002536-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272411,7 +272435,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Java-Python--IaC--AWS-_R1001700-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.143411+00:00",
+    "enriched_at": "2026-12-19T12:02:48.872971+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Java-Python--IaC--AWS-_R1001700-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272440,7 +272464,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---AWS--JavaScript--Python-_R1002173-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.826787+00:00",
+    "enriched_at": "2026-12-19T12:02:48.644717+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---AWS--JavaScript--Python-_R1002173-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272469,7 +272493,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---FINCORE-_R1006715-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.052849+00:00",
+    "enriched_at": "2026-12-19T12:02:46.005254+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---FINCORE-_R1006715-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272527,7 +272551,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Nodejs--TypeScript--AWS-_R1001666": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.094794+00:00",
+    "enriched_at": "2026-12-19T12:02:48.832305+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Nodejs--TypeScript--AWS-_R1001666",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272556,7 +272580,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Python--JavaScript-TypeScript-_R1002597-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.721418+00:00",
+    "enriched_at": "2026-12-19T12:02:48.556666+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC---Python--JavaScript-TypeScript-_R1002597-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272730,7 +272754,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002565-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.660509+00:00",
+    "enriched_at": "2026-12-19T12:02:48.505973+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002565-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272759,7 +272783,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002776": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.889277+00:00",
+    "enriched_at": "2026-12-19T12:02:46.553751+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002776",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272788,7 +272812,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002831-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.563295+00:00",
+    "enriched_at": "2026-12-19T12:02:48.434955+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002831-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272817,7 +272841,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002937-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.273670+00:00",
+    "enriched_at": "2026-12-19T12:02:45.554731+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1002937-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272846,7 +272870,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1005359-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.673026+00:00",
+    "enriched_at": "2026-12-19T12:02:47.043231+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager--IC-_R1005359-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272875,7 +272899,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Manager-IC---Go--Python--Java--AWS-_R1003629-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.043100+00:00",
+    "enriched_at": "2026-12-19T12:02:48.032751+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Manager-IC---Go--Python--Java--AWS-_R1003629-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272933,7 +272957,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Node--TypeScript--AWS-_R1002012-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.476082+00:00",
+    "enriched_at": "2026-12-19T12:02:46.929537+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Node--TypeScript--AWS-_R1002012-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -272962,7 +272986,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Python--AWS-_R1005246-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.934260+00:00",
+    "enriched_at": "2026-12-19T12:02:47.209899+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Python--AWS-_R1005246-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273020,7 +273044,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.825298+00:00",
+    "enriched_at": "2026-12-19T12:02:45.254956+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273136,7 +273160,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4--Typescript--Vue--AWS-_R1006117-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.823834+00:00",
+    "enriched_at": "2026-12-19T12:02:46.500975+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4--Typescript--Vue--AWS-_R1006117-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273252,7 +273276,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001466-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.326095+00:00",
+    "enriched_at": "2026-12-19T12:02:49.011217+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001466-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273281,7 +273305,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001468-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.338061+00:00",
+    "enriched_at": "2026-12-19T12:02:49.018995+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001468-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273339,7 +273363,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001540-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.275454+00:00",
+    "enriched_at": "2026-12-19T12:02:48.970533+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001540-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273397,7 +273421,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001616-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.238445+00:00",
+    "enriched_at": "2026-12-19T12:02:48.940211+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001616-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273455,7 +273479,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001836-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.991562+00:00",
+    "enriched_at": "2026-12-19T12:02:48.758545+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001836-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273513,7 +273537,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001851-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.980029+00:00",
+    "enriched_at": "2026-12-19T12:02:48.749014+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001851-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273542,7 +273566,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1001859-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.968385+00:00",
+    "enriched_at": "2026-12-19T12:02:48.739514+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1001859-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273571,7 +273595,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1002191-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.435261+00:00",
+    "enriched_at": "2026-12-19T12:02:45.636040+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1002191-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273600,7 +273624,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1002223-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.514449+00:00",
+    "enriched_at": "2026-12-19T12:02:45.682944+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1002223-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273687,7 +273711,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1002543-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.803767+00:00",
+    "enriched_at": "2026-12-19T12:02:48.625525+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1002543-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273716,7 +273740,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1002548-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.060511+00:00",
+    "enriched_at": "2026-12-19T12:02:46.631308+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1002548-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273774,7 +273798,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1003387-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.358112+00:00",
+    "enriched_at": "2026-12-19T12:02:48.283584+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1003387-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273832,7 +273856,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1003751": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.118837+00:00",
+    "enriched_at": "2026-12-19T12:02:48.088208+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1003751",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273861,7 +273885,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1003961": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.814038+00:00",
+    "enriched_at": "2026-12-19T12:02:47.860018+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1003961",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273890,7 +273914,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004091-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.525452+00:00",
+    "enriched_at": "2026-12-19T12:02:45.462582+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004091-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273977,7 +274001,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004166-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.200444+00:00",
+    "enriched_at": "2026-12-19T12:02:46.117686+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004166-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274006,7 +274030,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004509-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.597778+00:00",
+    "enriched_at": "2026-12-19T12:02:47.700140+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004509-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274035,7 +274059,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004511-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.573556+00:00",
+    "enriched_at": "2026-12-19T12:02:47.679194+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004511-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274064,7 +274088,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004534-3": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.086698+00:00",
+    "enriched_at": "2026-12-19T12:02:46.652447+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004534-3",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274122,7 +274146,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004604-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.531795+00:00",
+    "enriched_at": "2026-12-19T12:02:47.643169+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004604-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274151,7 +274175,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1004708": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.343517+00:00",
+    "enriched_at": "2026-12-19T12:02:47.492489+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1004708",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274325,7 +274349,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006450-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.878549+00:00",
+    "enriched_at": "2026-12-19T12:02:45.871241+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1006450-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274354,7 +274378,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-4_R1006652-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.061475+00:00",
+    "enriched_at": "2026-12-19T12:02:46.012570+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-4_R1006652-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274470,7 +274494,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5--Golang--AWS-_R1001291-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.131641+00:00",
+    "enriched_at": "2026-12-19T12:02:47.355470+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5--Golang--AWS-_R1001291-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274557,7 +274581,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC---FINCORE-_R1006711-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.085925+00:00",
+    "enriched_at": "2026-12-19T12:02:46.032659+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC---FINCORE-_R1006711-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -274586,7 +274610,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC--Cloud-Operations-Resilience-Engineering-_R1005052": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.217445+00:00",
+    "enriched_at": "2026-12-19T12:02:47.398299+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5--Senior-Manager--IC--Cloud-Operations-Resilience-Engineering-_R1005052",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274702,7 +274726,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5--Sr-Manager-IC-_R1001484-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.851002+00:00",
+    "enriched_at": "2026-12-19T12:02:45.421610+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5--Sr-Manager-IC-_R1001484-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274731,7 +274755,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5--Swift--AWS--Java--Python--NodeJS--Claude-Code-_R1005236-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.389871+00:00",
+    "enriched_at": "2026-12-19T12:02:46.867695+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5--Swift--AWS--Java--Python--NodeJS--Claude-Code-_R1005236-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274760,7 +274784,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5_R1001899-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.411451+00:00",
+    "enriched_at": "2026-12-19T12:02:45.616549+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5_R1001899-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274789,7 +274813,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5_R1003836-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.780743+00:00",
+    "enriched_at": "2026-12-19T12:02:47.831087+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5_R1003836-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -274818,7 +274842,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-stack-Engineer-5_R1005191-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.047535+00:00",
+    "enriched_at": "2026-12-19T12:02:47.284664+00:00",
     "external_id": "/job/McLean-VA/Full-stack-Engineer-5_R1005191-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -277823,7 +277847,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Machine-Learning-Engineer-4_R1001312": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.835574+00:00",
+    "enriched_at": "2026-12-19T12:02:46.510463+00:00",
     "external_id": "/job/McLean-VA/Machine-Learning-Engineer-4_R1001312",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -277910,7 +277934,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Machine-Learning-Engineer-5_R1003974-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.067390+00:00",
+    "enriched_at": "2026-12-19T12:02:48.053716+00:00",
     "external_id": "/job/McLean-VA/Machine-Learning-Engineer-5_R1003974-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -277939,7 +277963,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager---HR-Technology-Risk_R1005314-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.684638+00:00",
+    "enriched_at": "2026-12-19T12:02:47.053192+00:00",
     "external_id": "/job/McLean-VA/Manager---HR-Technology-Risk_R1005314-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -277981,7 +278005,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Capital-Markets---Risk_R999740-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.536754+00:00",
+    "enriched_at": "2026-12-19T12:02:49.130464+00:00",
     "external_id": "/job/McLean-VA/Manager--Capital-Markets---Risk_R999740-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -278024,7 +278048,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Community-Finance---Governance-and-Process-Operations_R1003918-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.131019+00:00",
+    "enriched_at": "2026-12-19T12:02:48.098780+00:00",
     "external_id": "/job/McLean-VA/Manager--Community-Finance---Governance-and-Process-Operations_R1003918-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -278045,7 +278069,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Compliance-Privacy-Advisor_R1003708-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.377820+00:00",
+    "enriched_at": "2026-12-19T12:02:45.594689+00:00",
     "external_id": "/job/McLean-VA/Manager--Compliance-Privacy-Advisor_R1003708-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278088,7 +278112,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Corporate-Development---Strategic-Partnerships_R1005170-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.104892+00:00",
+    "enriched_at": "2026-12-19T12:02:47.333306+00:00",
     "external_id": "/job/McLean-VA/Manager--Corporate-Development---Strategic-Partnerships_R1005170-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278127,7 +278151,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Data-Science---Model-Risk-Office_R1003550-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.403954+00:00",
+    "enriched_at": "2026-12-19T12:02:47.533658+00:00",
     "external_id": "/job/McLean-VA/Manager--Data-Science---Model-Risk-Office_R1003550-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -278274,7 +278298,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Data-Scientist---Commercial-Bank-Strategy-and-Analytics_R1005172-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.283487+00:00",
+    "enriched_at": "2026-12-19T12:02:46.779265+00:00",
     "external_id": "/job/McLean-VA/Manager--Data-Scientist---Commercial-Bank-Strategy-and-Analytics_R1005172-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -278324,7 +278348,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--IC---Recruiter--Tech_R1005464-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.647700+00:00",
+    "enriched_at": "2026-12-19T12:02:47.022350+00:00",
     "external_id": "/job/McLean-VA/Manager--IC---Recruiter--Tech_R1005464-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278473,7 +278497,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Risk-Data-Product-Manager_R246667-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.320370+00:00",
+    "enriched_at": "2026-12-19T12:02:48.259782+00:00",
     "external_id": "/job/McLean-VA/Manager--Risk-Data-Product-Manager_R246667-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278495,7 +278519,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager--Security-Services--Global-Workplace-Services--Workplace-and-Retail-Security_R1007136-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.125218+00:00",
+    "enriched_at": "2026-12-19T12:02:45.494323+00:00",
     "external_id": "/job/McLean-VA/Manager--Security-Services--Global-Workplace-Services--Workplace-and-Retail-Security_R1007136-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278537,7 +278561,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Manager-HR-Business-Partner---Global-Payment-Network_R1003360-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.182578+00:00",
+    "enriched_at": "2026-12-19T12:02:47.388070+00:00",
     "external_id": "/job/McLean-VA/Manager-HR-Business-Partner---Global-Payment-Network_R1003360-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278579,7 +278603,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.261433+00:00",
+    "enriched_at": "2026-12-19T12:02:45.544726+00:00",
     "external_id": "/job/McLean-VA/Mobile-Engineer-4---Enterprise-Technology----Android--Kotlin-_R1006485-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278600,7 +278624,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Mobile-Engineer-4--Android--Kotlin--JetPack-Compose-_R1001287-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.155913+00:00",
+    "enriched_at": "2026-12-19T12:02:47.365935+00:00",
     "external_id": "/job/McLean-VA/Mobile-Engineer-4--Android--Kotlin--JetPack-Compose-_R1001287-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278640,7 +278664,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Mobile-Engineer-4--Android-_R1005494-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.460719+00:00",
+    "enriched_at": "2026-12-19T12:02:46.916833+00:00",
     "external_id": "/job/McLean-VA/Mobile-Engineer-4--Android-_R1005494-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -278680,7 +278704,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Mobile-Engineer-4_R1003756-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.178953+00:00",
+    "enriched_at": "2026-12-19T12:02:48.139717+00:00",
     "external_id": "/job/McLean-VA/Mobile-Engineer-4_R1003756-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279094,7 +279118,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Data-Scientist---SBB-Fraud_R1004467": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.584937+00:00",
+    "enriched_at": "2026-12-19T12:02:47.688974+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Data-Scientist---SBB-Fraud_R1004467",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -279119,7 +279143,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Data-Scientist---SBB-Marketing---Deposit-Strategy_R1005195-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.921041+00:00",
+    "enriched_at": "2026-12-19T12:02:47.198708+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Data-Scientist---SBB-Marketing---Deposit-Strategy_R1005195-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -279205,7 +279229,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Financial-Analysis---Servicing-Strategy_R999295-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.367783+00:00",
+    "enriched_at": "2026-12-19T12:02:45.586481+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Financial-Analysis---Servicing-Strategy_R999295-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -279229,7 +279253,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--HR-Business-Partner---Global-Payment-Network_R1005107-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.170989+00:00",
+    "enriched_at": "2026-12-19T12:02:47.378504+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--HR-Business-Partner---Global-Payment-Network_R1005107-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279273,7 +279297,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--HR-Business-Partner--Commercial-Bank_R1005699-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.603581+00:00",
+    "enriched_at": "2026-12-19T12:02:46.382343+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--HR-Business-Partner--Commercial-Bank_R1005699-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279467,7 +279491,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Recruiter--Tech_R1006269-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.211752+00:00",
+    "enriched_at": "2026-12-19T12:02:46.127100+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Recruiter--Tech_R1006269-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279623,7 +279647,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005147-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.945686+00:00",
+    "enriched_at": "2026-12-19T12:02:47.219879+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005147-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279690,7 +279714,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Coordinator---Administrative-Assistant-III_R1005695-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.186471+00:00",
+    "enriched_at": "2026-12-19T12:02:46.711720+00:00",
     "external_id": "/job/McLean-VA/Principal-Coordinator---Administrative-Assistant-III_R1005695-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -279751,7 +279775,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Data-Scientist--Bank-Customer-Protection-Debit---Claims_R248362-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.607887+00:00",
+    "enriched_at": "2026-12-19T12:02:49.172926+00:00",
     "external_id": "/job/McLean-VA/Principal-Data-Scientist--Bank-Customer-Protection-Debit---Claims_R248362-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -279816,7 +279840,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Quantitative-Analyst---Global-Finance_R1004597-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.518142+00:00",
+    "enriched_at": "2026-12-19T12:02:47.631419+00:00",
     "external_id": "/job/McLean-VA/Principal-Quantitative-Analyst---Global-Finance_R1004597-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -279888,7 +279912,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Quantitative-Modeler_R1006759-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.993037+00:00",
+    "enriched_at": "2026-12-19T12:02:45.955490+00:00",
     "external_id": "/job/McLean-VA/Principal-Quantitative-Modeler_R1006759-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -280179,7 +280203,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.072777+00:00",
+    "enriched_at": "2026-12-19T12:02:46.021789+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -280375,7 +280399,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Compensation-Analyst_R1006479-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.354341+00:00",
+    "enriched_at": "2026-12-19T12:02:46.227129+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Compensation-Analyst_R1006479-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -280475,7 +280499,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Corporate-Development---Strategic-Partnerships_R1006097-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.876090+00:00",
+    "enriched_at": "2026-12-19T12:02:46.543250+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Corporate-Development---Strategic-Partnerships_R1006097-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -280497,7 +280521,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Corporate-Strategy-Market-Intelligence_R1005947": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.614968+00:00",
+    "enriched_at": "2026-12-19T12:02:45.403190+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Corporate-Strategy-Market-Intelligence_R1005947",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -280506,7 +280530,8 @@
       "SQL",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -280561,7 +280586,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R1005173-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.372716+00:00",
+    "enriched_at": "2026-12-19T12:02:46.853442+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R1005173-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -280587,7 +280612,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R236638-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.714629+00:00",
+    "enriched_at": "2026-12-19T12:02:49.245119+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R236638-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -280637,7 +280662,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R1005174-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.358319+00:00",
+    "enriched_at": "2026-12-19T12:02:46.841298+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R1005174-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -280663,7 +280688,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R247897-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.621781+00:00",
+    "enriched_at": "2026-12-19T12:02:49.183905+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Scientist----Consumer-Credit-Risk-Models-and-Data_R247897-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -280765,7 +280790,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Data-Scientist---People-Strategy---Analytics_R244394-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.743791+00:00",
+    "enriched_at": "2026-12-19T12:02:47.798945+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Data-Scientist---People-Strategy---Analytics_R244394-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281053,7 +281078,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate--Special-Projects-Design---Retail-Bank_R1000647-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.472619+00:00",
+    "enriched_at": "2026-12-19T12:02:49.094190+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate--Special-Projects-Design---Retail-Bank_R1000647-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -281115,7 +281140,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Associate-HRBP--Premium-Products-Shopping_R1003187-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.255534+00:00",
+    "enriched_at": "2026-12-19T12:02:46.768275+00:00",
     "external_id": "/job/McLean-VA/Senior-Associate-HRBP--Premium-Products-Shopping_R1003187-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -281161,7 +281186,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Analyst---Business-Analysis-for-Talent-Acquisition_R1000440-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.435302+00:00",
+    "enriched_at": "2026-12-19T12:02:49.066822+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Analyst---Business-Analysis-for-Talent-Acquisition_R1000440-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281261,7 +281286,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Analyst---Credit-Reporting---Performance_R248806-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.433965+00:00",
+    "enriched_at": "2026-12-19T12:02:46.894661+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Analyst---Credit-Reporting---Performance_R248806-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281286,7 +281311,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Analyst--Liquidity--Market--and-Capital-Risk-Oversight_R243495-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.294721+00:00",
+    "enriched_at": "2026-12-19T12:02:45.563945+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Analyst--Liquidity--Market--and-Capital-Risk-Oversight_R243495-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281311,7 +281336,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Banker---Greater-DC-Northern-VA-Market_R240442-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.704091+00:00",
+    "enriched_at": "2026-12-19T12:02:49.237055+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Banker---Greater-DC-Northern-VA-Market_R240442-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -281349,7 +281374,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Banker---Northern-Virginia---Maryland-Markets_R1003560": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.217633+00:00",
+    "enriched_at": "2026-12-19T12:02:48.172366+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Banker---Northern-Virginia---Maryland-Markets_R1003560",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -281410,7 +281435,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Manager---Product-and-Digital-Strategy_R1003802-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.162963+00:00",
+    "enriched_at": "2026-12-19T12:02:48.126064+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Manager---Product-and-Digital-Strategy_R1003802-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281558,7 +281583,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Data-Analyst---Analytics---Transformation_R248273-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.530542+00:00",
+    "enriched_at": "2026-12-19T12:02:46.950630+00:00",
     "external_id": "/job/McLean-VA/Senior-Data-Analyst---Analytics---Transformation_R248273-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -281767,7 +281792,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Director--Technical-Program-Management_R1004233-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.967227+00:00",
+    "enriched_at": "2026-12-19T12:02:47.967585+00:00",
     "external_id": "/job/McLean-VA/Senior-Director--Technical-Program-Management_R1004233-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282172,7 +282197,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Data-Science---Business-Card-and-Payment_R1004066-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.478837+00:00",
+    "enriched_at": "2026-12-19T12:02:45.672014+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Data-Science---Business-Card-and-Payment_R1004066-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -282245,7 +282270,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Federal-Tax-Planning_R1005341": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.695396+00:00",
+    "enriched_at": "2026-12-19T12:02:47.062453+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Federal-Tax-Planning_R1005341",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282289,7 +282314,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Full-Stack-Back-End-Engineer_R1007516-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.193554+00:00",
+    "enriched_at": "2026-12-19T12:02:45.520974+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Full-Stack-Back-End-Engineer_R1007516-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282313,7 +282338,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--Enterprise-Platforms-Technology-_R1006860-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.836668+00:00",
+    "enriched_at": "2026-12-19T12:02:45.859460+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Full-stack-Engineer--Enterprise-Platforms-Technology-_R1006860-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -282342,7 +282367,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer--PL---FINCORE-_R1006716-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.043946+00:00",
+    "enriched_at": "2026-12-19T12:02:45.997655+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Full-stack-Engineer--PL---FINCORE-_R1006716-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282429,7 +282454,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Full-stack-Engineer_R1004257-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.091459+00:00",
+    "enriched_at": "2026-12-19T12:02:47.322096+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Full-stack-Engineer_R1004257-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -282630,7 +282655,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Senior-Counsel----Network-Participant-Risk_R1004262-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.226239+00:00",
+    "enriched_at": "2026-12-19T12:02:46.744354+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Senior-Counsel----Network-Participant-Risk_R1004262-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282752,7 +282777,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Manager--Technical-Program-Management_R1005496-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.032900+00:00",
+    "enriched_at": "2026-12-19T12:02:46.620385+00:00",
     "external_id": "/job/McLean-VA/Senior-Manager--Technical-Program-Management_R1005496-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282818,7 +282843,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Quantitative-Analyst---Global-Finance_R1001900": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.261552+00:00",
+    "enriched_at": "2026-12-19T12:02:48.959007+00:00",
     "external_id": "/job/McLean-VA/Senior-Quantitative-Analyst---Global-Finance_R1001900",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -282896,7 +282921,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Site-Reliability-Engineer-5_R1004883-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.433513+00:00",
+    "enriched_at": "2026-12-19T12:02:47.558845+00:00",
     "external_id": "/job/McLean-VA/Site-Reliability-Engineer-5_R1004883-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -282920,7 +282945,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Software-Engineer---Stack--AWS--Java--JavaScript--TypeScript-_R1004484-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.366123+00:00",
+    "enriched_at": "2026-12-19T12:02:47.502113+00:00",
     "external_id": "/job/McLean-VA/Software-Engineer---Stack--AWS--Java--JavaScript--TypeScript-_R1004484-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282969,7 +282994,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Administrative-Assistant--Administrative-Support-Assistant-III----Privacy-Compliance_R1004030-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.767623+00:00",
+    "enriched_at": "2026-12-19T12:02:47.819752+00:00",
     "external_id": "/job/McLean-VA/Sr-Administrative-Assistant--Administrative-Support-Assistant-III----Privacy-Compliance_R1004030-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -282989,7 +283014,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Administrative-Assistant--HR_R1000791-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.626309+00:00",
+    "enriched_at": "2026-12-19T12:02:45.742020+00:00",
     "external_id": "/job/McLean-VA/Sr-Administrative-Assistant--HR_R1000791-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -283033,7 +283058,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Analyst--Capital-Markets---Risk_R248892-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.508093+00:00",
+    "enriched_at": "2026-12-19T12:02:48.389362+00:00",
     "external_id": "/job/McLean-VA/Sr-Analyst--Capital-Markets---Risk_R248892-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -283105,7 +283130,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Associate--Capital-Markets---Risk---Systems-Analyst_R248249-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.647267+00:00",
+    "enriched_at": "2026-12-19T12:02:49.203720+00:00",
     "external_id": "/job/McLean-VA/Sr-Associate--Capital-Markets---Risk---Systems-Analyst_R248249-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -283152,7 +283177,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Associate--Cash-Forecasting_R1004365-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.613044+00:00",
+    "enriched_at": "2026-12-19T12:02:45.452567+00:00",
     "external_id": "/job/McLean-VA/Sr-Associate--Cash-Forecasting_R1004365-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -283161,7 +283186,8 @@
       "SQL",
       "Excel",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -283581,7 +283607,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Manager--Data-Analysis_R1004350": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.075926+00:00",
+    "enriched_at": "2026-12-19T12:02:47.308983+00:00",
     "external_id": "/job/McLean-VA/Sr-Manager--Data-Analysis_R1004350",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -283601,7 +283627,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Manager--Process-Manager--GPN_R1002149-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.468283+00:00",
+    "enriched_at": "2026-12-19T12:02:47.588547+00:00",
     "external_id": "/job/McLean-VA/Sr-Manager--Process-Manager--GPN_R1002149-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -283641,7 +283667,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Manager--Sr-Counsel---IP-Counsel---Patent-Portfolio-Manager--Hybrid-_R248964-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.565518+00:00",
+    "enriched_at": "2026-12-19T12:02:49.151980+00:00",
     "external_id": "/job/McLean-VA/Sr-Manager--Sr-Counsel---IP-Counsel---Patent-Portfolio-Manager--Hybrid-_R248964-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -283664,7 +283690,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Sr-Manager-Full-Stack-Engineer--People-Leader-_R1005438-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.659262+00:00",
+    "enriched_at": "2026-12-19T12:02:47.031881+00:00",
     "external_id": "/job/McLean-VA/Sr-Manager-Full-Stack-Engineer--People-Leader-_R1005438-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -283693,7 +283719,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer--Director--IC----Agent-Servicing-Modernization_R1006499-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.308738+00:00",
+    "enriched_at": "2026-12-19T12:02:45.471339+00:00",
     "external_id": "/job/McLean-VA/Staff-Full-Stack-Engineer--Director--IC----Agent-Servicing-Modernization_R1006499-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -283722,7 +283748,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer_R1002095-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.065874+00:00",
+    "enriched_at": "2026-12-19T12:02:48.807877+00:00",
     "external_id": "/job/McLean-VA/Staff-Full-Stack-Engineer_R1002095-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -283751,7 +283777,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Staff-Full-Stack-Engineer_R1002399-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.923436+00:00",
+    "enriched_at": "2026-12-19T12:02:47.944076+00:00",
     "external_id": "/job/McLean-VA/Staff-Full-Stack-Engineer_R1002399-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -283857,7 +283883,7 @@
   },
   "workday:Capital One:/job/Memphis-TN/Dealer-Success-Manager---Memphis--TN_R246035-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.693152+00:00",
+    "enriched_at": "2026-12-19T12:02:49.228703+00:00",
     "external_id": "/job/Memphis-TN/Dealer-Success-Manager---Memphis--TN_R246035-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -283938,7 +283964,7 @@
   },
   "workday:Capital One:/job/Miami-Beach-FL/Part---Time-Caf-Ambassador---Brickell_R1001962-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.221069+00:00",
+    "enriched_at": "2026-12-19T12:02:48.926272+00:00",
     "external_id": "/job/Miami-Beach-FL/Part---Time-Caf-Ambassador---Brickell_R1001962-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -284021,7 +284047,7 @@
   },
   "workday:Capital One:/job/New-Orleans-LA/Full-Time-Branch-Ambassador---Mid-City_R1006946-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.734233+00:00",
+    "enriched_at": "2026-12-19T12:02:45.795259+00:00",
     "external_id": "/job/New-Orleans-LA/Full-Time-Branch-Ambassador---Mid-City_R1006946-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284042,7 +284068,7 @@
   },
   "workday:Capital One:/job/New-Orleans-LA/Senior-Associate--Market-Engagement-Lead---Community-Impact---Investment--New-Orleans-_R249397": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.609030+00:00",
+    "enriched_at": "2026-12-19T12:02:47.709877+00:00",
     "external_id": "/job/New-Orleans-LA/Senior-Associate--Market-Engagement-Lead---Community-Impact---Investment--New-Orleans-_R249397",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -284082,7 +284108,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Android-Mobile-Engineer-4--Manager--IC-_R1001499-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.014613+00:00",
+    "enriched_at": "2026-12-19T12:02:48.777972+00:00",
     "external_id": "/job/New-York-NY/Android-Mobile-Engineer-4--Manager--IC-_R1001499-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284144,7 +284170,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Business-Manager--Pricing-Model-Product_R249302-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.578967+00:00",
+    "enriched_at": "2026-12-19T12:02:49.162026+00:00",
     "external_id": "/job/New-York-NY/Business-Manager--Pricing-Model-Product_R249302-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -284229,7 +284255,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Data-Engineer-4---Nexus-Products_R1001571-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.558536+00:00",
+    "enriched_at": "2026-12-19T12:02:46.962214+00:00",
     "external_id": "/job/New-York-NY/Data-Engineer-4---Nexus-Products_R1001571-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284255,7 +284281,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Data-Engineer-4---Payment-Networks_R1001573-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.572231+00:00",
+    "enriched_at": "2026-12-19T12:02:46.973547+00:00",
     "external_id": "/job/New-York-NY/Data-Engineer-4---Payment-Networks_R1001573-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284307,7 +284333,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Data-Engineer-4--Manager--IC-_R1005896-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.571048+00:00",
+    "enriched_at": "2026-12-19T12:02:46.356729+00:00",
     "external_id": "/job/New-York-NY/Data-Engineer-4--Manager--IC-_R1005896-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284333,7 +284359,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Director--Structuring-and-Deal-Management_R1006331-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.557206+00:00",
+    "enriched_at": "2026-12-19T12:02:46.345610+00:00",
     "external_id": "/job/New-York-NY/Director--Structuring-and-Deal-Management_R1006331-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284431,7 +284457,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-Stack-Engineer-4--Bank-Technology-_R1004522-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.679431+00:00",
+    "enriched_at": "2026-12-19T12:02:47.755039+00:00",
     "external_id": "/job/New-York-NY/Full-Stack-Engineer-4--Bank-Technology-_R1004522-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284547,7 +284573,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-Stack-Engineer-4_R1002055-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.054676+00:00",
+    "enriched_at": "2026-12-19T12:02:48.798455+00:00",
     "external_id": "/job/New-York-NY/Full-Stack-Engineer-4_R1002055-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284813,7 +284839,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.915284+00:00",
+    "enriched_at": "2026-12-19T12:02:45.901445+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284842,7 +284868,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Claude--Node-JS--Typescript--Python-_R1002402-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.860495+00:00",
+    "enriched_at": "2026-12-19T12:02:48.662674+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Claude--Node-JS--Typescript--Python-_R1002402-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284958,7 +284984,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Manager--IC--Risk-Tech_R1002018-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.008436+00:00",
+    "enriched_at": "2026-12-19T12:02:47.251633+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Manager--IC--Risk-Tech_R1002018-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285045,7 +285071,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001219": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.850077+00:00",
+    "enriched_at": "2026-12-19T12:02:48.653917+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001219",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285103,7 +285129,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001623-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.131528+00:00",
+    "enriched_at": "2026-12-19T12:02:48.863156+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001623-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285132,7 +285158,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001902-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.119625+00:00",
+    "enriched_at": "2026-12-19T12:02:48.853342+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001902-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285161,7 +285187,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001908-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.732924+00:00",
+    "enriched_at": "2026-12-19T12:02:48.566212+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Manager--IC-_R1001908-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285219,7 +285245,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Python--Typescript-_R1001274-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.668226+00:00",
+    "enriched_at": "2026-12-19T12:02:47.745334+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Python--Typescript-_R1001274-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285248,7 +285274,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4--Python--Vue--AWS-_R1006271-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.488651+00:00",
+    "enriched_at": "2026-12-19T12:02:46.321380+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4--Python--Vue--AWS-_R1006271-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285335,7 +285361,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1002218-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.457196+00:00",
+    "enriched_at": "2026-12-19T12:02:45.654158+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4_R1002218-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285393,7 +285419,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1003027-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.512474+00:00",
+    "enriched_at": "2026-12-19T12:02:45.354263+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4_R1003027-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285422,7 +285448,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1003358-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.372174+00:00",
+    "enriched_at": "2026-12-19T12:02:48.293529+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4_R1003358-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285451,7 +285477,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1003763-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.457383+00:00",
+    "enriched_at": "2026-12-19T12:02:47.579290+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4_R1003763-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285480,7 +285506,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-4_R1006354-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.449037+00:00",
+    "enriched_at": "2026-12-19T12:02:46.289294+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-4_R1006354-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -285567,7 +285593,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Full-stack-Engineer-5--Senior-Manager--IC--Risk-Tech_R1002019-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.033982+00:00",
+    "enriched_at": "2026-12-19T12:02:47.273289+00:00",
     "external_id": "/job/New-York-NY/Full-stack-Engineer-5--Senior-Manager--IC--Risk-Tech_R1002019-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -286562,7 +286588,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Machine-Learning-Engineer-4_R1003405-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.980732+00:00",
+    "enriched_at": "2026-12-19T12:02:47.979149+00:00",
     "external_id": "/job/New-York-NY/Machine-Learning-Engineer-4_R1003405-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -286636,7 +286662,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Manager--Project-Management--Hybrid-_R1005920-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.143977+00:00",
+    "enriched_at": "2026-12-19T12:02:45.509436+00:00",
     "external_id": "/job/New-York-NY/Manager--Project-Management--Hybrid-_R1005920-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -286704,7 +286730,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Manager--Venture-Investing_R1004266-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.874222+00:00",
+    "enriched_at": "2026-12-19T12:02:47.911685+00:00",
     "external_id": "/job/New-York-NY/Manager--Venture-Investing_R1004266-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -286893,7 +286919,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Principal-Data-Analyst---Strategy-and-Analytics_R1000700-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.501822+00:00",
+    "enriched_at": "2026-12-19T12:02:45.431824+00:00",
     "external_id": "/job/New-York-NY/Principal-Data-Analyst---Strategy-and-Analytics_R1000700-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -286903,7 +286929,8 @@
       "AWS",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -287108,7 +287135,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Senior-Associate--Product-Management---US-Card-Authentication-CX_R1002767-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.695675+00:00",
+    "enriched_at": "2026-12-19T12:02:48.535277+00:00",
     "external_id": "/job/New-York-NY/Senior-Associate--Product-Management---US-Card-Authentication-CX_R1002767-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -287169,7 +287196,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Senior-Business-Banker---Bronx-Westchester_R1006801": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.952020+00:00",
+    "enriched_at": "2026-12-19T12:02:45.931947+00:00",
     "external_id": "/job/New-York-NY/Senior-Business-Banker---Bronx-Westchester_R1006801",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -287226,7 +287253,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Senior-Business-Banker---NYC_R1004207-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.903392+00:00",
+    "enriched_at": "2026-12-19T12:02:45.891636+00:00",
     "external_id": "/job/New-York-NY/Senior-Business-Banker---NYC_R1004207-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -287474,7 +287501,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Senior-Manager--Full-stack-Engineer--PL--Risk-Tech_R1002021-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.020011+00:00",
+    "enriched_at": "2026-12-19T12:02:47.261436+00:00",
     "external_id": "/job/New-York-NY/Senior-Manager--Full-stack-Engineer--PL--Risk-Tech_R1002021-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -287619,7 +287646,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Senior-Staff-Full-Stack-Engineer_R1001252-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.910376+00:00",
+    "enriched_at": "2026-12-19T12:02:47.932844+00:00",
     "external_id": "/job/New-York-NY/Senior-Staff-Full-Stack-Engineer_R1001252-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -287782,7 +287809,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Sr-Manager--Full-stack-Engineer--PL-_R1002657-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.149347+00:00",
+    "enriched_at": "2026-12-19T12:02:48.114539+00:00",
     "external_id": "/job/New-York-NY/Sr-Manager--Full-stack-Engineer--PL-_R1002657-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -287833,7 +287860,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Sr-Manager--Security-Services--Global-Workplace-Services--Workplace-and-Retail-Security_R1004274-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.793774+00:00",
+    "enriched_at": "2026-12-19T12:02:47.842309+00:00",
     "external_id": "/job/New-York-NY/Sr-Manager--Security-Services--Global-Workplace-Services--Workplace-and-Retail-Security_R1004274-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -287883,7 +287910,7 @@
   },
   "workday:Capital One:/job/New-York-NY/VP--Structured-Products_R1000965-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.968282+00:00",
+    "enriched_at": "2026-12-19T12:02:46.587809+00:00",
     "external_id": "/job/New-York-NY/VP--Structured-Products_R1000965-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -287948,7 +287975,7 @@
   },
   "workday:Capital One:/job/Oakton-VA/Full-Time-Branch-Ambassador---Oakton_R1006482-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.247676+00:00",
+    "enriched_at": "2026-12-19T12:02:46.156080+00:00",
     "external_id": "/job/Oakton-VA/Full-Time-Branch-Ambassador---Oakton_R1006482-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -287969,7 +287996,7 @@
   },
   "workday:Capital One:/job/Oakton-VA/Market-Manager---Oakton_R1006126-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.626284+00:00",
+    "enriched_at": "2026-12-19T12:02:46.391645+00:00",
     "external_id": "/job/Oakton-VA/Market-Manager---Oakton_R1006126-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -288177,7 +288204,7 @@
   },
   "workday:Capital One:/job/Phoenix-AZ/Director--Regional-Sales-Manager_R1006541-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.223342+00:00",
+    "enriched_at": "2026-12-19T12:02:46.136674+00:00",
     "external_id": "/job/Phoenix-AZ/Director--Regional-Sales-Manager_R1006541-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -288398,7 +288425,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Associate--Financial-Planning---Analysis---Capital-One-Auto_R1005233-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.202064+00:00",
+    "enriched_at": "2026-12-19T12:02:45.527941+00:00",
     "external_id": "/job/Plano-TX/Associate--Financial-Planning---Analysis---Capital-One-Auto_R1005233-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -288574,7 +288601,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Compliance-Advisor-Sr-Manager--Auto-Finance_R248129-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.658580+00:00",
+    "enriched_at": "2026-12-19T12:02:49.212351+00:00",
     "external_id": "/job/Plano-TX/Compliance-Advisor-Sr-Manager--Auto-Finance_R248129-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -288595,7 +288622,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Compliance-Tester-III_R1003932-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.850050+00:00",
+    "enriched_at": "2026-12-19T12:02:47.890897+00:00",
     "external_id": "/job/Plano-TX/Compliance-Tester-III_R1003932-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -288701,7 +288728,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.719174+00:00",
+    "enriched_at": "2026-12-19T12:02:45.296128+00:00",
     "external_id": "/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -288714,7 +288741,8 @@
       "machine learning",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -288831,7 +288859,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Data-Engineer-4_R1005335-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.150894+00:00",
+    "enriched_at": "2026-12-19T12:02:46.692799+00:00",
     "external_id": "/job/Plano-TX/Data-Engineer-4_R1005335-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -288943,7 +288971,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Dealer-Success-Manager---Revenue_R1000142-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.526344+00:00",
+    "enriched_at": "2026-12-19T12:02:49.122899+00:00",
     "external_id": "/job/Plano-TX/Dealer-Success-Manager---Revenue_R1000142-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -288963,7 +288991,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Dealer-Success-Manager---Revenue_R1005811": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.073499+00:00",
+    "enriched_at": "2026-12-19T12:02:46.641852+00:00",
     "external_id": "/job/Plano-TX/Dealer-Success-Manager---Revenue_R1005811",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289045,7 +289073,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Director--Assistant-General-Counsel---Financial-Services-Legal-Team--Hybrid-_R1000670-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.458857+00:00",
+    "enriched_at": "2026-12-19T12:02:49.084089+00:00",
     "external_id": "/job/Plano-TX/Director--Assistant-General-Counsel---Financial-Services-Legal-Team--Hybrid-_R1000670-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -289251,7 +289279,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Director--Research---User-Intelligence--Auto-Finance_R1003195-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.339541+00:00",
+    "enriched_at": "2026-12-19T12:02:48.269324+00:00",
     "external_id": "/job/Plano-TX/Director--Research---User-Intelligence--Auto-Finance_R1003195-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289486,7 +289514,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001444-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.799980+00:00",
+    "enriched_at": "2026-12-19T12:02:45.336310+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001444-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289515,7 +289543,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.775288+00:00",
+    "enriched_at": "2026-12-19T12:02:45.317919+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289544,7 +289572,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy_R1001437": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.811916+00:00",
+    "enriched_at": "2026-12-19T12:02:45.345328+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy_R1001437",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289689,7 +289717,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4--Java--Spring-Boot--AWS---Enterprise-Platforms-Technology-_R1005416-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.200423+00:00",
+    "enriched_at": "2026-12-19T12:02:46.723180+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4--Java--Spring-Boot--AWS---Enterprise-Platforms-Technology-_R1005416-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289747,7 +289775,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4_R1001158-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.380171+00:00",
+    "enriched_at": "2026-12-19T12:02:49.034875+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4_R1001158-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289834,7 +289862,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4_R1001707-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.792192+00:00",
+    "enriched_at": "2026-12-19T12:02:48.615848+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4_R1001707-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289863,7 +289891,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4_R1001711-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.769652+00:00",
+    "enriched_at": "2026-12-19T12:02:48.596996+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4_R1001711-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289892,7 +289920,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4_R1002798-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.927120+00:00",
+    "enriched_at": "2026-12-19T12:02:45.911332+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4_R1002798-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -289950,7 +289978,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-4_R1003140-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.448650+00:00",
+    "enriched_at": "2026-12-19T12:02:48.350744+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-4_R1003140-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290066,7 +290094,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-Stack-Engineer-5_R1005455-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.352342+00:00",
+    "enriched_at": "2026-12-19T12:02:45.573778+00:00",
     "external_id": "/job/Plano-TX/Full-Stack-Engineer-5_R1005455-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -290124,7 +290152,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.787517+00:00",
+    "enriched_at": "2026-12-19T12:02:45.327018+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290153,7 +290181,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.601311+00:00",
+    "enriched_at": "2026-12-19T12:02:45.732391+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290182,7 +290210,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.706025+00:00",
+    "enriched_at": "2026-12-19T12:02:47.071637+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290211,7 +290239,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.238376+00:00",
+    "enriched_at": "2026-12-19T12:02:45.536571+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290240,7 +290268,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004485-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.691698+00:00",
+    "enriched_at": "2026-12-19T12:02:47.765691+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004485-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290269,7 +290297,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004486": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.702349+00:00",
+    "enriched_at": "2026-12-19T12:02:47.774914+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004486",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290356,7 +290384,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006438-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.341769+00:00",
+    "enriched_at": "2026-12-19T12:02:46.216993+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006438-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290385,7 +290413,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.007201+00:00",
+    "enriched_at": "2026-12-19T12:02:45.967285+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006653-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290414,7 +290442,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006657-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.019522+00:00",
+    "enriched_at": "2026-12-19T12:02:45.977493+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006657-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290530,7 +290558,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.122925+00:00",
+    "enriched_at": "2026-12-19T12:02:46.063237+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Java--Python--TypeScript-_R1006651-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290617,7 +290645,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4--Manager--IC-_R1001942-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.837987+00:00",
+    "enriched_at": "2026-12-19T12:02:45.411775+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4--Manager--IC-_R1001942-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290791,7 +290819,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1001705-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.171503+00:00",
+    "enriched_at": "2026-12-19T12:02:48.895854+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1001705-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290849,7 +290877,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1001712-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.107611+00:00",
+    "enriched_at": "2026-12-19T12:02:45.384934+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1001712-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290878,7 +290906,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1001715": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.183396+00:00",
+    "enriched_at": "2026-12-19T12:02:45.394083+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1001715",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290965,7 +290993,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1001825": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.287335+00:00",
+    "enriched_at": "2026-12-19T12:02:48.980259+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1001825",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -290994,7 +291022,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1002594-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.744833+00:00",
+    "enriched_at": "2026-12-19T12:02:48.576091+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1002594-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291023,7 +291051,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1002665-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.293610+00:00",
+    "enriched_at": "2026-12-19T12:02:47.461274+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1002665-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291052,7 +291080,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1003192-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.864161+00:00",
+    "enriched_at": "2026-12-19T12:02:46.533648+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1003192-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291110,7 +291138,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1004560-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.505895+00:00",
+    "enriched_at": "2026-12-19T12:02:47.620894+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1004560-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291139,7 +291167,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1004594": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.656998+00:00",
+    "enriched_at": "2026-12-19T12:02:47.735565+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1004594",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291197,7 +291225,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1005300-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.844467+00:00",
+    "enriched_at": "2026-12-19T12:02:47.154022+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1005300-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291226,7 +291254,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1005333-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.774342+00:00",
+    "enriched_at": "2026-12-19T12:02:47.105254+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1005333-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291255,7 +291283,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-4_R1006933-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.795183+00:00",
+    "enriched_at": "2026-12-19T12:02:45.834482+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-4_R1006933-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -291284,7 +291312,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.781972+00:00",
+    "enriched_at": "2026-12-19T12:02:45.307738+00:00",
     "external_id": "/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -292777,7 +292805,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.551827+00:00",
+    "enriched_at": "2026-12-19T12:02:45.691900+00:00",
     "external_id": "/job/Plano-TX/Machine-Learning-Engineer-4_R1006322-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -292826,7 +292854,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Client-Development--Auto-_R1006670-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.107440+00:00",
+    "enriched_at": "2026-12-19T12:02:46.050414+00:00",
     "external_id": "/job/Plano-TX/Manager--Client-Development--Auto-_R1006670-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -292866,7 +292894,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Counsel---Financial-Services--Hybrid-_R1003656-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.227791+00:00",
+    "enriched_at": "2026-12-19T12:02:48.181052+00:00",
     "external_id": "/job/Plano-TX/Manager--Counsel---Financial-Services--Hybrid-_R1003656-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -292887,7 +292915,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Data-Analysis---Auto-Navigator-_R1002013-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.835974+00:00",
+    "enriched_at": "2026-12-19T12:02:47.878925+00:00",
     "external_id": "/job/Plano-TX/Manager--Data-Analysis---Auto-Navigator-_R1002013-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -292910,7 +292938,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Data-Scientist--Deep-Learning-_R1006120-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.848336+00:00",
+    "enriched_at": "2026-12-19T12:02:46.520780+00:00",
     "external_id": "/job/Plano-TX/Manager--Data-Scientist--Deep-Learning-_R1006120-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -293027,7 +293055,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--HR-Business-Partner---Sales_R1005171": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.811676+00:00",
+    "enriched_at": "2026-12-19T12:02:47.126076+00:00",
     "external_id": "/job/Plano-TX/Manager--HR-Business-Partner---Sales_R1005171",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -293130,7 +293158,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Product-Management---Auto_R1000196-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.516059+00:00",
+    "enriched_at": "2026-12-19T12:02:49.115353+00:00",
     "external_id": "/job/Plano-TX/Manager--Product-Management---Auto_R1000196-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -293172,7 +293200,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Project-Management---Sales-Center-of-Excellence_R1005683": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.110990+00:00",
+    "enriched_at": "2026-12-19T12:02:46.672013+00:00",
     "external_id": "/job/Plano-TX/Manager--Project-Management---Sales-Center-of-Excellence_R1005683",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -293273,7 +293301,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Manager--Risk-Advisor--Auto-_R1005492-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.311324+00:00",
+    "enriched_at": "2026-12-19T12:02:46.801987+00:00",
     "external_id": "/job/Plano-TX/Manager--Risk-Advisor--Auto-_R1005492-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -293316,7 +293344,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Mobile-Engineer-4_R1001486-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.304936+00:00",
+    "enriched_at": "2026-12-19T12:02:47.471235+00:00",
     "external_id": "/job/Plano-TX/Mobile-Engineer-4_R1001486-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -293485,7 +293513,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Associate--Data-Scientist--Deep-Learning-_R1006228-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.731521+00:00",
+    "enriched_at": "2026-12-19T12:02:46.465478+00:00",
     "external_id": "/job/Plano-TX/Principal-Associate--Data-Scientist--Deep-Learning-_R1006228-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -293510,7 +293538,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Associate--Data-Scientist--Financial-Services_R1004709-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.870200+00:00",
+    "enriched_at": "2026-12-19T12:02:47.175699+00:00",
     "external_id": "/job/Plano-TX/Principal-Associate--Data-Scientist--Financial-Services_R1004709-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -293561,7 +293589,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Associate--Dealer-Brand-Manager--Auto-_R1002034-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.155269+00:00",
+    "enriched_at": "2026-12-19T12:02:48.882712+00:00",
     "external_id": "/job/Plano-TX/Principal-Associate--Dealer-Brand-Manager--Auto-_R1002034-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -293946,7 +293974,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Associate--Risk-Management--Auto-_R1000540-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.401849+00:00",
+    "enriched_at": "2026-12-19T12:02:49.049875+00:00",
     "external_id": "/job/Plano-TX/Principal-Associate--Risk-Management--Auto-_R1000540-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -294046,7 +294074,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Data-Analyst--Financial-Services-_R1005516": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.619710+00:00",
+    "enriched_at": "2026-12-19T12:02:45.283566+00:00",
     "external_id": "/job/Plano-TX/Principal-Data-Analyst--Financial-Services-_R1005516",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -294056,7 +294084,8 @@
       "AWS",
       "analytics",
       "recruiting",
-      "compliance"
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -294159,7 +294188,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Process-Manager--SCRA-Lead_R1005778-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.098380+00:00",
+    "enriched_at": "2026-12-19T12:02:46.661926+00:00",
     "external_id": "/job/Plano-TX/Principal-Process-Manager--SCRA-Lead_R1005778-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294181,7 +294210,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Principal-Risk-Specialist--Auto---Data-Risk-_R1002946-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.535950+00:00",
+    "enriched_at": "2026-12-19T12:02:48.412120+00:00",
     "external_id": "/job/Plano-TX/Principal-Risk-Specialist--Auto---Data-Risk-_R1002946-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -294283,7 +294312,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Project-Manager--Corporate-Event-Planner_R1004096-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.992777+00:00",
+    "enriched_at": "2026-12-19T12:02:47.989491+00:00",
     "external_id": "/job/Plano-TX/Project-Manager--Corporate-Event-Planner_R1004096-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294303,7 +294332,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Project-Manager--Principal-Associate--Social-innovation---Mobility-Forward-Focus-_R1005351-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.342070+00:00",
+    "enriched_at": "2026-12-19T12:02:46.827612+00:00",
     "external_id": "/job/Plano-TX/Project-Manager--Principal-Associate--Social-innovation---Mobility-Forward-Focus-_R1005351-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294404,7 +294433,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sales-Development-Representative--SDR----Senior-Associate--Business-Cards---Payments_R245641-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.649706+00:00",
+    "enriched_at": "2026-12-19T12:02:45.761222+00:00",
     "external_id": "/job/Plano-TX/Sales-Development-Representative--SDR----Senior-Associate--Business-Cards---Payments_R245641-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294571,7 +294600,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Associate--Financial-Planning---Analysis---Auto-Finance_R241993-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.394103+00:00",
+    "enriched_at": "2026-12-19T12:02:47.525539+00:00",
     "external_id": "/job/Plano-TX/Senior-Associate--Financial-Planning---Analysis---Auto-Finance_R241993-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -294592,7 +294621,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Associate--Financial-Planning---Analysis---Capital-One-Auto_R1001494-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.816216+00:00",
+    "enriched_at": "2026-12-19T12:02:48.635971+00:00",
     "external_id": "/job/Plano-TX/Senior-Associate--Financial-Planning---Analysis---Capital-One-Auto_R1001494-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -294674,7 +294703,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Associate--Process-Manager--Bankruptcy_R1006399-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.475587+00:00",
+    "enriched_at": "2026-12-19T12:02:46.310835+00:00",
     "external_id": "/job/Plano-TX/Senior-Associate--Process-Manager--Bankruptcy_R1006399-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294697,7 +294726,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Associate--Process-Manager--Decision-the-Deal_R1000178-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.448419+00:00",
+    "enriched_at": "2026-12-19T12:02:49.076592+00:00",
     "external_id": "/job/Plano-TX/Senior-Associate--Process-Manager--Decision-the-Deal_R1000178-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -294815,7 +294844,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Associate--Social-Media-Strategy---Execution--Auto-_R1007520-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.111150+00:00",
+    "enriched_at": "2026-12-19T12:02:45.483074+00:00",
     "external_id": "/job/Plano-TX/Senior-Associate--Social-Media-Strategy---Execution--Auto-_R1007520-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -294905,7 +294934,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Director--Full-stack-Engineer_R1006051-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.714734+00:00",
+    "enriched_at": "2026-12-19T12:02:46.451692+00:00",
     "external_id": "/job/Plano-TX/Senior-Director--Full-stack-Engineer_R1006051-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295045,7 +295074,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Director-Software-Engineering---CTO_R1003160-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.430450+00:00",
+    "enriched_at": "2026-12-19T12:02:48.335779+00:00",
     "external_id": "/job/Plano-TX/Senior-Director-Software-Engineering---CTO_R1003160-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295074,7 +295103,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Full-Stack-Engineer---Dealer-Tech_R1001547-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.028997+00:00",
+    "enriched_at": "2026-12-19T12:02:45.372554+00:00",
     "external_id": "/job/Plano-TX/Senior-Full-Stack-Engineer---Dealer-Tech_R1001547-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295499,7 +295528,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-Stack-Engineer_R1005818-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.165560+00:00",
+    "enriched_at": "2026-12-19T12:02:46.704882+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-Stack-Engineer_R1005818-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -295522,7 +295551,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer--Java--Golang--AWS-_R1003571": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.205138+00:00",
+    "enriched_at": "2026-12-19T12:02:48.161654+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-stack-Engineer--Java--Golang--AWS-_R1003571",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295638,7 +295667,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1002512-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.279975+00:00",
+    "enriched_at": "2026-12-19T12:02:47.449761+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1002512-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295667,7 +295696,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1002595-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.671553+00:00",
+    "enriched_at": "2026-12-19T12:02:46.428462+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1002595-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295754,7 +295783,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1005036-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.116943+00:00",
+    "enriched_at": "2026-12-19T12:02:47.343191+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1005036-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295783,7 +295812,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1006203-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.700638+00:00",
+    "enriched_at": "2026-12-19T12:02:46.440080+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Full-stack-Engineer_R1006203-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -295855,7 +295884,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Project-Management--Auto-_R1002233-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.044551+00:00",
+    "enriched_at": "2026-12-19T12:02:48.789949+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Project-Management--Auto-_R1002233-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -295936,7 +295965,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Risk-Advisor_R999812-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.294612+00:00",
+    "enriched_at": "2026-12-19T12:02:46.193880+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Risk-Advisor_R999812-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -295958,7 +295987,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Risk-Management---International-and-Access-Risk_R1003876-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.093175+00:00",
+    "enriched_at": "2026-12-19T12:02:48.075775+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Risk-Management---International-and-Access-Risk_R1003876-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296153,7 +296182,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Manager--Tech-Risk---Analysis---Strategic-Tech-Risk-Advisor_R1003877-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.860239+00:00",
+    "enriched_at": "2026-12-19T12:02:47.899601+00:00",
     "external_id": "/job/Plano-TX/Senior-Manager--Tech-Risk---Analysis---Strategic-Tech-Risk-Advisor_R1003877-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296240,7 +296269,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Senior-Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002593": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.644354+00:00",
+    "enriched_at": "2026-12-19T12:02:48.492597+00:00",
     "external_id": "/job/Plano-TX/Senior-Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002593",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -296269,7 +296298,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Small-Business-Underwriter-II_R1000603-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.415139+00:00",
+    "enriched_at": "2026-12-19T12:02:49.059545+00:00",
     "external_id": "/job/Plano-TX/Small-Business-Underwriter-II_R1000603-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -296512,7 +296541,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Associate--Process-Manager_R1004176-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.031815+00:00",
+    "enriched_at": "2026-12-19T12:02:45.987696+00:00",
     "external_id": "/job/Plano-TX/Sr-Associate--Process-Manager_R1004176-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296553,7 +296582,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Associate--Product-Management---Auto_R1003188-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.460277+00:00",
+    "enriched_at": "2026-12-19T12:02:48.360192+00:00",
     "external_id": "/job/Plano-TX/Sr-Associate--Product-Management---Auto_R1003188-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -296727,7 +296756,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Director--Talent-Acquisition---Financial-Services_R1005510-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.487658+00:00",
+    "enriched_at": "2026-12-19T12:02:46.939007+00:00",
     "external_id": "/job/Plano-TX/Sr-Director--Talent-Acquisition---Financial-Services_R1005510-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296748,7 +296777,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Manager--Cyber-Security---Information-Security-Office-Consultant_R1002579-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.603008+00:00",
+    "enriched_at": "2026-12-19T12:02:48.458235+00:00",
     "external_id": "/job/Plano-TX/Sr-Manager--Cyber-Security---Information-Security-Office-Consultant_R1002579-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296769,7 +296798,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Manager--Data-Analysis_R235147-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.106283+00:00",
+    "enriched_at": "2026-12-19T12:02:48.841971+00:00",
     "external_id": "/job/Plano-TX/Sr-Manager--Data-Analysis_R235147-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -296840,7 +296869,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Manager--Process-Management---Sales-Center-of-Excellence_R1005579-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.901377+00:00",
+    "enriched_at": "2026-12-19T12:02:46.563378+00:00",
     "external_id": "/job/Plano-TX/Sr-Manager--Process-Management---Sales-Center-of-Excellence_R1005579-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296862,7 +296891,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Sr-Manager--Product-Management---Auto_R1005019-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.268317+00:00",
+    "enriched_at": "2026-12-19T12:02:47.440163+00:00",
     "external_id": "/job/Plano-TX/Sr-Manager--Product-Management---Auto_R1005019-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -296925,7 +296954,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002592-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.628475+00:00",
+    "enriched_at": "2026-12-19T12:02:48.479276+00:00",
     "external_id": "/job/Plano-TX/Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002592-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -296954,7 +296983,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002869-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.587140+00:00",
+    "enriched_at": "2026-12-19T12:02:48.444795+00:00",
     "external_id": "/job/Plano-TX/Staff-Full-stack-Engineer---FS-Tech-Architecture_R1002869-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -296983,7 +297012,7 @@
   },
   "workday:Capital One:/job/Plano-TX/Staff-Software-Engineer_R1002316-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.887739+00:00",
+    "enriched_at": "2026-12-19T12:02:48.685179+00:00",
     "external_id": "/job/Plano-TX/Staff-Software-Engineer_R1002316-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -297114,7 +297143,7 @@
   },
   "workday:Capital One:/job/Portland-OR/Caf-Ambassador---Pioneer-Courthouse-Square_R1003592-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.250998+00:00",
+    "enriched_at": "2026-12-19T12:02:48.200643+00:00",
     "external_id": "/job/Portland-OR/Caf-Ambassador---Pioneer-Courthouse-Square_R1003592-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -297292,7 +297321,7 @@
   },
   "workday:Capital One:/job/Recruiting-Santa-Clara-CA/Caf-Ambassador---Westfield-Valley-Fair_R1004068-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.026674+00:00",
+    "enriched_at": "2026-12-19T12:02:48.018603+00:00",
     "external_id": "/job/Recruiting-Santa-Clara-CA/Caf-Ambassador---Westfield-Valley-Fair_R1004068-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297374,7 +297403,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Business-Manager--ATM---Cash-Strategy_R1004408-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.417122+00:00",
+    "enriched_at": "2026-12-19T12:02:46.880370+00:00",
     "external_id": "/job/Richmond-VA/Business-Manager--ATM---Cash-Strategy_R1004408-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -297396,7 +297425,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Business-Manager_R1004742-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.498633+00:00",
+    "enriched_at": "2026-12-19T12:02:47.614655+00:00",
     "external_id": "/job/Richmond-VA/Business-Manager_R1004742-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -297482,7 +297511,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1004141-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.856542+00:00",
+    "enriched_at": "2026-12-19T12:02:47.164215+00:00",
     "external_id": "/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1004141-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297508,7 +297537,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1004919": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.768306+00:00",
+    "enriched_at": "2026-12-19T12:02:45.823264+00:00",
     "external_id": "/job/Richmond-VA/Data-Engineer-4--Manager--IC-_R1004919",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297613,7 +297642,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Dealer-Success-Manager_R249275-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.250359+00:00",
+    "enriched_at": "2026-12-19T12:02:48.949817+00:00",
     "external_id": "/job/Richmond-VA/Dealer-Success-Manager_R249275-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -297657,7 +297686,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer---4--JavaScript--TypeScript-_R1002136-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.083287+00:00",
+    "enriched_at": "2026-12-19T12:02:48.822618+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer---4--JavaScript--TypeScript-_R1002136-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297686,7 +297715,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.638181+00:00",
+    "enriched_at": "2026-12-19T12:02:45.751764+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297715,7 +297744,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.926115+00:00",
+    "enriched_at": "2026-12-19T12:02:45.180397+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297831,7 +297860,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.340442+00:00",
+    "enriched_at": "2026-12-19T12:02:45.263587+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer-4_R1003306-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297860,7 +297889,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.662462+00:00",
+    "enriched_at": "2026-12-19T12:02:45.771723+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer-4_R1006441-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -297947,7 +297976,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-Stack-Engineer-5_R1002710-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.550511+00:00",
+    "enriched_at": "2026-12-19T12:02:48.424282+00:00",
     "external_id": "/job/Richmond-VA/Full-Stack-Engineer-5_R1002710-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -298034,7 +298063,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--DevOps_R1001690": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.280915+00:00",
+    "enriched_at": "2026-12-19T12:02:48.226448+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--DevOps_R1001690",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298063,7 +298092,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Go--AWS-_R1002263-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.916984+00:00",
+    "enriched_at": "2026-12-19T12:02:48.709229+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Go--AWS-_R1002263-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298092,7 +298121,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Go--AWS-_R1002264-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.929551+00:00",
+    "enriched_at": "2026-12-19T12:02:48.719594+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Go--AWS-_R1002264-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298150,7 +298179,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1002804-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.672545+00:00",
+    "enriched_at": "2026-12-19T12:02:48.516005+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1002804-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298179,7 +298208,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1002806-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.684081+00:00",
+    "enriched_at": "2026-12-19T12:02:48.525661+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1002806-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298208,7 +298237,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1004939-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.799821+00:00",
+    "enriched_at": "2026-12-19T12:02:47.115839+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager--IC-_R1004939-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298266,7 +298295,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Manager-IC---Vue-JS--Java-Script--AWS-_R1003032-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.496236+00:00",
+    "enriched_at": "2026-12-19T12:02:48.379699+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Manager-IC---Vue-JS--Java-Script--AWS-_R1003032-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298295,7 +298324,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.914219+00:00",
+    "enriched_at": "2026-12-19T12:02:45.198969+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298324,7 +298353,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.159309+00:00",
+    "enriched_at": "2026-12-19T12:02:46.093415+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Node--AWS-_R1006411-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298353,7 +298382,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.226078+00:00",
+    "enriched_at": "2026-12-19T12:02:45.189334+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298411,7 +298440,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1001306-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.366927+00:00",
+    "enriched_at": "2026-12-19T12:02:49.026785+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4_R1001306-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298440,7 +298469,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1001462": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.314252+00:00",
+    "enriched_at": "2026-12-19T12:02:49.002335+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4_R1001462",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298527,7 +298556,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1002331-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.003096+00:00",
+    "enriched_at": "2026-12-19T12:02:48.768222+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4_R1002331-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298585,7 +298614,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1003642-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.424280+00:00",
+    "enriched_at": "2026-12-19T12:02:45.627057+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4_R1003642-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -298643,7 +298672,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Full-stack-Engineer-4_R1006130": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.446224+00:00",
+    "enriched_at": "2026-12-19T12:02:45.645053+00:00",
     "external_id": "/job/Richmond-VA/Full-stack-Engineer-4_R1006130",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -299370,7 +299399,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Manager--VM-Extended-Operations--Hybrid-_R1004561-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.230473+00:00",
+    "enriched_at": "2026-12-19T12:02:47.408915+00:00",
     "external_id": "/job/Richmond-VA/Manager--VM-Extended-Operations--Hybrid-_R1004561-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -299493,7 +299522,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Principal-Coordinator--Leave-Management_R1002527-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.473357+00:00",
+    "enriched_at": "2026-12-19T12:02:48.370961+00:00",
     "external_id": "/job/Richmond-VA/Principal-Coordinator--Leave-Management_R1002527-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -299779,7 +299808,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-Associate-Product-Manager---Claims_R1005518-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.461159+00:00",
+    "enriched_at": "2026-12-19T12:02:46.299077+00:00",
     "external_id": "/job/Richmond-VA/Senior-Associate-Product-Manager---Claims_R1005518-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -299798,7 +299827,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-Business-Analyst---Operations-Performance---Analytics_R1005072-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.061631+00:00",
+    "enriched_at": "2026-12-19T12:02:47.296749+00:00",
     "external_id": "/job/Richmond-VA/Senior-Business-Analyst---Operations-Performance---Analytics_R1005072-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -299869,7 +299898,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-Director--Client-Development-Ad-Sales---Capital-One-Ad-Solutions--Remote-_R1002414-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.902646+00:00",
+    "enriched_at": "2026-12-19T12:02:48.697548+00:00",
     "external_id": "/job/Richmond-VA/Senior-Director--Client-Development-Ad-Sales---Capital-One-Ad-Solutions--Remote-_R1002414-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -299891,7 +299920,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-HR-Associate----HR-Accommodation-Team_R1006144-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.762695+00:00",
+    "enriched_at": "2026-12-19T12:02:46.490886+00:00",
     "external_id": "/job/Richmond-VA/Senior-HR-Associate----HR-Accommodation-Team_R1006144-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300012,7 +300041,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-Operations-Production-Coordinator----Onsite-_R1004312-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.826169+00:00",
+    "enriched_at": "2026-12-19T12:02:47.870614+00:00",
     "external_id": "/job/Richmond-VA/Senior-Operations-Production-Coordinator----Onsite-_R1004312-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300031,7 +300060,7 @@
   },
   "workday:Capital One:/job/Richmond-VA/Senior-Project-Manager--Event-Marketing---Capital-One-Ad-Solutions--Remote-_R1006681-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.890876+00:00",
+    "enriched_at": "2026-12-19T12:02:45.881394+00:00",
     "external_id": "/job/Richmond-VA/Senior-Project-Manager--Event-Marketing---Capital-One-Ad-Solutions--Remote-_R1006681-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300286,7 +300315,7 @@
   },
   "workday:Capital One:/job/Ridgewood-NJ/Full-Time-Branch-Ambassador--Ridgewood_R1000386-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.559239+00:00",
+    "enriched_at": "2026-12-19T12:02:47.666654+00:00",
     "external_id": "/job/Ridgewood-NJ/Full-Time-Branch-Ambassador--Ridgewood_R1000386-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -300488,7 +300517,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005589-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.577468+00:00",
+    "enriched_at": "2026-12-19T12:02:45.712840+00:00",
     "external_id": "/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005589-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300517,7 +300546,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005594-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.405170+00:00",
+    "enriched_at": "2026-12-19T12:02:45.443382+00:00",
     "external_id": "/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1005594-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300546,7 +300575,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.565277+00:00",
+    "enriched_at": "2026-12-19T12:02:45.702939+00:00",
     "external_id": "/job/Riverwoods-IL/Full-stack-Engineer-4--Backend--Global-Payment-Network-_R1006518-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300624,7 +300653,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Integration-Engineer-4---Mainframe-Engineer_R1002614-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.544000+00:00",
+    "enriched_at": "2026-12-19T12:02:47.653706+00:00",
     "external_id": "/job/Riverwoods-IL/Integration-Engineer-4---Mainframe-Engineer_R1002614-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300874,7 +300903,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005120": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.964347+00:00",
+    "enriched_at": "2026-12-19T12:02:47.235742+00:00",
     "external_id": "/job/Riverwoods-IL/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005120",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300895,7 +300924,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Principal-Associate--Tech-Operations_R1004178-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:09.954324+00:00",
+    "enriched_at": "2026-12-19T12:02:47.956566+00:00",
     "external_id": "/job/Riverwoods-IL/Principal-Associate--Tech-Operations_R1004178-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -300956,7 +300985,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Principal-Financial-Analyst--International-Markets-Team_R248192-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.636586+00:00",
+    "enriched_at": "2026-12-19T12:02:49.195543+00:00",
     "external_id": "/job/Riverwoods-IL/Principal-Financial-Analyst--International-Markets-Team_R248192-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -300996,7 +301025,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.180441+00:00",
+    "enriched_at": "2026-12-19T12:02:45.273188+00:00",
     "external_id": "/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -301021,7 +301050,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Security-Engineer-4--SWG--Remote-Access-_R1004014": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.081456+00:00",
+    "enriched_at": "2026-12-19T12:02:48.065807+00:00",
     "external_id": "/job/Riverwoods-IL/Security-Engineer-4--SWG--Remote-Access-_R1004014",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -301045,7 +301074,7 @@
   },
   "workday:Capital One:/job/Riverwoods-IL/Security-Engineer-4_R1002814-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.235149+00:00",
+    "enriched_at": "2026-12-19T12:02:46.146023+00:00",
     "external_id": "/job/Riverwoods-IL/Security-Engineer-4_R1002814-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -301951,7 +301980,7 @@
   },
   "workday:Capital One:/job/Shirley-NY/Full-Time-Branch-Ambassador---Eastern-Suffolk-Area_R1006292-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.654099+00:00",
+    "enriched_at": "2026-12-19T12:02:46.414249+00:00",
     "external_id": "/job/Shirley-NY/Full-Time-Branch-Ambassador---Eastern-Suffolk-Area_R1006292-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -301993,7 +302022,7 @@
   },
   "workday:Capital One:/job/Shreveport-LA/Full-Time-Branch-Ambassador---Shreveport-Area_R1000241-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:11.501507+00:00",
+    "enriched_at": "2026-12-19T12:02:49.104592+00:00",
     "external_id": "/job/Shreveport-LA/Full-Time-Branch-Ambassador---Shreveport-Area_R1000241-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -302405,7 +302434,7 @@
   },
   "workday:Capital One:/job/Tyler-TX/Full-Time-Branch-Ambassador---Tyler_R1003064-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.384681+00:00",
+    "enriched_at": "2026-12-19T12:02:48.303511+00:00",
     "external_id": "/job/Tyler-TX/Full-Time-Branch-Ambassador---Tyler_R1003064-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -302509,7 +302538,7 @@
   },
   "workday:Capital One:/job/Walnut-Creek-CA/Caf-Ambassador--Walnut-Creek_R1006474-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.367092+00:00",
+    "enriched_at": "2026-12-19T12:02:46.237379+00:00",
     "external_id": "/job/Walnut-Creek-CA/Caf-Ambassador--Walnut-Creek_R1006474-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302569,7 +302598,7 @@
   },
   "workday:Capital One:/job/Washington-DC/Caf-Ambassador---Washington-DC_R1006595-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.183220+00:00",
+    "enriched_at": "2026-12-19T12:02:46.103324+00:00",
     "external_id": "/job/Washington-DC/Caf-Ambassador---Washington-DC_R1006595-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302589,7 +302618,7 @@
   },
   "workday:Capital One:/job/Washington-DC/Caf-Coach---Georgetown_R999537-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:08.729234+00:00",
+    "enriched_at": "2026-12-19T12:02:47.091449+00:00",
     "external_id": "/job/Washington-DC/Caf-Coach---Georgetown_R999537-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -302610,7 +302639,7 @@
   },
   "workday:Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---Anacostia_R1006959-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.751266+00:00",
+    "enriched_at": "2026-12-19T12:02:45.809236+00:00",
     "external_id": "/job/Washington-DC/Full-Time-Branch-Ambassador---Anacostia_R1006959-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302631,7 +302660,7 @@
   },
   "workday:Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---DC-Area_R1006475": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.414107+00:00",
+    "enriched_at": "2026-12-19T12:02:46.261225+00:00",
     "external_id": "/job/Washington-DC/Full-Time-Branch-Ambassador---DC-Area_R1006475",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302673,7 +302702,7 @@
   },
   "workday:Capital One:/job/Washington-DC/Full-Time-Branch-Ambassador---Spring-Valley_R1006464": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:07.431564+00:00",
+    "enriched_at": "2026-12-19T12:02:46.275355+00:00",
     "external_id": "/job/Washington-DC/Full-Time-Branch-Ambassador---Spring-Valley_R1006464",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302757,7 +302786,7 @@
   },
   "workday:Capital One:/job/Wilmington-DE/Data-Engineer-4_R1001669-2": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.291769+00:00",
+    "enriched_at": "2026-12-19T12:02:48.235634+00:00",
     "external_id": "/job/Wilmington-DE/Data-Engineer-4_R1001669-2",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -302783,7 +302812,7 @@
   },
   "workday:Capital One:/job/Wilmington-DE/Data-Engineer-5_R1001649-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:10.871988+00:00",
+    "enriched_at": "2026-12-19T12:02:48.672195+00:00",
     "external_id": "/job/Wilmington-DE/Data-Engineer-5_R1001649-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -302809,7 +302838,7 @@
   },
   "workday:Capital One:/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-12T09:33:06.980749+00:00",
+    "enriched_at": "2026-12-19T12:02:45.363234+00:00",
     "external_id": "/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -1223459,7 +1223488,7 @@
   },
   "workday:Salesforce:/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780": {
     "company": "Salesforce",
-    "enriched_at": "2026-10-17T10:42:21.951572+00:00",
+    "enriched_at": "2026-12-19T12:01:53.860966+00:00",
     "external_id": "/job/California---San-Francisco/Director--AI-Labs-Scouts_JR364780",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
