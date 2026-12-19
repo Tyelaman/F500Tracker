@@ -1,6 +1,6 @@
 # F500Tracker internships
 
-Last updated: December 18, 2026 at 22:02 UTC
+Last updated: December 19, 2026 at 05:12 UTC
 
 Current internships: 351
 
@@ -225,8 +225,8 @@ Open positions: 3
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 357 | Airbnb | Legal Intern, General Counsel | United States | People & Legal | Not disclosed | recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | 357 | Airbnb | Legal Intern, Privacy | United States | People & Legal | Not disclosed | recruiting · compliance · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
+| 357 | Airbnb | Legal Intern, General Counsel | United States | People & Legal | Not disclosed | recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | 52 | Lowe's | Legal Intern – First-Year Law Student (Graduate-Level) - Summer 2027 | Mooresville, NC (SSC) 1999 | People & Legal | Not disclosed | Excel · sales · compliance · legal · contracts | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Legal-Intern---First-Year-Law-Student--Graduate-Level----Summer-2027_JR-02677534) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
@@ -242,8 +242,8 @@ Open positions: 216
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 376 | Oscar Health | Mergers and Acquisitions Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · compliance · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8414269) |
-| 16 | NVIDIA | Technical Program Management Intern, Nemotron - Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | Python · JavaScript · TypeScript · SQL · electrical engineering | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 16 | NVIDIA | Technical Program Management Intern, Nemotron - Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | Python · JavaScript · TypeScript · SQL · electrical engineering | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578) |
 | 88 | Intel | Facilities Services Undergraduate Intern | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065) |
 | 88 | Intel | Graduate Technical Intern - Foundry Construction Engineering | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1) |
 | 34 | Humana | Humana Technology Internship – Summer 2027 | Louisville, KY | Other | Not disclosed | — | Not specified | [Apply](https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site/job/Louisville-KY/Humana-Technology-Internship---Summer-2027_R-424692-1) |
