@@ -218416,7 +218416,7 @@
   },
   "workday:Boeing:/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2": {
     "company": "Boeing",
-    "enriched_at": "2026-11-13T19:43:41.377607+00:00",
+    "enriched_at": "2026-12-20T12:13:12.093187+00:00",
     "external_id": "/job/USA---Berkeley-MO/Ground-Systems-Integration-Engineer--Experienced-or-Senior-Level-_JR2026523964-2",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -221729,15 +221729,11 @@
   },
   "workday:Boeing:/job/USA---Berkeley-MO/Structural-Analysis-Engineer--Experienced---Senior-_JR2026529244-1": {
     "company": "Boeing",
-    "enriched_at": "2026-11-10T19:46:17.553451+00:00",
+    "enriched_at": "2026-12-20T12:13:12.144710+00:00",
     "external_id": "/job/USA---Berkeley-MO/Structural-Analysis-Engineer--Experienced---Senior-_JR2026529244-1",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "mechanical engineering",
-      "CAD",
-      "compliance"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -221745,7 +221741,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+    "sponsorship_evidence": ""
   },
   "workday:Boeing:/job/USA---Berkeley-MO/Structural-Analysis-Engineer--Experienced-or-Senior-_JR2026521461-1": {
     "company": "Boeing",
@@ -225254,13 +225250,14 @@
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/Associate-or-Mid-Level-Guidance-Nav---Control-Engineer--Navigation-Sys-Inertial-Sensor-_JR2026512041-1": {
     "company": "Boeing",
-    "enriched_at": "2026-11-03T01:00:03.369889+00:00",
+    "enriched_at": "2026-12-20T12:13:12.126846+00:00",
     "external_id": "/job/USA---El-Segundo-CA/Associate-or-Mid-Level-Guidance-Nav---Control-Engineer--Navigation-Sys-Inertial-Sensor-_JR2026512041-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
       "Python",
-      "data science"
+      "data science",
+      "compliance"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -226766,13 +226763,11 @@
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/Global-Trade-Controls-Specialist---Millennium-Space-Systems_JR2026525236-2": {
     "company": "Boeing",
-    "enriched_at": "2026-11-14T18:02:52.731934+00:00",
+    "enriched_at": "2026-12-20T12:13:12.126751+00:00",
     "external_id": "/job/USA---El-Segundo-CA/Global-Trade-Controls-Specialist---Millennium-Space-Systems_JR2026525236-2",
     "h1b_mentioned": false,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "compliance"
-    ],
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -226780,7 +226775,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+    "sponsorship_evidence": ""
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/Government-Systems-Test-Program-Manager_JR2026522398-1": {
     "company": "Boeing",
@@ -227095,7 +227090,7 @@
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/IT-Systems-Engineer---Millennium-Space-Systems_JR2026526283": {
     "company": "Boeing",
-    "enriched_at": "2026-11-05T19:59:31.591992+00:00",
+    "enriched_at": "2026-12-20T12:13:12.107830+00:00",
     "external_id": "/job/USA---El-Segundo-CA/IT-Systems-Engineer---Millennium-Space-Systems_JR2026526283",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -227921,7 +227916,7 @@
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/Material-Planner---Millennium-Space-Systems_JR2026527447-1": {
     "company": "Boeing",
-    "enriched_at": "2026-11-05T06:48:09.060805+00:00",
+    "enriched_at": "2026-12-20T12:13:12.114432+00:00",
     "external_id": "/job/USA---El-Segundo-CA/Material-Planner---Millennium-Space-Systems_JR2026527447-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -231670,7 +231665,7 @@
   },
   "workday:Boeing:/job/USA---El-Segundo-CA/Teamcenter-Administrator---Millennium-Space-Systems_JR2026528413-1": {
     "company": "Boeing",
-    "enriched_at": "2026-11-14T18:02:52.545503+00:00",
+    "enriched_at": "2026-12-20T12:13:12.121016+00:00",
     "external_id": "/job/USA---El-Segundo-CA/Teamcenter-Administrator---Millennium-Space-Systems_JR2026528413-1",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -237391,6 +237386,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
   },
+  "workday:Boeing:/job/USA---Herndon-VA/Senior-Information-Technology-Business-Partner_JR2026532149-1": {
+    "company": "Boeing",
+    "enriched_at": "2026-12-20T12:13:12.102051+00:00",
+    "external_id": "/job/USA---Herndon-VA/Senior-Information-Technology-Business-Partner_JR2026532149-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "accounting",
+      "risk management",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+  },
   "workday:Boeing:/job/USA---Herndon-VA/Senior-Level-Industrial-Security-Specialist_JR2026513261-1": {
     "company": "Boeing",
     "enriched_at": "2026-08-31T05:34:53.358441+00:00",
@@ -238683,6 +238698,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+  },
+  "workday:Boeing:/job/USA---Huntington-Beach-CA/Q-R-Support-C13_JR2026532133": {
+    "company": "Boeing",
+    "enriched_at": "2026-12-20T12:13:12.102008+00:00",
+    "external_id": "/job/USA---Huntington-Beach-CA/Q-R-Support-C13_JR2026532133",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Boeing:/job/USA---Huntington-Beach-CA/Senior-Electrical-Materials---Process-Engineer_JR2026517584-1": {
     "company": "Boeing",
@@ -245094,6 +245125,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
   },
+  "workday:Boeing:/job/USA---North-Charleston-SC/Airworthiness---Regulatory-Engineer--Regulatory-Compliance-_JR2026527574": {
+    "company": "Boeing",
+    "enriched_at": "2026-12-20T12:13:12.132800+00:00",
+    "external_id": "/job/USA---North-Charleston-SC/Airworthiness---Regulatory-Engineer--Regulatory-Compliance-_JR2026527574",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "data science",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+  },
   "workday:Boeing:/job/USA---North-Charleston-SC/Associate-787-Cabin-Systems-Engineer_JR2026527787-1": {
     "company": "Boeing",
     "enriched_at": "2026-10-24T04:37:07.268829+00:00",
@@ -245803,6 +245853,26 @@
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+  },
+  "workday:Boeing:/job/USA---North-Charleston-SC/Lead-Avionics-Engineer_JR2026530395": {
+    "company": "Boeing",
+    "enriched_at": "2026-12-20T12:13:12.139374+00:00",
+    "external_id": "/job/USA---North-Charleston-SC/Lead-Avionics-Engineer_JR2026530395",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "data science",
+      "risk management",
       "compliance"
     ],
     "salary_currency": "",
@@ -255529,6 +255599,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Visa Sponsorship: Employer will not sponsor applicants for employment visa status."
+  },
+  "workday:Boeing:/job/USA---Tukwila-WA/Senior-Industrial-Security-Specialist_JR2026530921-1": {
+    "company": "Boeing",
+    "enriched_at": "2026-12-20T12:13:12.126806+00:00",
+    "external_id": "/job/USA---Tukwila-WA/Senior-Industrial-Security-Specialist_JR2026530921-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Boeing:/job/USA---Tukwila-WA/Senior-Project-Management-Specialist---P-8_JR2026529333-1": {
     "company": "Boeing",
@@ -306129,7 +306215,7 @@
   },
   "workday:Caterpillar:/job/Chicago-Illinois/Sr-Data-Scientist--Used-Insight-and-Analytics_R0000407538": {
     "company": "Caterpillar",
-    "enriched_at": "2026-12-06T07:31:32.843295+00:00",
+    "enriched_at": "2026-12-20T12:14:50.808330+00:00",
     "external_id": "/job/Chicago-Illinois/Sr-Data-Scientist--Used-Insight-and-Analytics_R0000407538",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -308088,7 +308174,7 @@
   },
   "workday:Caterpillar:/job/Decatur-Illinois/Assembly---Test-Specialist---2nd-Shift---Full-Time_R0000365425": {
     "company": "Caterpillar",
-    "enriched_at": "2026-11-03T23:34:28.138816+00:00",
+    "enriched_at": "2026-12-20T12:14:50.878693+00:00",
     "external_id": "/job/Decatur-Illinois/Assembly---Test-Specialist---2nd-Shift---Full-Time_R0000365425",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -308104,7 +308190,7 @@
   },
   "workday:Caterpillar:/job/Decatur-Illinois/Assembly---Test-Specialist---2nd-Shift---Full-Time_R0000396770": {
     "company": "Caterpillar",
-    "enriched_at": "2026-10-19T22:33:24.242178+00:00",
+    "enriched_at": "2026-12-20T12:14:50.860713+00:00",
     "external_id": "/job/Decatur-Illinois/Assembly---Test-Specialist---2nd-Shift---Full-Time_R0000396770",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -308741,6 +308827,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/Decatur-Illinois/Value-Chain-Designer_R0000410458": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.839516+00:00",
+    "external_id": "/job/Decatur-Illinois/Value-Chain-Designer_R0000410458",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "supply chain",
+      "logistics",
+      "procurement",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/Decatur-Illinois/Value-Chain-Engineer_R0000393870": {
     "company": "Caterpillar",
     "enriched_at": "2026-09-16T17:07:18.114781+00:00",
@@ -309093,6 +309201,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/CNC-Machinist--East-Peoria-LL--2nd-Shift_R0000410409": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.853813+00:00",
+    "external_id": "/job/East-Peoria-Illinois/CNC-Machinist--East-Peoria-LL--2nd-Shift_R0000410409",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/East-Peoria-Illinois/CNC-Operator--East-Peoria-LL--3rd-Shift_R0000386793": {
     "company": "Caterpillar",
     "enriched_at": "2026-11-02T16:02:01.077183+00:00",
@@ -309282,6 +309406,27 @@
     "keywords": [
       "supply chain",
       "logistics"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/EHS-Professional-IV_R0000409129-1": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.868785+00:00",
+    "external_id": "/job/East-Peoria-Illinois/EHS-Professional-IV_R0000409129-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain",
+      "procurement",
+      "compliance",
+      "legal"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -309493,6 +309638,28 @@
     "h1b_status": "unknown",
     "keywords": [
       "supply chain"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Logistics-Automation-Engineer_R0000410464": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.832055+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Logistics-Automation-Engineer_R0000410464",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "SQL",
+      "Excel",
+      "supply chain",
+      "logistics",
+      "procurement"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -309774,6 +309941,22 @@
       "logistics",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Manager-Manufacturing-Engineering_R0000410285": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.778871+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Manager-Manufacturing-Engineering_R0000410285",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -310142,6 +310325,28 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Operations-Automation-Specialist_R0000406351": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.794195+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Operations-Automation-Specialist_R0000406351",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "mechanical engineering",
+      "CAD",
+      "supply chain",
+      "logistics",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/East-Peoria-Illinois/Painter---2nd-Shift---Bldg-LL--East-Peoria_R0000391122": {
     "company": "Caterpillar",
     "enriched_at": "2026-08-27T22:27:31.245379+00:00",
@@ -310205,6 +310410,43 @@
     "keywords": [
       "Excel",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Production-Manager_R0000409966": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.765230+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Production-Manager_R0000409966",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Quality-Engineer--V285-_R0000405996": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.824881+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Quality-Engineer--V285-_R0000405996",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "CAD"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -310602,6 +310844,25 @@
       "supply chain",
       "logistics",
       "procurement"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/East-Peoria-Illinois/Supply-Chain-Planning-Engineer_R0000406352": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.778970+00:00",
+    "external_id": "/job/East-Peoria-Illinois/Supply-Chain-Planning-Engineer_R0000406352",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "supply chain",
+      "logistics"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -311932,6 +312193,24 @@
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.802845+00:00",
+    "external_id": "/job/Griffin-Georgia/High-School-Trainee---Technical-Manufacturing_R0000410471",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -314707,6 +314986,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/Irving-Texas/Mid-Level-Physical-Security-Professional_R0000409010": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.886715+00:00",
+    "external_id": "/job/Irving-Texas/Mid-Level-Physical-Security-Professional_R0000409010",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/Irving-Texas/MineStar-Solution-Architect_R0000397350-1": {
     "company": "Caterpillar",
     "enriched_at": "2026-10-22T17:23:23.860838+00:00",
@@ -315792,7 +316087,7 @@
   },
   "workday:Caterpillar:/job/Irving-Texas/Regional-EHS-Professional_R0000404945": {
     "company": "Caterpillar",
-    "enriched_at": "2026-11-13T20:23:52.499344+00:00",
+    "enriched_at": "2026-12-20T12:14:50.846434+00:00",
     "external_id": "/job/Irving-Texas/Regional-EHS-Professional_R0000404945",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -320193,7 +320488,7 @@
   },
   "workday:Caterpillar:/job/Louisiana/Fleet-Manager---Marine_R0000404732": {
     "company": "Caterpillar",
-    "enriched_at": "2026-11-11T06:27:20.203531+00:00",
+    "enriched_at": "2026-12-20T12:14:50.755043+00:00",
     "external_id": "/job/Louisiana/Fleet-Manager---Marine_R0000404732",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -320599,6 +320894,22 @@
     "company": "Caterpillar",
     "enriched_at": "2026-11-05T06:58:25.738948+00:00",
     "external_id": "/job/Mapleton-Illinois/Manager-Production_R0000402923",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/Mapleton-Illinois/Manager-Production_R0000409286": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.772918+00:00",
+    "external_id": "/job/Mapleton-Illinois/Manager-Production_R0000409286",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -323368,6 +323679,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/Mossville-Illinois/Controls-System-Senior-Engineer_R0000410486": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.761241+00:00",
+    "external_id": "/job/Mossville-Illinois/Controls-System-Senior-Engineer_R0000410486",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "electrical engineering"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 169060.0,
+    "salary_min": 146890.0,
+    "salary_period": "year",
+    "salary_text": "$146,890.00 - $169,060.00 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/Mossville-Illinois/Controls-Systems-Engineering-Specialist_R0000392178": {
     "company": "Caterpillar",
     "enriched_at": "2026-09-03T04:43:38.636649+00:00",
@@ -324362,6 +324692,24 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/Mossville-Illinois/Manufacturing-Project-Engineer--Manufacturing-Systems-_R0000410467": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.816505+00:00",
+    "external_id": "/job/Mossville-Illinois/Manufacturing-Project-Engineer--Manufacturing-Systems-_R0000410467",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "mechanical engineering"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Additional Details: No Visa sponsorship is available."
   },
   "workday:Caterpillar:/job/Mossville-Illinois/Materials-Requirement-Planning-Manager_R0000381634": {
     "company": "Caterpillar",
@@ -329948,6 +330296,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/Pontiac-Illinois/Manufacturing-Engineer_R0000409018": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.778928+00:00",
+    "external_id": "/job/Pontiac-Illinois/Manufacturing-Engineer_R0000409018",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/Pontiac-Illinois/Manufacturing-Project-Engineer_R0000378494": {
     "company": "Caterpillar",
     "enriched_at": "2026-09-30T22:27:35.962282+00:00",
@@ -333934,6 +334298,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Caterpillar:/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Shipping---Receiving-Clerk-3rd-Shift_R0000409320": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.761172+00:00",
+    "external_id": "/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Shipping---Receiving-Clerk-3rd-Shift_R0000409320",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Caterpillar:/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Shipping---Receiving-Clerk-III---1st-Shift_R0000394357": {
     "company": "Caterpillar",
     "enriched_at": "2026-09-21T22:10:43.720668+00:00",
@@ -333988,6 +334368,22 @@
     "salary_min": 27.15,
     "salary_period": "hour",
     "salary_text": "$27.15 per hour",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Team-Lead-N2_R0000409139": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.761217+00:00",
+    "external_id": "/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Team-Lead-N2_R0000409139",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -335802,7 +336198,7 @@
   },
   "workday:Caterpillar:/job/West-Fargo-North-Dakota/Manufacturing-Technician-I--2nd-Shift-_R0000398016-1": {
     "company": "Caterpillar",
-    "enriched_at": "2026-10-15T17:14:46.886657+00:00",
+    "enriched_at": "2026-12-20T12:14:50.785813+00:00",
     "external_id": "/job/West-Fargo-North-Dakota/Manufacturing-Technician-I--2nd-Shift-_R0000398016-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -335969,6 +336365,22 @@
     "keywords": [
       "supply chain"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Caterpillar:/job/Woodridge-Illinois/Senior-Electronics-Hardware-Engineer_R0000409790-1": {
+    "company": "Caterpillar",
+    "enriched_at": "2026-12-20T12:14:50.846393+00:00",
+    "external_id": "/job/Woodridge-Illinois/Senior-Electronics-Hardware-Engineer_R0000409790-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -473998,6 +474410,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Jacksonville-FL/Bilingual-Telephonic-Call-Center-Specialist_R-439084-1": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100506+00:00",
+    "external_id": "/job/Jacksonville-FL/Bilingual-Telephonic-Call-Center-Specialist_R-439084-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Jacksonville-FL/Field-Care-Coordinator_R-435801": {
     "company": "Humana",
     "enriched_at": "2026-11-11T06:19:48.801333+00:00",
@@ -475031,6 +475459,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Louisville-KY/Inbound-Contacts-Representative_R-438448": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100579+00:00",
+    "external_id": "/job/Louisville-KY/Inbound-Contacts-Representative_R-438448",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Louisville-KY/Internal-Auditor_R-430068-1": {
     "company": "Humana",
     "enriched_at": "2026-09-11T16:31:53.882517+00:00",
@@ -475342,6 +475786,42 @@
     "salary_min": 142300.0,
     "salary_period": "year",
     "salary_text": "$142,300 - $195,700 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Louisville-KY/Manager--Cybersecurity-Operations-Center_R-440481": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.126146+00:00",
+    "external_id": "/job/Louisville-KY/Manager--Cybersecurity-Operations-Center_R-440481",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 161700.0,
+    "salary_min": 117600.0,
+    "salary_period": "year",
+    "salary_text": "$117,600 - $161,700 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Louisville-KY/Manager--Cybersecurity-Operations-Center_R-440493": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.119389+00:00",
+    "external_id": "/job/Louisville-KY/Manager--Cybersecurity-Operations-Center_R-440493",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 161700.0,
+    "salary_min": 117600.0,
+    "salary_period": "year",
+    "salary_text": "$117,600 - $161,700 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -475972,21 +476452,16 @@
   },
   "workday:Humana:/job/Louisville-KY/Sr-Enterprise-Architect_R-421248": {
     "company": "Humana",
-    "enriched_at": "2026-11-30T08:20:46.764948+00:00",
+    "enriched_at": "2026-12-20T12:14:14.100297+00:00",
     "external_id": "/job/Louisville-KY/Sr-Enterprise-Architect_R-421248",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "compliance"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 161700.0,
-    "salary_min": 117600.0,
-    "salary_period": "year",
-    "salary_text": "$117,600 - $161,700 per year",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -478603,6 +479078,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Illinois/Care-Manager-RN_R-436464": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.114054+00:00",
+    "external_id": "/job/Remote-Illinois/Care-Manager-RN_R-436464",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 97800.0,
+    "salary_min": 71100.0,
+    "salary_period": "year",
+    "salary_text": "$71,100 - $97,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Illinois/Care-Manager-Telephonic-Nurse_R-426690": {
     "company": "Humana",
     "enriched_at": "2026-08-17T19:01:07.835435+00:00",
@@ -479938,6 +480431,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Kentucky/Care-Management-Support-Assistant--Entry-Level-_R-440070": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100539+00:00",
+    "external_id": "/job/Remote-Kentucky/Care-Management-Support-Assistant--Entry-Level-_R-440070",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Kentucky/Care-Management-Support-Assistant_R-433480": {
     "company": "Humana",
     "enriched_at": "2026-10-20T17:06:39.097576+00:00",
@@ -480052,6 +480561,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Kentucky/Director--Stars-HEDIS-Improvement-and-Operations---Care-Coordination_R-437059": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.106477+00:00",
+    "external_id": "/job/Remote-Kentucky/Director--Stars-HEDIS-Improvement-and-Operations---Care-Coordination_R-437059",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 206300.0,
+    "salary_min": 150000.0,
+    "salary_period": "year",
+    "salary_text": "$150,000 - $206,300 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Kentucky/Director--State-Affairs---KY_R-433846": {
     "company": "Humana",
     "enriched_at": "2026-11-03T23:26:54.997646+00:00",
@@ -480103,6 +480631,22 @@
     "salary_min": 115200.0,
     "salary_period": "year",
     "salary_text": "$115,200 - $158,400 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Kentucky/Field-Care-Manager-Nurse_R-440534": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100410+00:00",
+    "external_id": "/job/Remote-Kentucky/Field-Care-Manager-Nurse_R-440534",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -483141,19 +483685,16 @@
   },
   "workday:Humana:/job/Remote-Virginia/Provider-Engagement-Executive_R-432613": {
     "company": "Humana",
-    "enriched_at": "2026-11-05T06:50:04.758277+00:00",
+    "enriched_at": "2026-12-20T12:14:14.100445+00:00",
     "external_id": "/job/Remote-Virginia/Provider-Engagement-Executive_R-432613",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Excel",
-      "compliance"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 118700.0,
-    "salary_min": 86300.0,
-    "salary_period": "year",
-    "salary_text": "$86,300 - $118,700 per year",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -484320,6 +484861,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Work-at-Home---Florida/Field-Care-Coordinator_R-440920": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100478+00:00",
+    "external_id": "/job/Work-at-Home---Florida/Field-Care-Coordinator_R-440920",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Work-at-Home---Florida/Service-Fund-Value-Based-Programs-Lead_R-429731": {
     "company": "Humana",
     "enriched_at": "2026-09-29T22:18:58.228189+00:00",
@@ -484389,6 +484946,25 @@
     "salary_min": 59100.0,
     "salary_period": "year",
     "salary_text": "$59,100 - $79,900 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Work-at-Home---Illinois/Community-Health-Worker_R-440966": {
+    "company": "Humana",
+    "enriched_at": "2026-12-20T12:14:14.100612+00:00",
+    "external_id": "/job/Work-at-Home---Illinois/Community-Health-Worker_R-440966",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 56600.0,
+    "salary_min": 41900.0,
+    "salary_period": "year",
+    "salary_text": "$41,900 - $56,600 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1222524,6 +1223100,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:S&P Global:/job/New-York-NY/Senior-Product-Manager--Product-Performance_333467-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-20T12:13:37.232881+00:00",
+    "external_id": "/job/New-York-NY/Senior-Product-Manager--Product-Performance_333467-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "supply chain",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:S&P Global:/job/New-York-NY/Senior-Program-Manager--Customer-Experience_332866-1": {
     "company": "S&P Global",
     "enriched_at": "2026-11-19T07:24:09.780619+00:00",
@@ -1223165,6 +1223761,29 @@
       "Kubernetes",
       "Terraform",
       "risk management",
+      "supply chain",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:S&P Global:/job/Princeton-NJ/Lead-Techno-Functional-Engineer_332925-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-20T12:13:37.223508+00:00",
+    "external_id": "/job/Princeton-NJ/Lead-Techno-Functional-Engineer_332925-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "accounting",
+      "audit",
+      "tax",
       "supply chain",
       "compliance"
     ],
@@ -1402769,17 +1403388,12 @@
   },
   "workday:Visa:/job/AR---Buenos-Aires-Argentina/Manager--Issuing-Solutions-Sales-Executive_REF090134W": {
     "company": "Visa",
-    "enriched_at": "2026-11-05T19:59:39.449221+00:00",
+    "enriched_at": "2026-12-20T12:13:27.287572+00:00",
     "external_id": "/job/AR---Buenos-Aires-Argentina/Manager--Issuing-Solutions-Sales-Executive_REF090134W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "audit",
-      "sales",
-      "CRM",
-      "compliance",
-      "legal",
-      "contracts"
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1405156,7 +1405770,7 @@
   },
   "workday:Visa:/job/DE---Frankfurt-Germany/Account-Manager_REF087464W": {
     "company": "Visa",
-    "enriched_at": "2026-11-11T14:29:35.211505+00:00",
+    "enriched_at": "2026-12-20T12:13:27.270498+00:00",
     "external_id": "/job/DE---Frankfurt-Germany/Account-Manager_REF087464W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1405318,7 +1405932,7 @@
   },
   "workday:Visa:/job/DE---Frankfurt-Germany/Manager--Account-Executive_REF087287W": {
     "company": "Visa",
-    "enriched_at": "2026-09-10T11:20:23.747102+00:00",
+    "enriched_at": "2026-12-20T12:13:27.287484+00:00",
     "external_id": "/job/DE---Frankfurt-Germany/Manager--Account-Executive_REF087287W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1406340,6 +1406954,22 @@
       "Kubernetes",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.301460+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Lead-Software-Engineer_REF091910W-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1407422,6 +1408052,22 @@
     "keywords": [
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.310011+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1408662,6 +1409308,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.287406+00:00",
+    "external_id": "/job/IN---Bengaluru-India/Sr-SW-Engineer---3---5-years-of-exp-in-Java--Spring-Boot--Microservices--Angular---React--GenAI-_REF091845W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Java",
+      "React"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/IN---Bengaluru-India/Sr-SW-Engineer---Agentic-Developer--Java-Python--3-5-yrs-of-experience-_REF083019W": {
     "company": "Visa",
     "enriched_at": "2026-11-05T19:59:39.486113+00:00",
@@ -1409079,7 +1409744,7 @@
   },
   "workday:Visa:/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1": {
     "company": "Visa",
-    "enriched_at": "2026-10-08T06:04:53.155224+00:00",
+    "enriched_at": "2026-12-20T12:13:27.305510+00:00",
     "external_id": "/job/IN---Bengaluru-India/Sr-Software-Engineer---Full-Stack---ServiceNow--React--Nodejs--Python--ITSM--4-6-years-_REF089018W-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1410151,6 +1410816,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/IN---Mumbai-India/Manager--Issuing-Risk-Solutions-Sales_REF091875W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.309972+00:00",
+    "external_id": "/job/IN---Mumbai-India/Manager--Issuing-Risk-Solutions-Sales_REF091875W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/IN---Mumbai-India/Manager_REF085238W": {
     "company": "Visa",
     "enriched_at": "2026-09-03T11:15:14.177750+00:00",
@@ -1410828,15 +1411511,11 @@
   },
   "workday:Visa:/job/US---Ashburn-VA/Sr-Manager--Cybersecurity-Advisory_REF088839W": {
     "company": "Visa",
-    "enriched_at": "2026-09-30T22:17:44.208552+00:00",
+    "enriched_at": "2026-12-20T12:13:27.287332+00:00",
     "external_id": "/job/US---Ashburn-VA/Sr-Manager--Cybersecurity-Advisory_REF088839W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "risk management",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1410919,17 +1411598,11 @@
   },
   "workday:Visa:/job/US---Ashburn-VA/Staff-Network-Engineer_REF085289W": {
     "company": "Visa",
-    "enriched_at": "2026-10-13T22:46:54.098650+00:00",
+    "enriched_at": "2026-12-20T12:13:27.310109+00:00",
     "external_id": "/job/US---Ashburn-VA/Staff-Network-Engineer_REF085289W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Python",
-      "AWS",
-      "Azure",
-      "GCP",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1412332,7 +1413005,7 @@
   },
   "workday:Visa:/job/US---Austin-TX/Cybersecurity-Engineer_REF087840W": {
     "company": "Visa",
-    "enriched_at": "2026-09-10T04:43:13.318250+00:00",
+    "enriched_at": "2026-12-20T12:13:27.282676+00:00",
     "external_id": "/job/US---Austin-TX/Cybersecurity-Engineer_REF087840W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1412969,14 +1413642,11 @@
   },
   "workday:Visa:/job/US---Austin-TX/Product-Manager--Embedded-Experience-Platform_REF089328W": {
     "company": "Visa",
-    "enriched_at": "2026-10-15T17:03:07.350773+00:00",
+    "enriched_at": "2026-12-20T12:13:27.310041+00:00",
     "external_id": "/job/US---Austin-TX/Product-Manager--Embedded-Experience-Platform_REF089328W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1414016,7 +1414686,7 @@
   },
   "workday:Visa:/job/US---Austin-TX/Sr-Manager--Software-Engineering_REF088807W": {
     "company": "Visa",
-    "enriched_at": "2026-09-29T22:17:18.092463+00:00",
+    "enriched_at": "2026-12-20T12:13:27.249185+00:00",
     "external_id": "/job/US---Austin-TX/Sr-Manager--Software-Engineering_REF088807W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1414983,7 +1415653,7 @@
   },
   "workday:Visa:/job/US---Bellevue-WA/Lead-Software-Engineer_REF084840W": {
     "company": "Visa",
-    "enriched_at": "2026-11-06T06:43:58.215996+00:00",
+    "enriched_at": "2026-12-20T12:13:27.287616+00:00",
     "external_id": "/job/US---Bellevue-WA/Lead-Software-Engineer_REF084840W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1415975,6 +1416645,22 @@
       "CAD",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---Denver-CO/Systems-Administrator--Identity--Microsoft-365---Endpoint_REF091881W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.274533+00:00",
+    "external_id": "/job/US---Denver-CO/Systems-Administrator--Identity--Microsoft-365---Endpoint_REF091881W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1418266,6 +1418952,31 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---Foster-City-CA/Sr-Manager--Operations--Analytics-and-Strategy_REF091862W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.256606+00:00",
+    "external_id": "/job/US---Foster-City-CA/Sr-Manager--Operations--Analytics-and-Strategy_REF091862W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Python",
+      "SQL",
+      "data science",
+      "analytics",
+      "Excel",
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---Foster-City-CA/Sr-Manager--Technology-Finance---Cloud-and-Gen-AI_REF090971W": {
     "company": "Visa",
     "enriched_at": "2026-11-26T08:15:41.790935+00:00",
@@ -1419570,7 +1420281,7 @@
   },
   "workday:Visa:/job/US---Miami-FL/Senior-Director--Regional-Head-LAC--B2B-Acceptance_REF087178W": {
     "company": "Visa",
-    "enriched_at": "2026-11-09T22:23:42.651585+00:00",
+    "enriched_at": "2026-12-20T12:13:27.242612+00:00",
     "external_id": "/job/US---Miami-FL/Senior-Director--Regional-Head-LAC--B2B-Acceptance_REF087178W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1420735,13 +1421446,11 @@
   },
   "workday:Visa:/job/US---San-Francisco-CA/Director--Business-Development--AI-Strategic-Partnerships_REF084922W": {
     "company": "Visa",
-    "enriched_at": "2026-09-28T23:18:44.288369+00:00",
+    "enriched_at": "2026-12-20T12:13:27.287370+00:00",
     "external_id": "/job/US---San-Francisco-CA/Director--Business-Development--AI-Strategic-Partnerships_REF084922W",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1421082,11 +1421791,16 @@
   },
   "workday:Visa:/job/US---San-Francisco-CA/Director--Visa-Destinations---Experiences_REF090149W": {
     "company": "Visa",
-    "enriched_at": "2026-11-23T23:53:07.289506+00:00",
+    "enriched_at": "2026-12-20T12:13:27.295383+00:00",
     "external_id": "/job/US---San-Francisco-CA/Director--Visa-Destinations---Experiences_REF090149W",
     "h1b_mentioned": false,
-    "h1b_status": "unknown",
-    "keywords": [],
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "data science",
+      "analytics",
+      "sales",
+      "CRM"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1421094,7 +1421808,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "No visa sponsorship will be provided for this position ."
   },
   "workday:Visa:/job/US---San-Francisco-CA/Director-of-Product-Management---Open-USD_REF089353W": {
     "company": "Visa",
@@ -1421474,6 +1422188,24 @@
       "analytics",
       "sales",
       "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Manager--Sales-Operations---Global-CMS-Sales---Commercial-Operations_REF091957W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.287512+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Manager--Sales-Operations---Global-CMS-Sales---Commercial-Operations_REF091957W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1422068,6 +1422800,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Visa:/job/US---San-Francisco-CA/Senior-Manager---Platforms-and-Production--Visa-Economic-Empowerment-Institute--VEEI-_REF091920W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.262465+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Senior-Manager---Platforms-and-Production--Visa-Economic-Empowerment-Institute--VEEI-_REF091920W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "sales",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Visa:/job/US---San-Francisco-CA/Senior-Manager---Visa-Direct-Ecosystem-Integrity_REF088242W-1": {
     "company": "Visa",
     "enriched_at": "2026-10-13T22:46:54.083642+00:00",
@@ -1422482,6 +1423235,22 @@
       "compliance",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Sr-Associate-Council_REF091624W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.310155+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Sr-Associate-Council_REF091624W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1423266,6 +1424035,24 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Visa will not sponsor applicants for work visas in connection with this position."
+  },
+  "workday:Visa:/job/US---San-Francisco-CA/Visa-Pay-Sr-Product-Manager_REF091631W": {
+    "company": "Visa",
+    "enriched_at": "2026-12-20T12:13:27.274584+00:00",
+    "external_id": "/job/US---San-Francisco-CA/Visa-Pay-Sr-Product-Manager_REF091631W",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Visa:/job/US---Washington-DC/Director--Account-Executive_REF088630W": {
     "company": "Visa",
