@@ -7,7 +7,7 @@
 
 F500Tracker is an automated pipeline that discovers U.S.-based internships and full-time positions from Fortune 500 career sites, enriches them with salary, skills, categories, and posting-level visa sponsorship signals, and publishes searchable job data.
 
-Last updated: **December 20, 2026 at 17:22 UTC**
+Last updated: **December 20, 2026 at 21:38 UTC**
 
 | Public metric | Count |
 |---|---:|
