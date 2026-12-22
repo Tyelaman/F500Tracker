@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 21, 2026 at 15:18 UTC
+Last updated: December 22, 2026 at 00:36 UTC
 
-Current internships: 350
+Current internships: 352
 
 ## Categories
 
-[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (3)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (3)](#people-legal) · [Other (213)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (3)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (214)](#other)
 
 <a id="software-it"></a>
 
@@ -223,10 +223,11 @@ Open positions: 24
 
 ## People & Legal
 
-Open positions: 3
+Open positions: 4
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 357 | Airbnb | Legal Intern, Policy | United States | People & Legal | Not disclosed | recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) |
 | 357 | Airbnb | Legal Intern, Privacy | United States | People & Legal | Not disclosed | recruiting · compliance · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | 357 | Airbnb | Legal Intern, General Counsel | United States | People & Legal | Not disclosed | recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | 52 | Lowe's | Legal Intern – First-Year Law Student (Graduate-Level) - Summer 2027 | Mooresville, NC (SSC) 1999 | People & Legal | Not disclosed | Excel · sales · compliance · legal · contracts | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Legal-Intern---First-Year-Law-Student--Graduate-Level----Summer-2027_JR-02677534) |
@@ -237,10 +238,11 @@ Open positions: 3
 
 ## Other
 
-Open positions: 213
+Open positions: 214
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 357 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | Other | Not disclosed | Python · SQL · machine learning · data science · analytics | Not specified | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | 376 | Oscar Health | Product Design Intern | New York, New York, United States | Other | Not disclosed | artificial intelligence · recruiting · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
