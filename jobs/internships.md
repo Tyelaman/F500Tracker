@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 23, 2026 at 13:49 UTC
+Last updated: December 23, 2026 at 22:58 UTC
 
-Current internships: 354
+Current internships: 355
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (3)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (216)](#other)
+[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (3)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (216)](#other)
 
 <a id="software-it"></a>
 
@@ -16,8 +16,8 @@ Open positions: 36
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
+| 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | 376 | Oscar Health | Software Engineering Intern | New York, New York, United States | Software & IT | Not disclosed | Python · Java · C++ · JavaScript · React | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
-| 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | 329 | DoorDash | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | Software & IT | Not disclosed | Python · Java · SQL · AWS · Excel | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
 | 33 | Freddie Mac | Software Engineering and Data Intern - Summer 2027 | McLean, VA | Software & IT | Not disclosed | — | Not specified | [Apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
@@ -188,12 +188,13 @@ Open positions: 8
 
 ## Operations & Supply Chain
 
-Open positions: 24
+Open positions: 25
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 329 | DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | Operations & Supply Chain | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
 | 329 | DoorDash | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Operations & Supply Chain | Not disclosed | Java · SQL · machine learning · Excel · audit | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
+| 14 | Cigna Group | Operations Leadership Development Program (OLDP) Summer Intern | Bloomfield, CT | Operations & Supply Chain | $25/hr | Excel · supply chain · logistics | Not specified | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512) |
 | 476 | Marvell Technology | Indirect Procurement Intern, MBA/MS - Summer 2027 | Santa Clara, CA | Operations & Supply Chain | Not disclosed | procurement | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Indirect-Procurement-Intern--MBA-MS---Summer-2027_2603814-1) |
 | 99 | Nike | NIKE, Inc. Supply Chain Planning Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Supply-Chain-Planning-Graduate-Internship_R-92368-1) |
 | 99 | Nike | NIKE, Inc. Product Supply Chain (PSC) Footwear & Apparel Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Supply-Chain--PSC--Footwear---Apparel-Graduate-Internship_R-91695-1) |
@@ -247,9 +248,12 @@ Open positions: 216
 | 357 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | Other | Not disclosed | Python · SQL · machine learning · data science · analytics | Not specified | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
-| 114 | Salesforce | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | Other | $57/hr | artificial intelligence · sales · CRM · recruiting · legal | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
-| 192 | Adobe | 2027 MBA Intern - Customer Strategy Associate | New York | Other | $37–$50/hr | sales · recruiting · compliance · legal | Not specified | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922) |
+| 396 | Analog Devices | AI and Agentic Engineering Intern (PhD) | US, MA, Boston | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
+| 396 | Analog Devices | AI and Agentic Engineering Intern (PhD) | US, CA, San Jose, Rio Robles | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
+| 396 | Analog Devices | Analog Design Engineer Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |
+| 396 | Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
+| 396 | Analog Devices | Systems Integration Engineering Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
 | 16 | NVIDIA | Construction Project Management Intern, Data Center – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Construction-Project-Management-Intern--Data-Center---Summer-2027_JR2031509) |
 | 476 | Marvell Technology | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 476 | Marvell Technology | Technical Talent Development Intern, BS/BA - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526-1) |
@@ -257,9 +261,6 @@ Open positions: 216
 | 88 | Intel | Facilities Services Undergraduate Intern | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065) |
 | 88 | Intel | Graduate Technical Intern - Foundry Construction Engineering | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1) |
 | 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | — | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
-| 396 | Analog Devices | Garage Business Discovery Intern - Robotics Solution Development | US, MA, Boston | Other | Not disclosed | artificial intelligence · Excel | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887) |
-| 396 | Analog Devices | Design Evaluation Engineering Intern | US, MA, Wilmington | Other | Not disclosed | Python · C# | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483) |
-| 396 | Analog Devices | Process Development Engineering Intern | US, MA, Chelmsford, Alpha | Other | Not disclosed | mechanical engineering · electrical engineering · CAD · SolidWorks | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925) |
 | 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |
 | 99 | Nike | NIKE, Inc. Global Sustainability Graduate Internship | Beaverton, Oregon | Other | Not disclosed | analytics · supply chain · procurement · compliance | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Global-Sustainability-Graduate-Internship_R-92069) |
 | 99 | Nike | NIKE Inc. Nike Computational Materials Innovation, Apparel, Innovation, Graduate Internship | Beaverton, Oregon | Other | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE-Inc-Nike-Computational-Materials-Innovation--Apparel--Innovation--Graduate-Internship_R-97647) |
