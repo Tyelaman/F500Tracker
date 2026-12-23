@@ -1,6 +1,6 @@
 # F500Tracker internships
 
-Last updated: December 22, 2026 at 23:08 UTC
+Last updated: December 23, 2026 at 06:01 UTC
 
 Current internships: 356
 
@@ -249,8 +249,8 @@ Open positions: 217
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 114 | Salesforce | Summer 2027 Intern - Slack Research, Undergrad | California - San Francisco | Other | $57/hr | artificial intelligence · sales · CRM · recruiting · legal | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2) |
-| 192 | Adobe | 2027 MBA Intern - Customer Strategy Associate | New York | Other | $37–$50/hr | sales · recruiting · compliance · legal | Not specified | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 192 | Adobe | 2027 MBA Intern - Customer Strategy Associate | New York | Other | $37–$50/hr | sales · recruiting · compliance · legal | Not specified | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922) |
 | 16 | NVIDIA | Construction Project Management Intern, Data Center – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Construction-Project-Management-Intern--Data-Center---Summer-2027_JR2031509) |
 | 476 | Marvell Technology | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
 | 476 | Marvell Technology | Technical Talent Development Intern, BS/BA - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526-1) |
