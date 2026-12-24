@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 24, 2026 at 13:53 UTC
+Last updated: December 24, 2026 at 22:55 UTC
 
-Current internships: 356
+Current internships: 358
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (3)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (217)](#other)
+[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (220)](#other)
 
 <a id="software-it"></a>
 
@@ -76,12 +76,11 @@ Open positions: 6
 
 ## Product & Design
 
-Open positions: 3
+Open positions: 2
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 376 | Oscar Health | Technical Product Manager Intern | New York, New York, United States | Product & Design | Not disclosed | SQL · artificial intelligence · recruiting · legal | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484122) |
-| 23 | General Motors | 2027 Intern - Product Management, Vehicle Autonomy (MS or MBA) | Sunnyvale, California, United States of America | Product & Design | $9.4k–$11.1k/mo | machine learning · artificial intelligence · data science | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449) |
 | 125 | Micron Technology | Intern – CMBU Product Management | San Jose, CA | Product & Design | Not disclosed | Python · artificial intelligence · analytics · Excel · electrical engineering | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941) |
 
 [Back to categories](#categories) · [Back to README](../README.md)
@@ -239,7 +238,7 @@ Open positions: 4
 
 ## Other
 
-Open positions: 217
+Open positions: 220
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -249,6 +248,9 @@ Open positions: 217
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 23 | General Motors | 2027 Summer Intern – Manufacturing Metallurgist | Toledo, Ohio, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481) |
+| 23 | General Motors | 2027 Summer Intern – Manufacturing Weld Engineer | Lake Orion, Michigan, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474) |
+| 23 | General Motors | 2027 Summer Intern – Manufacturing Tool and Die | Kansas City, Kansas, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470) |
 | 160 | Applied Materials | Internship Program Manager - B4 | Santa Clara,CA | Other | Not disclosed | analytics · risk management · sales · human resources · recruiting | Not specified | [Apply](https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Internship-Program-Manager---B4_R2631565) |
 | 19 | Centene | Corporate Functions Summer 2027 Intern (Undergraduate) | Remote-MO | Other | Not disclosed | procurement · human resources · compliance · legal | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Corporate-Functions-Summer-2027-Intern--Undergraduate-_1660521) |
 | 396 | Analog Devices | AI and Agentic Engineering Intern (PhD) | US, MA, Boston | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
