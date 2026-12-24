@@ -140007,6 +140007,22 @@
     "source_updated_at": "2026-12-23T19:36:01-05:00",
     "sponsorship_evidence": "&nbsp; This role is not eligible for visa sponsorship."
   },
+  "greenhouse:Carvana:8512820": {
+    "company": "Carvana",
+    "enriched_at": "2026-12-24T13:53:37.823081+00:00",
+    "external_id": "8512820",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [],
+    "salary_currency": "USD",
+    "salary_max": 17.0,
+    "salary_min": 16.0,
+    "salary_period": "hour",
+    "salary_text": "$16-$17 hourly",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-24T06:57:14-05:00",
+    "sponsorship_evidence": "</em></strong><em> This role is not eligible for visa sponsorship."
+  },
   "greenhouse:Coupang:3887444": {
     "company": "Coupang",
     "enriched_at": "2026-12-22T13:58:30.157530+00:00",
@@ -170888,6 +170904,32 @@
     "salary_text": "",
     "source": "greenhouse",
     "source_updated_at": "2026-12-22T08:38:55-05:00",
+    "sponsorship_evidence": ""
+  },
+  "greenhouse:DoorDash:8509031": {
+    "company": "DoorDash",
+    "enriched_at": "2026-12-24T13:50:50.503051+00:00",
+    "external_id": "8509031",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "SQL",
+      "data science",
+      "analytics",
+      "Excel",
+      "audit",
+      "logistics",
+      "recruiting",
+      "compliance",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "greenhouse",
+    "source_updated_at": "2026-12-24T06:54:00-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8509384": {
@@ -271084,7 +271126,7 @@
   },
   "workday:Capital One:/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1": {
     "company": "Capital One",
-    "enriched_at": "2026-11-09T22:21:02.336706+00:00",
+    "enriched_at": "2026-12-24T13:51:26.494835+00:00",
     "external_id": "/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -276350,7 +276392,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-17T13:00:59.074398+00:00",
+    "enriched_at": "2026-12-24T13:51:26.503414+00:00",
     "external_id": "/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -478913,6 +478955,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Boynton-Beach-FL/Medicare-Field-Sales-CarePlus-Palm-Beach_R-441371": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.410442+00:00",
+    "external_id": "/job/Boynton-Beach-FL/Medicare-Field-Sales-CarePlus-Palm-Beach_R-441371",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales",
+      "CRM",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 123800.0,
+    "salary_min": 31800.0,
+    "salary_period": "year",
+    "salary_text": "$31,800 - $123,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Bradenton-FL/Medicare-Field-Sales---Manatee_R-439117-1": {
     "company": "Humana",
     "enriched_at": "2026-12-04T07:56:50.918237+00:00",
@@ -480287,6 +480349,24 @@
     "salary_min": 80000.0,
     "salary_period": "year",
     "salary_text": "$80,000 - $125,000 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Janesville-WI/RN-Care-Manager_R-440236": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.356381+00:00",
+    "external_id": "/job/Janesville-WI/RN-Care-Manager_R-440236",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 97800.0,
+    "salary_min": 71100.0,
+    "salary_period": "year",
+    "salary_text": "$71,100 - $97,800 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -481679,6 +481759,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Louisville-KY/Principal-Enterprise-Architect_R-438178": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.397389+00:00",
+    "external_id": "/job/Louisville-KY/Principal-Enterprise-Architect_R-438178",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 215400.0,
+    "salary_min": 156600.0,
+    "salary_period": "year",
+    "salary_text": "$156,600 - $215,400 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Louisville-KY/Release-Train-Engineer_R-433778": {
     "company": "Humana",
     "enriched_at": "2026-10-19T22:25:25.181585+00:00",
@@ -482806,6 +482904,26 @@
     "salary_min": 77200.0,
     "salary_period": "year",
     "salary_text": "$77,200 - $106,200 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Miramar-FL/Medicare-Field-Sales-CarePlus-Broward_R-441378": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.423072+00:00",
+    "external_id": "/job/Miramar-FL/Medicare-Field-Sales-CarePlus-Broward_R-441378",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales",
+      "CRM",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 123800.0,
+    "salary_min": 31800.0,
+    "salary_period": "year",
+    "salary_text": "$31,800 - $123,800 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -484978,6 +485096,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Illinois/Field-Care-Manager--Behavioral-Health_R-436002": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.368886+00:00",
+    "external_id": "/job/Remote-Illinois/Field-Care-Manager--Behavioral-Health_R-436002",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 97500.0,
+    "salary_min": 71500.0,
+    "salary_period": "year",
+    "salary_text": "$71,500 - $97,500 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Illinois/Field-Care-Manager-Nurse_R-423662": {
     "company": "Humana",
     "enriched_at": "2026-08-14T22:55:21.805512+00:00",
@@ -486552,6 +486688,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Kentucky/Process-Improvement-Lead_R-441303": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.356241+00:00",
+    "external_id": "/job/Remote-Kentucky/Process-Improvement-Lead_R-441303",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Kentucky/Program-Integrity-Researcher_R-429126-1": {
     "company": "Humana",
     "enriched_at": "2026-09-19T04:40:21.923918+00:00",
@@ -487462,6 +487614,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Louisiana/Field-Care-Manager--Behavioral-Health_R-440425-1": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.380779+00:00",
+    "external_id": "/job/Remote-Louisiana/Field-Care-Manager--Behavioral-Health_R-440425-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 88600.0,
+    "salary_min": 65000.0,
+    "salary_period": "year",
+    "salary_text": "$65,000 - $88,600 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Louisiana/Licensed-Behavioral-Health-UM--RN--SW--Counseling--Psychology-_R-431805": {
     "company": "Humana",
     "enriched_at": "2026-10-22T17:14:39.243509+00:00",
@@ -488173,6 +488344,24 @@
     "salary_min": 71100.0,
     "salary_period": "year",
     "salary_text": "$71,100 - $97,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Michigan/Quality-Improvement-Professional_R-439797": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.389894+00:00",
+    "external_id": "/job/Remote-Michigan/Quality-Improvement-Professional_R-439797",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 72600.0,
+    "salary_min": 53700.0,
+    "salary_period": "year",
+    "salary_text": "$53,700 - $72,600 per year",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -489086,6 +489275,24 @@
     "company": "Humana",
     "enriched_at": "2026-11-03T23:26:54.929008+00:00",
     "external_id": "/job/Remote-South-Carolina/Nurse-Behavioral-Health-Field-Care-Manager_R-435141",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 97800.0,
+    "salary_min": 71100.0,
+    "salary_period": "year",
+    "salary_text": "$71,100 - $97,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-South-Carolina/Nurse-Behavioral-Health-Field-Care-Manager_R-439889-1": {
+    "company": "Humana",
+    "enriched_at": "2026-12-24T13:52:33.435862+00:00",
+    "external_id": "/job/Remote-South-Carolina/Nurse-Behavioral-Health-Field-Care-Manager_R-439889-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -659769,17 +659976,11 @@
   },
   "workday:Mastercard:/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1": {
     "company": "Mastercard",
-    "enriched_at": "2026-12-04T07:55:40.273899+00:00",
+    "enriched_at": "2026-12-24T13:51:35.043990+00:00",
     "external_id": "/job/OFallon-Missouri/Lead-Software-Engineer--Architect-_R-293394-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Java",
-      "AWS",
-      "Azure",
-      "GCP",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -661896,20 +662097,11 @@
   },
   "workday:Mastercard:/job/OFallon-Missouri/Senior-Software-Engineer_R-289666": {
     "company": "Mastercard",
-    "enriched_at": "2026-12-10T22:39:35.855332+00:00",
+    "enriched_at": "2026-12-24T13:51:35.043854+00:00",
     "external_id": "/job/OFallon-Missouri/Senior-Software-Engineer_R-289666",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Java",
-      "C#",
-      "TypeScript",
-      "React",
-      "AWS",
-      "Kubernetes",
-      "Terraform",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -664124,6 +664316,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Mastercard:/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-24T13:51:35.043692+00:00",
+    "external_id": "/job/Purchase-New-York/Manager--Account-Management---Digital-Partnerships---Fintech_R-296476",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Mastercard:/job/Purchase-New-York/Manager--Account-Management_R-280722": {
     "company": "Mastercard",
     "enriched_at": "2026-09-02T16:36:24.473285+00:00",
@@ -665238,6 +665446,22 @@
       "SQL",
       "PostgreSQL"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Mastercard:/job/Remote---New-York/Director--Account-Management---Digital-Partnerships---Fintech_R-296475": {
+    "company": "Mastercard",
+    "enriched_at": "2026-12-24T13:51:35.043906+00:00",
+    "external_id": "/job/Remote---New-York/Director--Account-Management---Digital-Partnerships---Fintech_R-296475",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
