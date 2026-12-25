@@ -1,24 +1,25 @@
 # F500Tracker internships
 
-Last updated: December 24, 2026 at 22:55 UTC
+Last updated: December 25, 2026 at 06:02 UTC
 
-Current internships: 358
+Current internships: 359
 
 ## Categories
 
-[Software & IT (36)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (220)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (220)](#other)
 
 <a id="software-it"></a>
 
 ## Software & IT
 
-Open positions: 36
+Open positions: 37
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 329 | DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA | Software & IT | Not disclosed | Python · Java · SQL · AWS · machine learning | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | 376 | Oscar Health | Software Engineering Intern | New York, New York, United States | Software & IT | Not disclosed | Python · Java · C++ · JavaScript · React | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8407472) |
 | 329 | DoorDash | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | Software & IT | Not disclosed | Python · Java · SQL · AWS · Excel | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
+| 26 | Fannie Mae | Enterprise - Cybersecurity Program - Intern | Reston, VA | Software & IT | Not disclosed | Python · Java · Go · SQL · AWS | No sponsorship for this position | [Apply](https://fanniemae.wd1.myworkdayjobs.com/en-US/FannieMaeCareers/job/Reston-VA/Enterprise---Cybersecurity-Program---Intern_JR2812-1) |
 | 33 | Freddie Mac | Software Engineering and Data Intern - Summer 2027 | McLean, VA | Software & IT | Not disclosed | — | Not specified | [Apply](https://freddiemac.wd5.myworkdayjobs.com/en-US/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) |
 | 99 | Nike | NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship | Beaverton, Oregon | Software & IT | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Innovation-Underfoot-Systems-Engineer-Graduate-Internship_R-94431) |
 | 112 | Northrop Grumman | SkillBridge Internship Program is seeking our exceptional enlisted-military talent to join us as a Systems Engineer - 2 | United States-Alabama-Huntsville | Software & IT | Not disclosed | — | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427) |
