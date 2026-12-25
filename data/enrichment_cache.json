@@ -185083,13 +185083,11 @@
   },
   "workday:3M:/job/DE-Kempten/Industriemechaniker-als-CNC-Schleifer--m-w---_R01174891-1": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.946958+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466909+00:00",
     "external_id": "/job/DE-Kempten/Industriemechaniker-als-CNC-Schleifer--m-w---_R01174891-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -185217,6 +185215,24 @@
       "sales",
       "CRM",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:3M:/job/ID-Dki-Jakarta-Selatan/Sales-Specialist_R01175013": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.452229+00:00",
+    "external_id": "/job/ID-Dki-Jakarta-Selatan/Sales-Specialist_R01175013",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -185401,13 +185417,12 @@
   },
   "workday:3M:/job/IN-BANGALORE/Business-Supply-Chain--BSC--GCC-Function-Lead_R01174277": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.937671+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466722+00:00",
     "external_id": "/job/IN-BANGALORE/Business-Supply-Chain--BSC--GCC-Function-Lead_R01174277",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
-      "supply chain",
-      "compliance"
+      "supply chain"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -185510,16 +185525,11 @@
   },
   "workday:3M:/job/IN-BANGALORE/ESC-Project-Leader_R01165482-1": {
     "company": "3M",
-    "enriched_at": "2026-09-29T22:28:15.699122+00:00",
+    "enriched_at": "2026-12-25T13:47:53.451055+00:00",
     "external_id": "/job/IN-BANGALORE/ESC-Project-Leader_R01165482-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "supply chain",
-      "logistics",
-      "procurement",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -185531,7 +185541,7 @@
   },
   "workday:3M:/job/IN-BANGALORE/ESC-Project-Leader_R01172630": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.962796+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467095+00:00",
     "external_id": "/job/IN-BANGALORE/ESC-Project-Leader_R01172630",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -185695,7 +185705,7 @@
   },
   "workday:3M:/job/IN-BANGALORE/GCC-Quality-Leader_R01171764-1": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.962958+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467201+00:00",
     "external_id": "/job/IN-BANGALORE/GCC-Quality-Leader_R01171764-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -185770,7 +185780,7 @@
   },
   "workday:3M:/job/IN-BANGALORE/Global-Network---Telecom-Services---Software-Engineer_R01172563": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963559+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467582+00:00",
     "external_id": "/job/IN-BANGALORE/Global-Network---Telecom-Services---Software-Engineer_R01172563",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -185815,6 +185825,22 @@
       "audit",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:3M:/job/IN-BANGALORE/HR-Technology-Workday-Analyst---Compensation---Benefits_R01174940-1": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451911+00:00",
+    "external_id": "/job/IN-BANGALORE/HR-Technology-Workday-Analyst---Compensation---Benefits_R01174940-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -185879,7 +185905,7 @@
   },
   "workday:3M:/job/IN-BANGALORE/Lead-Software-Developer--AI---Full-Stack-Developer-_R01173721": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963475+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467476+00:00",
     "external_id": "/job/IN-BANGALORE/Lead-Software-Developer--AI---Full-Stack-Developer-_R01173721",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -186040,7 +186066,7 @@
   },
   "workday:3M:/job/IN-BANGALORE/Quality-Statistician_R01172468-1": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.962909+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467153+00:00",
     "external_id": "/job/IN-BANGALORE/Quality-Statistician_R01172468-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -186689,6 +186715,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:3M:/job/IN-Bangalore-Kar/Area-Sales-Manager---Automotive-Aftermarket---Procare_R01175272": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451243+00:00",
+    "external_id": "/job/IN-Bangalore-Kar/Area-Sales-Manager---Automotive-Aftermarket---Procare_R01175272",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:3M:/job/IN-Bangalore-Kar/Area-Sales-Manager_R01169614": {
     "company": "3M",
     "enriched_at": "2026-09-04T04:44:07.427918+00:00",
@@ -186731,7 +186775,7 @@
   },
   "workday:3M:/job/IN-Bangalore-Kar/Indirect-Tax-Analyst_R01174798-1": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.962725+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467043+00:00",
     "external_id": "/job/IN-Bangalore-Kar/Indirect-Tax-Analyst_R01174798-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -186783,6 +186827,40 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
   },
+  "workday:3M:/job/IN-Bangalore-Kar/Sales-Specialist_R01175405-1": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451471+00:00",
+    "external_id": "/job/IN-Bangalore-Kar/Sales-Specialist_R01175405-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:3M:/job/IN-Bangalore-Kar/Senior-Area-Sales-Manager---3M-Car-Care--Automotive-Aftermarket-Division_R01173995-1": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451338+00:00",
+    "external_id": "/job/IN-Bangalore-Kar/Senior-Area-Sales-Manager---3M-Car-Care--Automotive-Aftermarket-Division_R01173995-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:3M:/job/IN-Bangalore-Kar/Specialist---Product-Development---Electronics_R01170300": {
     "company": "3M",
     "enriched_at": "2026-09-28T14:09:13.097474+00:00",
@@ -186823,7 +186901,7 @@
   },
   "workday:3M:/job/IN-Delhi-New-Delhi/Area-Sales-Manager---North-EGI_R01173943": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963006+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467249+00:00",
     "external_id": "/job/IN-Delhi-New-Delhi/Area-Sales-Manager---North-EGI_R01173943",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -186841,14 +186919,11 @@
   },
   "workday:3M:/job/IN-Delhi-New-Delhi/Clinical-Specialist_R01174981": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.921434+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466425+00:00",
     "external_id": "/job/IN-Delhi-New-Delhi/Clinical-Specialist_R01174981",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -186867,6 +186942,24 @@
     "keywords": [
       "sales",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:3M:/job/IN-Maharashtra-Mumbai/Area-Sales-Manager---Electrical-Market-Division_R01159213": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451748+00:00",
+    "external_id": "/job/IN-Maharashtra-Mumbai/Area-Sales-Manager---Electrical-Market-Division_R01159213",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -187071,7 +187164,7 @@
   },
   "workday:3M:/job/MX-Ensenada-Baja-Ca/Supervisor-de-Produccin--Ensenada_R01174152": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963187+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467360+00:00",
     "external_id": "/job/MX-Ensenada-Baja-Ca/Supervisor-de-Produccin--Ensenada_R01174152",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -187087,13 +187180,11 @@
   },
   "workday:3M:/job/PA-Panam-Oeste-Arraijan/Maintenance-Technician_R01172606": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.929378+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466598+00:00",
     "external_id": "/job/PA-Panam-Oeste-Arraijan/Maintenance-Technician_R01172606",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -187122,6 +187213,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "e: Maybe authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
+  },
+  "workday:3M:/job/Remote---California/Industrial-Adhesives-and-Tapes-Specialist---Los-Angeles-area--California-_R01175468": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451633+00:00",
+    "external_id": "/job/Remote---California/Industrial-Adhesives-and-Tapes-Specialist---Los-Angeles-area--California-_R01175468",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:3M:/job/Remote---California/Sales-Specialist--Collison-Repair--3M-Automotive-Aftermarket-Division--Los-Angeles--CA-_R01169362-1": {
     "company": "3M",
@@ -187243,6 +187350,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "e: Maybe Authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
+  },
+  "workday:3M:/job/Remote---Minnesota/Regional-Focal-Point---Reliability--Engineering---Maintenance-USAC--US-Midwest--North-Canada_R01174144": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.452002+00:00",
+    "external_id": "/job/Remote---Minnesota/Regional-Focal-Point---Reliability--Engineering---Maintenance-USAC--US-Midwest--North-Canada_R01174144",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:3M:/job/Remote---Minnesota/Sales-Representative---Abrasive-Specialist--Southern-MN--Northern-IA--SD_R01169509": {
     "company": "3M",
@@ -187368,6 +187491,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ": May be authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
   },
+  "workday:3M:/job/US-Alabama-Decatur/Site-Procurement-Analyst-_R01174050": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.452176+00:00",
+    "external_id": "/job/US-Alabama-Decatur/Site-Procurement-Analyst-_R01174050",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "procurement"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:3M:/job/US-Arizona-Phoenix/Packaging-Sales-Rep---Phoenix--Arizona_R01171150": {
     "company": "3M",
     "enriched_at": "2026-10-07T06:15:00.336606+00:00",
@@ -187450,6 +187591,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ": May be authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
   },
+  "workday:3M:/job/US-Illinois-Cordova/Chemical-Manufacturing-Engineer---Cordova--IL-_R01175299": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451832+00:00",
+    "external_id": "/job/US-Illinois-Cordova/Chemical-Manufacturing-Engineer---Cordova--IL-_R01175299",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:3M:/job/US-Indiana-Indianapolis/NVH-Test-Engineer-_R01171455": {
     "company": "3M",
     "enriched_at": "2026-10-20T05:03:14.612884+00:00",
@@ -187511,7 +187668,7 @@
   },
   "workday:3M:/job/US-Minnesota-Cottage-Grove/Manufacturing-Engineer_R01172937": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963068+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467309+00:00",
     "external_id": "/job/US-Minnesota-Cottage-Grove/Manufacturing-Engineer_R01172937",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -187814,7 +187971,7 @@
   },
   "workday:3M:/job/US-Minnesota-Maplewood/Director--Strategy---Business-Development_R01170955": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.907189+00:00",
+    "enriched_at": "2026-12-25T13:47:53.452276+00:00",
     "external_id": "/job/US-Minnesota-Maplewood/Director--Strategy---Business-Development_R01170955",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -187831,6 +187988,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ": May be authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
+  },
+  "workday:3M:/job/US-Minnesota-Maplewood/Global-Connected-Worker-Product-Manager-_R01175430": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451162+00:00",
+    "external_id": "/job/US-Minnesota-Maplewood/Global-Connected-Worker-Product-Manager-_R01175430",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:3M:/job/US-Minnesota-Maplewood/Global-Procurement-Specialist---Converting-Services_R01169351": {
     "company": "3M",
@@ -188063,6 +188236,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ": Is not authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
   },
+  "workday:3M:/job/US-Minnesota-Maplewood/Senior-Data-Engineer---Enterprise-Data-Products_R01174043": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.451521+00:00",
+    "external_id": "/job/US-Minnesota-Maplewood/Senior-Data-Engineer---Enterprise-Data-Products_R01174043",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:3M:/job/US-Minnesota-Maplewood/Senior-Product-Development-Engineer_R01173498": {
     "company": "3M",
     "enriched_at": "2026-11-30T08:22:04.803181+00:00",
@@ -188174,7 +188363,7 @@
   },
   "workday:3M:/job/US-Minnesota-Maplewood/USAC-SPM-Technical-Engineer---Tapes--Films--Abrasives_R01174712": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.946873+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466822+00:00",
     "external_id": "/job/US-Minnesota-Maplewood/USAC-SPM-Technical-Engineer---Tapes--Films--Abrasives_R01174712",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -188343,14 +188532,11 @@
   },
   "workday:3M:/job/US-South-Dakota-Aberdeen/Senior-Manufacturing-Engineer_R01174587": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.952652+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466984+00:00",
     "external_id": "/job/US-South-Dakota-Aberdeen/Senior-Manufacturing-Engineer_R01174587",
-    "h1b_mentioned": true,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "recruiting",
-      "compliance"
-    ],
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -188358,7 +188544,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ": May be authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
+    "sponsorship_evidence": ""
   },
   "workday:3M:/job/US-Texas-Angleton/Plant-Manager--Angleton--TX-_R01173772": {
     "company": "3M",
@@ -188397,7 +188583,7 @@
   },
   "workday:3M:/job/US-Texas-Austin/Asset-Strategy-Reliability-Engineer_R01174347": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.929307+00:00",
+    "enriched_at": "2026-12-25T13:47:53.466491+00:00",
     "external_id": "/job/US-Texas-Austin/Asset-Strategy-Reliability-Engineer_R01174347",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -188413,7 +188599,7 @@
   },
   "workday:3M:/job/US-Texas-Austin/Controls-Systems-Engineer_R01173934": {
     "company": "3M",
-    "enriched_at": "2026-12-08T02:01:28.963384+00:00",
+    "enriched_at": "2026-12-25T13:47:53.467423+00:00",
     "external_id": "/job/US-Texas-Austin/Controls-Systems-Engineer_R01173934",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -188488,6 +188674,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ": May be authorized Must be legally authorized to work in country of employment without sponsorship for employment visa status (e."
+  },
+  "workday:3M:/job/US-Texas-Austin/Reliability-Project-Engineer_R01174345-1": {
+    "company": "3M",
+    "enriched_at": "2026-12-25T13:47:53.452120+00:00",
+    "external_id": "/job/US-Texas-Austin/Reliability-Project-Engineer_R01174345-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:3M:/job/US-Wisconsin-Cumberland/Process-Engineer_R01168901": {
     "company": "3M",
@@ -485299,6 +485501,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Humana:/job/Remote-Florida/LTSS-Utilization-Management-Nurse_R-435778": {
+    "company": "Humana",
+    "enriched_at": "2026-12-25T13:46:15.079081+00:00",
+    "external_id": "/job/Remote-Florida/LTSS-Utilization-Management-Nurse_R-435778",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 97800.0,
+    "salary_min": 71100.0,
+    "salary_period": "year",
+    "salary_text": "$71,100 - $97,800 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Humana:/job/Remote-Florida/Manager--Care-Coaching_R-428292": {
     "company": "Humana",
     "enriched_at": "2026-09-02T16:38:34.070390+00:00",
@@ -486710,8 +486931,46 @@
   },
   "workday:Humana:/job/Remote-Indiana/Field-Service-Coordinator_R-435861": {
     "company": "Humana",
-    "enriched_at": "2026-11-11T06:19:48.813842+00:00",
+    "enriched_at": "2026-12-25T13:46:15.103860+00:00",
     "external_id": "/job/Remote-Indiana/Field-Service-Coordinator_R-435861",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 72600.0,
+    "salary_min": 53700.0,
+    "salary_period": "year",
+    "salary_text": "$53,700 - $72,600 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Indiana/Field-Service-Coordinator_R-438695": {
+    "company": "Humana",
+    "enriched_at": "2026-12-25T13:46:15.089060+00:00",
+    "external_id": "/job/Remote-Indiana/Field-Service-Coordinator_R-438695",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "compliance"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 72600.0,
+    "salary_min": 53700.0,
+    "salary_period": "year",
+    "salary_text": "$53,700 - $72,600 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Indiana/Field-Service-Coordinator_R-438703": {
+    "company": "Humana",
+    "enriched_at": "2026-12-25T13:46:15.116858+00:00",
+    "external_id": "/job/Remote-Indiana/Field-Service-Coordinator_R-438703",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
@@ -490595,6 +490854,22 @@
     "salary_min": 43000.0,
     "salary_period": "year",
     "salary_text": "$43,000 - $56,200 per year",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Humana:/job/Remote-Wisconsin/Case-Manager--Racine-Kenosha_R-441231": {
+    "company": "Humana",
+    "enriched_at": "2026-12-25T13:46:15.088988+00:00",
+    "external_id": "/job/Remote-Wisconsin/Case-Manager--Racine-Kenosha_R-441231",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -649185,6 +649460,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marathon Petroleum:/job/Kenova-West-Virginia/Terminals-Tankerman_00025861": {
+    "company": "Marathon Petroleum",
+    "enriched_at": "2026-12-25T13:46:06.556059+00:00",
+    "external_id": "/job/Kenova-West-Virginia/Terminals-Tankerman_00025861",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marathon Petroleum:/job/Killdeer-North-Dakota/Field-Operator_00024667": {
     "company": "Marathon Petroleum",
     "enriched_at": "2026-10-15T17:05:19.856774+00:00",
@@ -650239,15 +650530,11 @@
   },
   "workday:Marathon Petroleum:/job/Robinson-Illinois/Process-Controls-Engineer-III-Senior-Process-Controls-Engineer_00025116": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-11T14:31:19.366799+00:00",
+    "enriched_at": "2026-12-25T13:46:06.555777+00:00",
     "external_id": "/job/Robinson-Illinois/Process-Controls-Engineer-III-Senior-Process-Controls-Engineer_00025116",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Java",
-      "Excel",
-      "human resources"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -650296,14 +650583,11 @@
   },
   "workday:Marathon Petroleum:/job/Robinson-Illinois/Process-Design-Engineer-III-Senior-Process-Design-Engineer_00025113": {
     "company": "Marathon Petroleum",
-    "enriched_at": "2026-11-12T00:45:54.823641+00:00",
+    "enriched_at": "2026-12-25T13:46:06.555950+00:00",
     "external_id": "/job/Robinson-Illinois/Process-Design-Engineer-III-Senior-Process-Design-Engineer_00025113",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "Excel",
-      "human resources"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -957615,6 +957899,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/DE---Lewes/Regional-Client-Experience-Associate_R242912-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.272285+00:00",
+    "external_id": "/job/DE---Lewes/Regional-Client-Experience-Associate_R242912-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/DE---Middletown/Regional-Client-Experience-Associate_R242942-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.425400+00:00",
@@ -957779,6 +958082,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/FL---West-Palm-Beach-33417/Branch-Manager_R239694-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248753+00:00",
+    "external_id": "/job/FL---West-Palm-Beach-33417/Branch-Manager_R239694-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/FL---Winter-Springs-32708/Branch-Manager_R244496-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-19T21:19:15.461203+00:00",
@@ -957878,6 +958197,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/IL---Collinsville/Sales-Leader---Mid-Illinois_R244842-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.210003+00:00",
+    "external_id": "/job/IL---Collinsville/Sales-Leader---Mid-Illinois_R244842-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/IL---Itasca/Lockbox-Processor_R243500-2": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-23T22:58:15.883816+00:00",
@@ -957912,6 +958250,38 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/IL---Loves-Park/Personal-Banker_R244879-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248365+00:00",
+    "external_id": "/job/IL---Loves-Park/Personal-Banker_R244879-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/IL---Mt-Prospect/Personal-Banker_R244882-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248829+00:00",
+    "external_id": "/job/IL---Mt-Prospect/Personal-Banker_R244882-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/IL---Skokie-60076/Personal-Banker_R244874-1": {
     "company": "PNC Financial Services Group",
@@ -958057,6 +958427,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/MD---Denton/M01207---Branch-Banker_R244840-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.249076+00:00",
+    "external_id": "/job/MD---Denton/M01207---Branch-Banker_R244840-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/MD---Elkridge/Branch-Manager_R231330-2": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-09-18T21:07:36.370354+00:00",
@@ -958188,6 +958578,22 @@
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-13T21:33:45.414947+00:00",
     "external_id": "/job/NC---Charlotte-28210/Virtual-Premier-Banker---PNC-Wealth-Management_R234347-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/NC---Murfreesboro/Lead-Teller_R243704-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.173781+00:00",
+    "external_id": "/job/NC---Murfreesboro/Lead-Teller_R243704-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -958429,6 +958835,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/OH---Cleveland-44114/Sales-Assistant---PNC-Wealth-Management_R245047-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.155930+00:00",
+    "external_id": "/job/OH---Cleveland-44114/Sales-Assistant---PNC-Wealth-Management_R245047-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/OH---Cleveland-44135/D-I-Analyst-Sr_R235552-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-10-07T23:18:31.298453+00:00",
@@ -958471,6 +958897,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/OH---Columbus-43228/Senior-Personal-Banker_R244329-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248987+00:00",
+    "external_id": "/job/OH---Columbus-43228/Senior-Personal-Banker_R244329-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/OH---Columbus-43228/Teller_R242496-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.173727+00:00",
+    "external_id": "/job/OH---Columbus-43228/Teller_R242496-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/OH---Heath/Personal-Banker_R243909-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-23T22:58:15.808785+00:00",
@@ -958511,6 +958969,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
+  "workday:PNC Financial Services Group:/job/OH---Pepper-Pike/Sales-Assistant---PNC-Wealth-Management_R234995-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.191816+00:00",
+    "external_id": "/job/OH---Pepper-Pike/Sales-Assistant---PNC-Wealth-Management_R234995-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:PNC Financial Services Group:/job/OH---Tallmadge/Regional-Client-Experience-Associate_R243952-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-23T22:58:15.837783+00:00",
@@ -958549,6 +959025,22 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
+  "workday:PNC Financial Services Group:/job/OH---Wooster/Regional-Client-Experience-Associate_R242790-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248545+00:00",
+    "external_id": "/job/OH---Wooster/Regional-Client-Experience-Associate_R242790-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:PNC Financial Services Group:/job/PA---Bryn-Mawr/Teller_R244723-1": {
     "company": "PNC Financial Services Group",
@@ -959072,6 +959564,42 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/TX---Houston-77079/Teller_R244794-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248686+00:00",
+    "external_id": "/job/TX---Houston-77079/Teller_R244794-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/TX---Kingwood/Personal-Banker_R244828-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.173827+00:00",
+    "external_id": "/job/TX---Kingwood/Personal-Banker_R244828-1",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/TX---Lubbock-79423/Personal-Banker_R244931-1": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-23T22:58:15.884056+00:00",
@@ -959087,6 +959615,42 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/TX---Mesquite-75150/Regional-Client-Experience-Associate_R243138-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248422+00:00",
+    "external_id": "/job/TX---Mesquite-75150/Regional-Client-Experience-Associate_R243138-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/TX---Plano-75074/Personal-Banker_R242510-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.191890+00:00",
+    "external_id": "/job/TX---Plano-75074/Personal-Banker_R242510-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
   },
   "workday:PNC Financial Services Group:/job/TX---San-Antonio-78223/Personal-Banker_R242335-2": {
     "company": "PNC Financial Services Group",
@@ -959255,6 +959819,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:PNC Financial Services Group:/job/VA---McLean/Teller---McLean_R244926-2": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.229990+00:00",
+    "external_id": "/job/VA---McLean/Teller---McLean_R244926-2",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "risk management",
+      "sales",
+      "recruiting"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "PNC will not provide sponsorship for employment visas or participate in STEM OPT for this position."
+  },
   "workday:PNC Financial Services Group:/job/VA---Norfolk-23510/Wealth-Advisor---PNC-Wealth-Management_R231939": {
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-11-15T19:03:46.733284+00:00",
@@ -959279,6 +959863,22 @@
     "company": "PNC Financial Services Group",
     "enriched_at": "2026-12-23T22:58:15.884019+00:00",
     "external_id": "/job/WI---Lake-Geneva/Branch-Banker--MLO-_R244877-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:PNC Financial Services Group:/job/WI---Lake-Geneva/Branch-Manager_R244875-1": {
+    "company": "PNC Financial Services Group",
+    "enriched_at": "2026-12-25T13:47:34.248910+00:00",
+    "external_id": "/job/WI---Lake-Geneva/Branch-Manager_R244875-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -965252,6 +965852,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/150-North-Riverside-Chicago-IL/PGIM-Real-Estate-Director--Agency-Lending-Capital-Market-_R-125662-2": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080643+00:00",
+    "external_id": "/job/150-North-Riverside-Chicago-IL/PGIM-Real-Estate-Director--Agency-Lending-Capital-Market-_R-125662-2",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/2801-Townsgate-Road-Thousand-Oaks-CA/Senior-Customer-Service-Associate_R-125058-1": {
     "company": "Prudential Financial",
     "enriched_at": "2026-09-25T05:07:36.357104+00:00",
@@ -965558,7 +966174,7 @@
   },
   "workday:Prudential Financial:/job/Fort-Washington-PA-USA/Executive-Assistant--Group-Insurance-Claims---Service--Hybrid-_R-125436-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-28T20:02:28.734709+00:00",
+    "enriched_at": "2026-12-25T13:47:02.080944+00:00",
     "external_id": "/job/Fort-Washington-PA-USA/Executive-Assistant--Group-Insurance-Claims---Service--Hybrid-_R-125436-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -965635,15 +966251,11 @@
   },
   "workday:Prudential Financial:/job/Indianapolis-IN-USA/Associate-Managing-Director_R-125581-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-12-15T13:57:52.988999+00:00",
+    "enriched_at": "2026-12-25T13:47:02.081084+00:00",
     "external_id": "/job/Indianapolis-IN-USA/Associate-Managing-Director_R-125581-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "recruiting",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -966068,6 +966680,22 @@
     "company": "Prudential Financial",
     "enriched_at": "2026-11-28T20:02:28.734846+00:00",
     "external_id": "/job/Newark-NJ-USA/Associate-Manager--Enterprise-Expense-Optimization_R-125136-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Associate-Manager--Financial-Reporting_R-125530": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080529+00:00",
+    "external_id": "/job/Newark-NJ-USA/Associate-Manager--Financial-Reporting_R-125530",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -966732,6 +967360,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Lead--Attack-Surface-Management---Vulnerability-Response-and-Automation_R-125684-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080410+00:00",
+    "external_id": "/job/Newark-NJ-USA/Lead--Attack-Surface-Management---Vulnerability-Response-and-Automation_R-125684-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Lead--Business-Intelligence--Information-Security-Governance_R-124778-1": {
     "company": "Prudential Financial",
     "enriched_at": "2026-08-14T23:10:18.959023+00:00",
@@ -966786,6 +967430,22 @@
       "Azure",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Lead--Cyber-Exercise_R-125618-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.081032+00:00",
+    "external_id": "/job/Newark-NJ-USA/Lead--Cyber-Exercise_R-125618-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -966855,16 +967515,11 @@
   },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Lead--Information-Security---Endpoint--Mobile--Cloud_R-125374-1": {
     "company": "Prudential Financial",
-    "enriched_at": "2026-11-24T09:54:52.094064+00:00",
+    "enriched_at": "2026-12-25T13:47:02.080118+00:00",
     "external_id": "/job/Newark-NJ-USA/Lead--Information-Security---Endpoint--Mobile--Cloud_R-125374-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "AWS",
-      "Azure",
-      "risk management",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -967414,6 +968069,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Manager--Financial-Reporting_R-125572-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080239+00:00",
+    "external_id": "/job/Newark-NJ-USA/Manager--Financial-Reporting_R-125572-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Manager--Growth-and-Segment-Marketing_R-124810-1": {
     "company": "Prudential Financial",
     "enriched_at": "2026-11-06T06:54:12.343482+00:00",
@@ -967447,6 +968118,22 @@
       "tax",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Manager--Participant-Care-Operations_R-125647-1": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.079971+00:00",
+    "external_id": "/job/Newark-NJ-USA/Manager--Participant-Care-Operations_R-125647-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -967687,6 +968374,22 @@
     "company": "Prudential Financial",
     "enriched_at": "2026-12-04T07:57:28.856233+00:00",
     "external_id": "/job/Newark-NJ-USA/PGIM---Investment-Analyst--Portfolio-Analysis-Group_R-125264",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080306+00:00",
+    "external_id": "/job/Newark-NJ-USA/PGIM---Investment-Analyst-Program--Portfolio-Analysis-Group_R-125688-2",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -968498,6 +969201,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Senior-Analyst--Client-Operations---PGIM-Public-and-Private-Credit--Hybrid--Newark--NJ-_R-125636": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080734+00:00",
+    "external_id": "/job/Newark-NJ-USA/Senior-Analyst--Client-Operations---PGIM-Public-and-Private-Credit--Hybrid--Newark--NJ-_R-125636",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Prudential Financial:/job/Newark-NJ-USA/Senior-Analyst--Derivatives-Trade-Operations---PGIM-Investment-Operations---Hybrid--Newark--NJ-_R-125317-3": {
     "company": "Prudential Financial",
     "enriched_at": "2026-12-19T21:18:35.120213+00:00",
@@ -968825,6 +969544,22 @@
     "company": "Prudential Financial",
     "enriched_at": "2026-12-19T21:18:35.168878+00:00",
     "external_id": "/job/Newark-NJ-USA/Senior-Strategy-Analyst---PGIM-Strategy--Hybrid--Newark-NJ-_R-125285-3",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Prudential Financial:/job/Newark-NJ-USA/Specialist--Attack-Surface-Management---Vulnerability-Management_R-125619": {
+    "company": "Prudential Financial",
+    "enriched_at": "2026-12-25T13:47:02.080851+00:00",
+    "external_id": "/job/Newark-NJ-USA/Specialist--Attack-Surface-Management---Vulnerability-Management_R-125619",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -1226824,6 +1227559,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:S&P Global:/job/Dallas-TX/Compliance-Services-Sr-Analyst_333629-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-25T13:45:36.899851+00:00",
+    "external_id": "/job/Dallas-TX/Compliance-Services-Sr-Analyst_333629-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "supply chain",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:S&P Global:/job/Dallas-TX/Loan-Platforms-Product-Manager_330591-2": {
     "company": "S&P Global",
     "enriched_at": "2026-08-26T20:05:07.885991+00:00",
@@ -1228773,6 +1229529,26 @@
     "keywords": [
       "supply chain",
       "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:S&P Global:/job/New-York-NY/Associate-Director--Commercial-Growth_332884": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-25T13:45:36.915290+00:00",
+    "external_id": "/job/New-York-NY/Associate-Director--Commercial-Growth_332884",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
+      "supply chain",
       "compliance"
     ],
     "salary_currency": "",
@@ -1230979,6 +1231755,26 @@
     "keywords": [
       "analytics",
       "risk management",
+      "supply chain",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:S&P Global:/job/New-York-NY/Senior-Analyst--Commercial-Growth_332881-1": {
+    "company": "S&P Global",
+    "enriched_at": "2026-12-25T13:45:36.934844+00:00",
+    "external_id": "/job/New-York-NY/Senior-Analyst--Commercial-Growth_332881-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "analytics",
       "supply chain",
       "compliance"
     ],
