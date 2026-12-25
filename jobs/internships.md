@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 25, 2026 at 13:48 UTC
+Last updated: December 25, 2026 at 22:55 UTC
 
-Current internships: 359
+Current internships: 354
 
 ## Categories
 
-[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (25)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (220)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (217)](#other)
 
 <a id="software-it"></a>
 
@@ -169,11 +169,10 @@ Open positions: 7
 
 ## Sales & Marketing
 
-Open positions: 8
+Open positions: 7
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 476 | Marvell Technology | Product Marketing Intern, MBA - Summer 2027 | Santa Clara, CA | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Product-Marketing-Intern--MBA---Summer-2027_2603894-1) |
 | 99 | Nike | NIKE, Inc. Marketing Vanguard Program (MVP) Graduate Internship | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Marketing-Vanguard-Program--MVP--Graduate-Internship_R-91139) |
 | 125 | Micron Technology | Intern - Sales Strategy and Operations | San Jose, CA | Sales & Marketing | Not disclosed | analytics · Excel · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Sales-Strategy-and-Operations-Summer-Intern_JR116055) |
 | 125 | Micron Technology | Intern - Sales Development | Boise, ID - Main Site | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · CRM | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SDR_JR112775) |
@@ -188,14 +187,13 @@ Open positions: 8
 
 ## Operations & Supply Chain
 
-Open positions: 25
+Open positions: 24
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 329 | DoorDash | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | Operations & Supply Chain | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
 | 329 | DoorDash | Operations Research Intern (PhD), Summer 2027 | Sunnyvale, CA | Operations & Supply Chain | Not disclosed | Java · SQL · machine learning · Excel · audit | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) |
 | 14 | Cigna Group | Operations Leadership Development Program (OLDP) Summer Intern | Bloomfield, CT | Operations & Supply Chain | $25/hr | Excel · supply chain · logistics | Not specified | [Apply](https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512) |
-| 476 | Marvell Technology | Indirect Procurement Intern, MBA/MS - Summer 2027 | Santa Clara, CA | Operations & Supply Chain | Not disclosed | procurement | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Indirect-Procurement-Intern--MBA-MS---Summer-2027_2603814-1) |
 | 99 | Nike | NIKE, Inc. Supply Chain Planning Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Supply-Chain-Planning-Graduate-Internship_R-92368-1) |
 | 99 | Nike | NIKE, Inc. Product Supply Chain (PSC) Footwear & Apparel Graduate Internship | Beaverton, Oregon | Operations & Supply Chain | Not disclosed | supply chain | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Supply-Chain--PSC--Footwear---Apparel-Graduate-Internship_R-91695-1) |
 | 125 | Micron Technology | Intern - Revenue Operations | Boise, ID - Main Site | Operations & Supply Chain | Not disclosed | data science · analytics · Excel · supply chain · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383) |
@@ -239,7 +237,7 @@ Open positions: 4
 
 ## Other
 
-Open positions: 220
+Open positions: 217
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -260,9 +258,6 @@ Open positions: 220
 | 396 | Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
 | 396 | Analog Devices | Systems Integration Engineering Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
 | 16 | NVIDIA | Construction Project Management Intern, Data Center – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Construction-Project-Management-Intern--Data-Center---Summer-2027_JR2031509) |
-| 476 | Marvell Technology | Digital IC Design Intern, BS - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1) |
-| 476 | Marvell Technology | Technical Talent Development Intern, BS/BA - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Technical-Talent-Development-Intern--BS-BA---Summer-2027_2605526-1) |
-| 476 | Marvell Technology | Corporate Philanthropy Intern, Bachelor's - Summer 2027 | Santa Clara, CA | Other | Not disclosed | — | Not specified | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Corporate-Philanthropy-Intern--Bachelor-s---Summer-2027_2605558-1) |
 | 88 | Intel | Facilities Services Undergraduate Intern | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065) |
 | 88 | Intel | Graduate Technical Intern - Foundry Construction Engineering | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1) |
 | 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |

@@ -272941,7 +272941,7 @@
   },
   "workday:Capital One:/job/Chicago-IL/Network-Engineer-4_R1007411-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.180250+00:00",
+    "enriched_at": "2026-12-25T22:53:27.398851+00:00",
     "external_id": "/job/Chicago-IL/Network-Engineer-4_R1007411-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273505,7 +273505,7 @@
   },
   "workday:Capital One:/job/Cincinnati-OH/Area-Sales-Manager---Cincinnati--OH-_R1007361-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.238979+00:00",
+    "enriched_at": "2026-12-25T22:53:27.366356+00:00",
     "external_id": "/job/Cincinnati-OH/Area-Sales-Manager---Cincinnati--OH-_R1007361-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -273916,7 +273916,7 @@
   },
   "workday:Capital One:/job/Dundalk-MD/Full-Time-Branch-Ambassador---Dundalk_R1003670-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.214093+00:00",
+    "enriched_at": "2026-12-25T22:53:27.409512+00:00",
     "external_id": "/job/Dundalk-MD/Full-Time-Branch-Ambassador---Dundalk_R1003670-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -276240,7 +276240,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Director--Project-Management_R1007639-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.228285+00:00",
+    "enriched_at": "2026-12-25T22:53:27.423106+00:00",
     "external_id": "/job/McLean-VA/Director--Project-Management_R1007639-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -284763,7 +284763,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Principal-Associate--Recruiter--Tech_R1007434-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.249936+00:00",
+    "enriched_at": "2026-12-25T22:53:27.433326+00:00",
     "external_id": "/job/McLean-VA/Principal-Associate--Recruiter--Tech_R1007434-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -286728,7 +286728,7 @@
   },
   "workday:Capital One:/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.167247+00:00",
+    "enriched_at": "2026-12-25T22:53:27.386349+00:00",
     "external_id": "/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -291803,7 +291803,7 @@
   },
   "workday:Capital One:/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1": {
     "company": "Capital One",
-    "enriched_at": "2026-12-18T21:59:04.157057+00:00",
+    "enriched_at": "2026-12-25T22:53:27.377018+00:00",
     "external_id": "/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -373204,11 +373204,13 @@
   },
   "workday:Cigna Group:/job/St-Louis-MO/Executive-Assistant--Human-Resources---Hybrid_26013933": {
     "company": "Cigna Group",
-    "enriched_at": "2026-12-18T22:00:05.544152+00:00",
+    "enriched_at": "2026-12-25T22:53:59.281306+00:00",
     "external_id": "/job/St-Louis-MO/Executive-Assistant--Human-Resources---Hybrid_26013933",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
+      "Excel",
+      "logistics",
       "human resources"
     ],
     "salary_currency": "",
@@ -653069,6 +653071,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Burlington-VT/Senior-Principal-Interconnect-Architect--Custom-Cloud-Solutions_2605886": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384314+00:00",
+    "external_id": "/job/Burlington-VT/Senior-Principal-Interconnect-Architect--Custom-Cloud-Solutions_2605886",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Burlington-VT/Senior-Staff--SRAM-Circuit-Design_2605368": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384620+00:00",
+    "external_id": "/job/Burlington-VT/Senior-Staff--SRAM-Circuit-Design_2605368",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Burlington-VT/Test-Solutions-Engineering-Intern--BS---Summer-2027_2603835": {
     "company": "Marvell Technology",
     "enriched_at": "2026-10-10T21:57:39.570614+00:00",
@@ -653303,6 +653337,22 @@
       "Python",
       "machine learning"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Irvine-CA/Analog-Verification--Sr-Staff_2605794": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384805+00:00",
+    "external_id": "/job/Irvine-CA/Analog-Verification--Sr-Staff_2605794",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -654120,6 +654170,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Analog-Verification--Sr-Staff_2605795": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384717+00:00",
+    "external_id": "/job/Santa-Clara-CA/Analog-Verification--Sr-Staff_2605795",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Application-Engineer---Early-Career_2503703": {
     "company": "Marvell Technology",
     "enriched_at": "2026-08-28T22:33:12.125766+00:00",
@@ -654919,6 +654985,54 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605701": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384061+00:00",
+    "external_id": "/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605701",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605885-1": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.383853+00:00",
+    "external_id": "/job/Santa-Clara-CA/Hardware---Silicon-Validation-Principal-Engineer_2605885-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware---Silicon-Validation-Senior-Principal-Engineer_2605700": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.383991+00:00",
+    "external_id": "/job/Santa-Clara-CA/Hardware---Silicon-Validation-Senior-Principal-Engineer_2605700",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Hardware-Applications-Engineer_2604899": {
     "company": "Marvell Technology",
     "enriched_at": "2026-10-13T00:54:01.674560+00:00",
@@ -655329,6 +655443,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer---Power-System-and-PCB-Design_2605786": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384121+00:00",
+    "external_id": "/job/Santa-Clara-CA/Principal-Engineer---Power-System-and-PCB-Design_2605786",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Engineer---Software-Firmware---CXL-PCIe_2503776": {
     "company": "Marvell Technology",
     "enriched_at": "2026-09-11T21:11:23.621356+00:00",
@@ -655592,6 +655722,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Substrate-Engineer_2605847-1": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384269+00:00",
+    "external_id": "/job/Santa-Clara-CA/Principal-Substrate-Engineer_2605847-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-System-Validation-Engineer_2604972": {
     "company": "Marvell Technology",
     "enriched_at": "2026-11-11T06:29:53.831634+00:00",
@@ -655818,6 +655964,22 @@
       "electrical engineering",
       "procurement"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Principal-Validation-Engineer_2605641": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384548+00:00",
+    "external_id": "/job/Santa-Clara-CA/Principal-Validation-Engineer_2605641",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -656716,6 +656878,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer---High-Speed-Board-Level-Design-and-Signal-Integrity-Implementation_2605822": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384384+00:00",
+    "external_id": "/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer---High-Speed-Board-Level-Design-and-Signal-Integrity-Implementation_2605822",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer--Hardware---Silicon-Validation-for-SerDes-and-Retimers-_2605823": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384182+00:00",
+    "external_id": "/job/Santa-Clara-CA/Senior-Staff-Validation-Engineer--Hardware---Silicon-Validation-for-SerDes-and-Retimers-_2605823",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Marvell Technology:/job/Santa-Clara-CA/Senior-Validation-Engineer_2603655": {
     "company": "Marvell Technology",
     "enriched_at": "2026-10-07T06:15:42.781073+00:00",
@@ -656959,6 +657153,22 @@
       "procurement",
       "contracts"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Marvell Technology:/job/Santa-Clara-CA/Sr-Staff-Planner---Optics_2605352": {
+    "company": "Marvell Technology",
+    "enriched_at": "2026-12-25T22:55:57.384481+00:00",
+    "external_id": "/job/Santa-Clara-CA/Sr-Staff-Planner---Optics_2605352",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1412960,11 +1413170,14 @@
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Claims-Auto-Adjuster--Mid-Level----Non-Injury_R0123013": {
     "company": "USAA",
-    "enriched_at": "2026-12-06T20:32:49.633858+00:00",
+    "enriched_at": "2026-12-25T22:55:06.112878+00:00",
     "external_id": "/job/CVAVA-Crossways-I--II/Claims-Auto-Adjuster--Mid-Level----Non-Injury_R0123013",
-    "h1b_mentioned": false,
-    "h1b_status": "unknown",
-    "keywords": [],
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1412972,7 +1413185,29 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+  },
+  "workday:USAA:/job/CVAVA-Crossways-I--II/Claims-Litigation-Manager--Auto--New-York-_R0122819": {
+    "company": "USAA",
+    "enriched_at": "2026-12-25T22:55:06.057147+00:00",
+    "external_id": "/job/CVAVA-Crossways-I--II/Claims-Litigation-Manager--Auto--New-York-_R0122819",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "artificial intelligence",
+      "Excel",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Inside-Physical-Damage-Specialist_R0121169-1": {
     "company": "USAA",
@@ -1412992,6 +1413227,26 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+  },
+  "workday:USAA:/job/CVAVA-Crossways-I--II/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123248": {
+    "company": "USAA",
+    "enriched_at": "2026-12-25T22:55:06.089197+00:00",
+    "external_id": "/job/CVAVA-Crossways-I--II/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123248",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Insurance-Sales---Service-Representative-------------------------------------------------------------------------------------Licensed-and-Entry-Level-Opportunities-Available---Up-to--2-000-Signing-Bonus-for-Qualified-Licensed-Candidates_R0122103": {
     "company": "USAA",
@@ -1413144,6 +1413399,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:USAA:/job/CVAVA-Crossways-I--II/Manager--Insurance-Sales-and-Service_R0121340": {
+    "company": "USAA",
+    "enriched_at": "2026-12-25T22:55:06.079031+00:00",
+    "external_id": "/job/CVAVA-Crossways-I--II/Manager--Insurance-Sales-and-Service_R0121340",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Manager--Litigation-Operations---Bodily-Injury_R0121432": {
     "company": "USAA",
     "enriched_at": "2026-11-12T15:30:21.221304+00:00",
@@ -1413209,7 +1413485,7 @@
   },
   "workday:USAA:/job/CVAVA-Crossways-I--II/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0123004": {
     "company": "USAA",
-    "enriched_at": "2026-12-06T20:32:49.634006+00:00",
+    "enriched_at": "2026-12-25T22:55:06.121446+00:00",
     "external_id": "/job/CVAVA-Crossways-I--II/Senior-Auto-Adjuster---Complex-Non-Injury-Claims_R0123004",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
@@ -1413615,14 +1413891,11 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Associate-Auto-Adjuster---Claims_R0121828": {
     "company": "USAA",
-    "enriched_at": "2026-12-06T20:32:49.665942+00:00",
+    "enriched_at": "2026-12-25T22:55:06.133299+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Associate-Auto-Adjuster---Claims_R0121828",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "compliance",
-      "contracts"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1413671,14 +1413944,11 @@
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Claims-Auto-Adjuster---Non-Injury_R0119482": {
     "company": "USAA",
-    "enriched_at": "2026-12-06T20:32:49.677695+00:00",
+    "enriched_at": "2026-12-25T22:55:06.133351+00:00",
     "external_id": "/job/Colorado-Springs-Campus/Claims-Auto-Adjuster---Non-Injury_R0119482",
-    "h1b_mentioned": true,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "compliance",
-      "contracts"
-    ],
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1413686,7 +1413956,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+    "sponsorship_evidence": ""
   },
   "workday:USAA:/job/Colorado-Springs-Campus/Director--Insurance-Sales-and-Service---Distribution-and-Service_R0120095": {
     "company": "USAA",
@@ -1413773,6 +1414043,26 @@
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:USAA:/job/Colorado-Springs-Campus/Job-Posting-Title-Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123330-1": {
+    "company": "USAA",
+    "enriched_at": "2026-12-25T22:55:06.066454+00:00",
+    "external_id": "/job/Colorado-Springs-Campus/Job-Posting-Title-Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123330-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "artificial intelligence",
       "sales",
       "compliance"
     ],
@@ -1414070,6 +1414360,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
   },
+  "workday:USAA:/job/New-York-Metro-NJ-Home/Property-Claims-Adjuster-Specialist---Field_R0123306-1": {
+    "company": "USAA",
+    "enriched_at": "2026-12-25T22:55:06.046473+00:00",
+    "external_id": "/job/New-York-Metro-NJ-Home/Property-Claims-Adjuster-Specialist---Field_R0123306-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "artificial intelligence",
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+  },
   "workday:USAA:/job/New-York-Metro-NY-Home/Property-Adjuster-Specialist---Field-Claims_R0120474": {
     "company": "USAA",
     "enriched_at": "2026-11-11T06:27:54.945864+00:00",
@@ -1414228,15 +1414539,11 @@
   },
   "workday:USAA:/job/Washington-Metro-DC-Home/Property-Adjuster-Specialist---Field-CAT-Claims_R0122777": {
     "company": "USAA",
-    "enriched_at": "2026-12-01T02:01:53.617816+00:00",
+    "enriched_at": "2026-12-25T22:55:06.133223+00:00",
     "external_id": "/job/Washington-Metro-DC-Home/Property-Adjuster-Specialist---Field-CAT-Claims_R0122777",
-    "h1b_mentioned": true,
-    "h1b_status": "does_not_support_h1b",
-    "keywords": [
-      "compliance",
-      "legal",
-      "contracts"
-    ],
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1414244,7 +1414551,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": "USAA does not provide visa sponsorship for this role."
+    "sponsorship_evidence": ""
   },
   "workday:USAA:/job/Washington-Metro-VA-Home/Physical-Damage-Specialist--Field--Arlington--VA-_R0119655": {
     "company": "USAA",
@@ -1414287,11 +1414594,12 @@
   },
   "workday:USAA:/job/Washington-Metro-VA-Home/Property-Claims-Adjuster-Specialist---Field_R0121290": {
     "company": "USAA",
-    "enriched_at": "2026-11-24T22:28:10.864990+00:00",
+    "enriched_at": "2026-12-25T22:55:06.101789+00:00",
     "external_id": "/job/Washington-Metro-VA-Home/Property-Claims-Adjuster-Specialist---Field_R0121290",
     "h1b_mentioned": true,
     "h1b_status": "does_not_support_h1b",
     "keywords": [
+      "artificial intelligence",
       "compliance",
       "legal",
       "contracts"
