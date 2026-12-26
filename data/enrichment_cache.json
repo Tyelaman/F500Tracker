@@ -190130,6 +190130,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
   },
+  "workday:Allstate:/job/MI---Detroit/Property-Adjuster---Field-Estimating---Detroit--MI_R38132": {
+    "company": "Allstate",
+    "enriched_at": "2026-12-26T21:50:13.684279+00:00",
+    "external_id": "/job/MI---Detroit/Property-Adjuster---Field-Estimating---Detroit--MI_R38132",
+    "h1b_mentioned": false,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "compliance",
+      "legal",
+      "contracts"
+    ],
+    "salary_currency": "USD",
+    "salary_max": 115000.0,
+    "salary_min": 65000.0,
+    "salary_period": "year",
+    "salary_text": "$65,000-$115,000 annually",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
   "workday:Allstate:/job/MI---Detroit/Trainee-Property-Adjuster---Field-Estimating---Detroit--MI_R34935": {
     "company": "Allstate",
     "enriched_at": "2026-09-09T16:50:18.595929+00:00",
@@ -1249786,6 +1249806,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Sysco:/job/Buckhead-South-Florida/Non-CDL-Local-Delivery-Truck-Driver_R272460": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-26T21:50:10.990476+00:00",
+    "external_id": "/job/Buckhead-South-Florida/Non-CDL-Local-Delivery-Truck-Driver_R272460",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Buckhead-South-Florida/Operations-Worker_R273585": {
     "company": "Sysco",
     "enriched_at": "2026-10-28T22:47:16.145806+00:00",
@@ -1258437,6 +1258473,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": "Candidates must be authorized to work in the United States without requiring current or future sponsorship."
   },
+  "workday:Sysco:/job/Sygma-Southern-California/Director--Transportation---SYGMA---US_R264394": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-26T21:50:10.990548+00:00",
+    "external_id": "/job/Sygma-Southern-California/Director--Transportation---SYGMA---US_R264394",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Sysco:/job/Sygma-Southern-California/Director--Warehouse---SYGMA---US_R256549-1": {
     "company": "Sysco",
     "enriched_at": "2026-10-14T21:51:45.617775+00:00",
@@ -1263057,7 +1263109,7 @@
   },
   "workday:Sysco:/job/Sysco-Eastern-Wisconsin/Diesel-Fleet-Mechanic-Technician-III---SIGN-ON-BONUS---UPTO--7-500_R264695": {
     "company": "Sysco",
-    "enriched_at": "2026-12-09T11:20:12.093505+00:00",
+    "enriched_at": "2026-12-26T21:50:10.990804+00:00",
     "external_id": "/job/Sysco-Eastern-Wisconsin/Diesel-Fleet-Mechanic-Technician-III---SIGN-ON-BONUS---UPTO--7-500_R264695",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1265492,19 +1265544,16 @@
   },
   "workday:Sysco:/job/Sysco-Metro-New-York-----Main-Office/Fleet-Technician-II--Journeyman_R247788": {
     "company": "Sysco",
-    "enriched_at": "2026-10-27T22:24:55.659846+00:00",
+    "enriched_at": "2026-12-26T21:50:10.990750+00:00",
     "external_id": "/job/Sysco-Metro-New-York-----Main-Office/Fleet-Technician-II--Journeyman_R247788",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
-    "salary_currency": "USD",
-    "salary_max": 600.0,
-    "salary_min": 600.0,
-    "salary_period": "year",
-    "salary_text": "$600 per year",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
@@ -1265824,15 +1265873,11 @@
   },
   "workday:Sysco:/job/Sysco-Minnesota/Fleet-Technician-Lead_R265307": {
     "company": "Sysco",
-    "enriched_at": "2026-10-30T22:29:44.094755+00:00",
+    "enriched_at": "2026-12-26T21:50:10.990701+00:00",
     "external_id": "/job/Sysco-Minnesota/Fleet-Technician-Lead_R265307",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1268159,15 +1268204,11 @@
   },
   "workday:Sysco:/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R250478": {
     "company": "Sysco",
-    "enriched_at": "2026-11-10T19:56:51.248531+00:00",
+    "enriched_at": "2026-12-26T21:50:10.990659+00:00",
     "external_id": "/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R250478",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1268179,15 +1268220,11 @@
   },
   "workday:Sysco:/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R265946-1": {
     "company": "Sysco",
-    "enriched_at": "2026-10-16T21:18:34.015782+00:00",
+    "enriched_at": "2026-12-26T21:50:10.990613+00:00",
     "external_id": "/job/Sysco-Virginia-----Main-Office/Diesel-Fleet-Mechanic-Technician-II_R265946-1",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance",
-      "legal"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1268787,6 +1268824,22 @@
     "keywords": [
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Sysco:/job/Sysco-West-Coast-Florida/Yard-Spotter_R278677": {
+    "company": "Sysco",
+    "enriched_at": "2026-12-26T21:50:10.990210+00:00",
+    "external_id": "/job/Sysco-West-Coast-Florida/Yard-Spotter_R278677",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1325615,6 +1325668,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Atlanta-GA/Branch-Leader-I--II-or-III-Sandy-Springs--Saturday-Required-_R0123170-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353540+00:00",
+    "external_id": "/job/Atlanta-GA/Branch-Leader-I--II-or-III-Sandy-Springs--Saturday-Required-_R0123170-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Atlanta-GA/Brokerage-Registered-Client-Service-Associate_R0121239": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-03T23:36:27.547202+00:00",
@@ -1327050,6 +1327119,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Atlanta-GA/Relationship-Banker-or-Senior-Relationship-Banker-North-Atlanta-Area_R0123200-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325218+00:00",
+    "external_id": "/job/Atlanta-GA/Relationship-Banker-or-Senior-Relationship-Banker-North-Atlanta-Area_R0123200-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Atlanta-GA/SVP--Senior-ABL-Originator_R0119567": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-29T22:28:12.509201+00:00",
@@ -1328216,6 +1328301,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Bally-PA/Branch-Leader-I-II---Bally_R0123117-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325506+00:00",
+    "external_id": "/job/Bally-PA/Branch-Leader-I-II---Bally_R0123117-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Bally-PA/Relationship-Banker-Sr-Relationship-Banker---East-CPA-Area_R0119630": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-09T22:49:27.047201+00:00",
@@ -1329008,6 +1329109,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Bethlehem-PA/Universal-Banker--Saturday-required---9th-Ave_R0123003": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325679+00:00",
+    "external_id": "/job/Bethlehem-PA/Universal-Banker--Saturday-required---9th-Ave_R0123003",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Beulaville-NC/Relationship-Banker-or-Senior-Relationship-Banker---Beulaville_R0120826": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-26T22:54:22.697505+00:00",
@@ -1329188,6 +1329305,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Boca-Raton-FL/Branch-Leader-I--II--III---West-Boca-Plaza_R0123168": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353730+00:00",
+    "external_id": "/job/Boca-Raton-FL/Branch-Leader-I--II--III---West-Boca-Plaza_R0123168",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1329461,6 +1329594,22 @@
     "company": "Truist Financial",
     "enriched_at": "2026-12-22T23:07:39.795441+00:00",
     "external_id": "/job/Boiling-Springs-SC/Universal-Banker-Boiling-Springs---Saturday-Required-_R0123134",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Boiling-Springs-SC/Universal-Banker-Boiling-Springs--Saturday-Required--Bilingual-English-to-Spanish-Preferred_R0123186": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353237+00:00",
+    "external_id": "/job/Boiling-Springs-SC/Universal-Banker-Boiling-Springs--Saturday-Required--Bilingual-English-to-Spanish-Preferred_R0123186",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
@@ -1329866,6 +1330015,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Bristol-PA/Relationship-Banker--Saturday-Required----Bristol_R0123092": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325965+00:00",
+    "external_id": "/job/Bristol-PA/Relationship-Banker--Saturday-Required----Bristol_R0123092",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
+  },
   "workday:Truist Financial:/job/Bristol-PA/Universal-Banker---Bristol_R0117536": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-02T16:51:09.451009+00:00",
@@ -1330155,6 +1330325,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Camp-Hill-PA/Branch-Leader-I-II--Saturday-required----Gettysburg_R0123190": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325458+00:00",
+    "external_id": "/job/Camp-Hill-PA/Branch-Leader-I-II--Saturday-required----Gettysburg_R0123190",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1331175,6 +1331361,22 @@
       "compliance",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Charlotte-NC---2320-Cascade-Pointe-Boulevard/Fraud-Specialist-I_R0122783": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353595+00:00",
+    "external_id": "/job/Charlotte-NC---2320-Cascade-Pointe-Boulevard/Fraud-Specialist-I_R0122783",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1335405,6 +1335607,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Cherry-Hill-NJ/Premier-Advisor---Cherry-Hill--NJ_R0123181": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353029+00:00",
+    "external_id": "/job/Cherry-Hill-NJ/Premier-Advisor---Cherry-Hill--NJ_R0123181",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Cherry-Hill-NJ/Relationship-Banker--Sr-Relationship-Banker--Saturday-Required----New-Jersey-Area_R0121756": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-12T23:52:12.809929+00:00",
@@ -1336029,6 +1336247,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Clifton-VA/Universal-Banker--Saturday-required----Union-Mill_R0123184": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353189+00:00",
+    "external_id": "/job/Clifton-VA/Universal-Banker--Saturday-required----Union-Mill_R0123184",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Clover-SC/Universal-Banker---Lake-Wylie_R0118758": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-11T16:41:12.476100+00:00",
@@ -1336398,6 +1336632,27 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Columbus-GA/Universal-Banker---Cross-Country_R0123189-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.346921+00:00",
+    "external_id": "/job/Columbus-GA/Universal-Banker---Cross-Country_R0123189-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
+  },
   "workday:Truist Financial:/job/Columbus-GA/Universal-Banker---West-Georgia-Area_R0120042": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-26T22:54:22.716950+00:00",
@@ -1336514,6 +1336769,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Conshohocken-PA/Relationship-Banker---Conshohocken_R0122900": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325826+00:00",
+    "external_id": "/job/Conshohocken-PA/Relationship-Banker---Conshohocken_R0122900",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1340056,6 +1340327,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Flagler-Beach-FL/Relationship-Banker-Senior-Relationship-Banker---Flagler-Beach_R0123198": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325599+00:00",
+    "external_id": "/job/Flagler-Beach-FL/Relationship-Banker-Senior-Relationship-Banker---Flagler-Beach_R0123198",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Florence-KY/Relationship-Banker--Northern-Kentucky_R0121484": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-03T23:36:27.747908+00:00",
@@ -1340429,6 +1340716,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Fort-Washington-PA/Universal-Banker--Saturday-Required----Fort-Washington_R0123068": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325884+00:00",
+    "external_id": "/job/Fort-Washington-PA/Universal-Banker--Saturday-Required----Fort-Washington_R0123068",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1341910,6 +1342213,22 @@
       "tax",
       "human resources"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Greensboro-NC/Relationship-Banker--Adams-Farm_R0123101": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353455+00:00",
+    "external_id": "/job/Greensboro-NC/Relationship-Banker--Adams-Farm_R0123101",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1344800,6 +1345119,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Jacksonville-FL/Relationship-Banker-Senior-Relationship-Banker---Southbank_R0123207": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325096+00:00",
+    "external_id": "/job/Jacksonville-FL/Relationship-Banker-Senior-Relationship-Banker---Southbank_R0123207",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Jacksonville-FL/Universal-Banker---Baymeadows-East_R0121356": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-03T01:12:28.695861+00:00",
@@ -1344874,6 +1345209,22 @@
       "tax",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Jacksonville-NC/Retail-Mortgage-Loan-Originator_R0123175": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353695+00:00",
+    "external_id": "/job/Jacksonville-NC/Retail-Mortgage-Loan-Originator_R0123175",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1345042,6 +1345393,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Johnson-City-TN/Relationship-Baker-or-Senior-Relationship-Banker-Upper-East-Tennessee-Area--Saturday-Required-_R0123197": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.324929+00:00",
+    "external_id": "/job/Johnson-City-TN/Relationship-Baker-or-Senior-Relationship-Banker-Upper-East-Tennessee-Area--Saturday-Required-_R0123197",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Johnson-City-TN/Relationship-Banker---Senior-Relationship-Banker---Market-Street_R0119990": {
     "company": "Truist Financial",
     "enriched_at": "2026-10-23T21:38:17.424304+00:00",
@@ -1345054,6 +1345421,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Jupiter-FL/Relationship-Banker-SR---Maplewood_R0123174": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353775+00:00",
+    "external_id": "/job/Jupiter-FL/Relationship-Banker-SR---Maplewood_R0123174",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1346032,6 +1346415,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Lansdale-PA/Premier-Advisor---Lansdale--PA_R0123179-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353624+00:00",
+    "external_id": "/job/Lansdale-PA/Premier-Advisor---Lansdale--PA_R0123179-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Lantana-FL/Universal-Banker-PT20HR---Atlantis_R0119358": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-18T16:37:19.491920+00:00",
@@ -1346389,6 +1346788,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Leland-NC/Universal-Banker---Brunswick-Forest_R0123188": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353075+00:00",
+    "external_id": "/job/Leland-NC/Universal-Banker---Brunswick-Forest_R0123188",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Leland-NC/Universal-Banker---Leland_R0122285": {
     "company": "Truist Financial",
     "enriched_at": "2026-12-01T02:03:32.008391+00:00",
@@ -1346418,6 +1346833,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Lewisville-NC/Relationship-Banker-or-Senior-Relationship-Banker---Lewisville_R0123060": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353401+00:00",
+    "external_id": "/job/Lewisville-NC/Relationship-Banker-or-Senior-Relationship-Banker---Lewisville_R0123060",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1346535,16 +1346966,11 @@
   },
   "workday:Truist Financial:/job/Lexington-KY/Universal-Banker--Lexington-Kentucky-Area_R0120687": {
     "company": "Truist Financial",
-    "enriched_at": "2026-11-06T19:37:40.171429+00:00",
+    "enriched_at": "2026-12-26T21:51:03.353495+00:00",
     "external_id": "/job/Lexington-KY/Universal-Banker--Lexington-Kentucky-Area_R0120687",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "tax",
-      "risk management",
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1346779,6 +1347205,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Linwood-NJ/Relationship-Banker-Sr-Relationship-Banker--Saturday-required----Linwood-Branch_R0123206": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325152+00:00",
+    "external_id": "/job/Linwood-NJ/Relationship-Banker-Sr-Relationship-Banker--Saturday-required----Linwood-Branch_R0123206",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1349164,6 +1349606,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Melbourne-FL/Universal-Banker-PT-20HR---Babcock_R0123177-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325559+00:00",
+    "external_id": "/job/Melbourne-FL/Universal-Banker-PT-20HR---Babcock_R0123177-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1351843,6 +1352301,22 @@
       "sales",
       "compliance"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/New-Egypt-NJ/Universal-Banker--Saturday-required----New-Egypt_R0123183": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325752+00:00",
+    "external_id": "/job/New-Egypt-NJ/Universal-Banker--Saturday-required----New-Egypt_R0123183",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1355566,6 +1356040,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Pickens-SC/Relationship-Banker-or-Senior-Relationship-Banker-Pickens--Bilingual-English-to-Spanish-Preferred-_R0123142": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353114+00:00",
+    "external_id": "/job/Pickens-SC/Relationship-Banker-or-Senior-Relationship-Banker-Pickens--Bilingual-English-to-Spanish-Preferred-_R0123142",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Pickens-SC/Relationship-Banker-or-Senior-Relationship-Banker-Pickens_R0119267-1": {
     "company": "Truist Financial",
     "enriched_at": "2026-09-15T17:14:44.184079+00:00",
@@ -1356632,6 +1357122,24 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Raleigh-NC/Software-Engineer---Java-and-Cloud_R0123087": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353310+00:00",
+    "external_id": "/job/Raleigh-NC/Software-Engineer---Java-and-Cloud_R0123087",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Java"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Raleigh-NC/Software-Engineering-Manager_R0116268": {
     "company": "Truist Financial",
     "enriched_at": "2026-08-17T19:11:01.644255+00:00",
@@ -1356808,6 +1357316,24 @@
       "tax",
       "sales",
       "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Raleigh-NC/senior-ASSOCIATE-Engineer---Java-and-Cloud_R0123088": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353357+00:00",
+    "external_id": "/job/Raleigh-NC/senior-ASSOCIATE-Engineer---Java-and-Cloud_R0123088",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Java"
     ],
     "salary_currency": "",
     "salary_max": null,
@@ -1358831,10 +1359357,10 @@
   },
   "workday:Truist Financial:/job/Saint-Augustine-FL/Branch-Leader---St-Augustine-Shores_R0118577": {
     "company": "Truist Financial",
-    "enriched_at": "2026-10-13T22:59:07.012186+00:00",
+    "enriched_at": "2026-12-26T21:51:03.340584+00:00",
     "external_id": "/job/Saint-Augustine-FL/Branch-Leader---St-Augustine-Shores_R0118577",
-    "h1b_mentioned": false,
-    "h1b_status": "unknown",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
     "keywords": [
       "accounting",
       "tax",
@@ -1358849,7 +1359375,7 @@
     "salary_text": "",
     "source": "workday",
     "source_updated_at": "",
-    "sponsorship_evidence": ""
+    "sponsorship_evidence": "aduate of Internal Leadership Development Programs For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/Saint-Matthews-SC/Universal-Banker---St-Matthews-Main_R0121432": {
     "company": "Truist Financial",
@@ -1359330,6 +1359856,22 @@
       "tax",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/San-Antonio-TX/Retail-Mortgage-Loan-Originator_R0123176": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.353660+00:00",
+    "external_id": "/job/San-Antonio-TX/Retail-Mortgage-Loan-Originator_R0123176",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1360559,6 +1361101,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Souderton-PA/Universal-Banker---Souderton_R0122868": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.334414+00:00",
+    "external_id": "/job/Souderton-PA/Universal-Banker---Souderton_R0122868",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "tax",
+      "risk management",
+      "sales",
+      "compliance"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "anding of bank operations, policies and procedures For this opportunity, Truist will not sponsor an applicant for work visa status or employment authorization, nor will we offer any immigration-rel"
   },
   "workday:Truist Financial:/job/South-Charleston-WV/Universal-Banker--Coal-Country-Area_R0120013": {
     "company": "Truist Financial",
@@ -1363724,9 +1364287,25 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Truist Financial:/job/Washington-DC/Universal-Banker--Saturday-Required----Cathedral_R0122608": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325275+00:00",
+    "external_id": "/job/Washington-DC/Universal-Banker--Saturday-Required----Cathedral_R0122608",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Truist Financial:/job/Washington-DC/Universal-Banker--Saturday-required----Kenyon-Square_R0122859": {
     "company": "Truist Financial",
-    "enriched_at": "2026-12-17T13:03:19.274903+00:00",
+    "enriched_at": "2026-12-26T21:51:03.325350+00:00",
     "external_id": "/job/Washington-DC/Universal-Banker--Saturday-required----Kenyon-Square_R0122859",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -1364397,6 +1364976,22 @@
     "company": "Truist Financial",
     "enriched_at": "2026-12-06T07:32:16.245142+00:00",
     "external_id": "/job/Williamson-WV/Universal-Banker--Lexington-Eastern-Kentucky-Area_R0120290",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/Williamsport-PA/Branch-Leader-I-II---Loyal-Plaza_R0123155": {
+    "company": "Truist Financial",
+    "enriched_at": "2026-12-26T21:51:03.325420+00:00",
+    "external_id": "/job/Williamsport-PA/Branch-Leader-I-II---Loyal-Plaza_R0123155",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
     "keywords": [],
