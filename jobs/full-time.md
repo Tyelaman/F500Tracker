@@ -1,18 +1,18 @@
 # F500Tracker full-time positions
 
-Last updated: December 25, 2026 at 22:55 UTC
+Last updated: December 26, 2026 at 05:54 UTC
 
-Current positions: 14100
+Current positions: 14098
 
 ## Categories
 
-[Software & IT (1962)](#software-it) · [Data & AI (190)](#data-ai) · [Product & Design (105)](#product-design) · [Engineering (1048)](#engineering) · [Finance & Accounting (228)](#finance-accounting) · [Sales & Marketing (1064)](#sales-marketing) · [Operations & Supply Chain (850)](#operations-supply-chain) · [People & Legal (137)](#people-legal) · [Other (8516)](#other)
+[Software & IT (1958)](#software-it) · [Data & AI (189)](#data-ai) · [Product & Design (105)](#product-design) · [Engineering (1047)](#engineering) · [Finance & Accounting (228)](#finance-accounting) · [Sales & Marketing (1062)](#sales-marketing) · [Operations & Supply Chain (852)](#operations-supply-chain) · [People & Legal (136)](#people-legal) · [Other (8521)](#other)
 
 <a id="software-it"></a>
 
 ## Software & IT
 
-Open positions: 1962
+Open positions: 1958
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -137,6 +137,10 @@ Open positions: 1962
 | 376 | Oscar Health | Senior Software Engineer, Backend | Los Angeles, California, United States | Software & IT | $158.4k–$207.9k/yr | Python · Go · Kubernetes · artificial intelligence · recruiting | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=7205649) |
 | 376 | Oscar Health | Senior Software Engineer, Backend | New York, New York, United States | Software & IT | $158.4k–$207.9k/yr | Python · Go · Kubernetes · artificial intelligence · recruiting | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=6546196) |
 | 220 | Carvana | Senior Software Engineer | Tempe, AZ | Software & IT | Not disclosed | C# · JavaScript · TypeScript · SQL · React | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=6212836) |
+| 16 | NVIDIA | Senior Software Engineer, Release Management Platform | US, CA, Santa Clara | Software & IT | Not disclosed | Python · TypeScript · React · Kubernetes · PostgreSQL | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Release-Infrastructure-Architect_JR2028878) |
+| 16 | NVIDIA | Senior Linux Systems Engineer - EDA Infrastructure | US, CA, Remote | Software & IT | Not disclosed | Python · Rust · AWS · GCP · Docker | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Linux-Systems-Engineer---EDA-Infrastructure_JR2025019) |
+| 16 | NVIDIA | Principal Block and File Storage Software Engineer, Linux - DGX Cloud | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421) |
+| 16 | NVIDIA | Senior System Software Engineer - Factory Bringup | US, CA, Santa Clara | Software & IT | Not disclosed | Python · analytics · recruiting | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer---Factory-Bringup_JR2029414-1) |
 | 63 | Capital One | Full-stack Engineer 4 (Python, PySpark, AWS) | Cambridge, MA | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004243-1) |
 | 63 | Capital One | Senior Manager, Full-stack Engineer - Card Tech | Chicago, IL | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | Not specified | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Senior-Manager--Full-stack-Engineer---Card-Tech_R1007826-1) |
 | 63 | Capital One | Full-stack Engineer 4 | Plano, TX | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1004594) |
@@ -338,6 +342,7 @@ Open positions: 1962
 | 63 | Capital One | Full-stack Engineer 4 | McLean, VA | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001468-1) |
 | 63 | Capital One | Full-stack Engineer 4 | Richmond, VA | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1001306-1) |
 | 63 | Capital One | Full Stack Engineer 4 | Plano, TX | Software & IT | Not disclosed | Python · Java · C# · JavaScript · TypeScript | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001158-1) |
+| 139 | PayPal | Sr Software Engineer, Venmo Risk | San Jose, California, United States of America | Software & IT | $143.5k–$212.85k/yr | Java · GCP · Docker · Kubernetes · machine learning | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Software-Engineer--Venmo-Risk_R0139684) |
 | 84 | HP | Principal Embedded Firmware and Software Engineer | Spring, Texas, United States of America | Software & IT | Not disclosed | — | Not specified | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Principal-Embedded-Firmware-and-Software-Engineer_3164942-1) |
 | 119 | Visa | Lead Software Engineer | US - Bellevue, WA | Software & IT | Not disclosed | AWS · Azure · GCP · Kubernetes · sales | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Bellevue-WA/Lead-Software-Engineer_REF084840W) |
 | 119 | Visa | Sr. SW Engineer - DevOps | US - Austin, TX | Software & IT | Not disclosed | Python · Java · AWS · Azure · Docker | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Sr-SW-Engineer---DevOps_REF091874W) |
@@ -374,15 +379,6 @@ Open positions: 1962
 | 133 | Hewlett Packard Enterprise | Senior Presales, Systems Engineer | All, California, United States of America | Software & IT | Not disclosed | analytics · sales · legal | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-California-United-States-of-America/Senior-Presales--Systems-Engineer_1219884-2) |
 | 133 | Hewlett Packard Enterprise | Principal Presales Systems Engineer | All, New York, United States of America | Software & IT | Not disclosed | Python · sales · legal | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/All-New-York-United-States-of-America/Principal-Presales-Systems-Engeineer_1219082-3) |
 | 133 | Hewlett Packard Enterprise | System / Software engineer II | Sunnyvale, California, United States of America | Software & IT | Not disclosed | Python · SQL · AWS · Docker · Kubernetes | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/System---Software-engineer-II_1214005-1) |
-| 16 | NVIDIA | System Software Engineer - New College Grad 2027 | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
-| 16 | NVIDIA | Senior Site Reliability Engineer - Storage | US, CA, Santa Clara | Software & IT | Not disclosed | Python · Go · AWS · Azure · GCP | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---Storage_JR2032150) |
-| 16 | NVIDIA | Senior Cybersecurity Analyst - Customer Trust | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cybersecurity-Analyst---Customer-Trust_JR2028122) |
-| 16 | NVIDIA | Senior Software Engineer, AIOps and Observability | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--AIOps-and-Observability_JR2022104) |
-| 16 | NVIDIA | Senior Director, Graphics Systems Software | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Director--Graphics-Systems-Software_JR2029216) |
-| 16 | NVIDIA | Director, Graphics Systems Software | US, CA, Santa Clara | Software & IT | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Graphics-Systems-Software_JR2030917) |
-| 139 | PayPal | Sr Backend Engineer - Java | San Jose, California, United States of America | Software & IT | $143.5k–$212.85k/yr | Java · SQL | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139692) |
-| 139 | PayPal | Staff Software Engineer- Backend | San Jose, California, United States of America | Software & IT | Not disclosed | — | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Software-Engineer--Backend_R0139678) |
-| 139 | PayPal | Sr Backend Engineer - Java | San Jose, California, United States of America | Software & IT | Not disclosed | Java | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Backend-Engineer---Java_R0139691) |
 | 88 | Intel | Software Application Development Engineer | US, Arizona, Phoenix | Software & IT | Not disclosed | C# · TypeScript · SQL · logistics · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Software-Application-Development-Engineer-Grade_JR0283627) |
 | 88 | Intel | OC Facilities Gas Systems Engineer | US, Arizona, Phoenix | Software & IT | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/OC-Facilities-Gas-Systems-Engineer_JR0289873-1) |
 | 88 | Intel | Facilities Gas Systems Engineer | US, Arizona, Phoenix | Software & IT | Not disclosed | electrical engineering · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868) |
@@ -1985,7 +1981,7 @@ Open positions: 1962
 
 ## Data & AI
 
-Open positions: 190
+Open positions: 189
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -2050,7 +2046,6 @@ Open positions: 190
 | 376 | Oscar Health | Senior Data Scientist, Risk Adjustment | New York, New York, United States | Data & AI | $163.944k–$215.177k/yr | Python · SQL · artificial intelligence · data science · analytics | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8083703) |
 | 376 | Oscar Health | Senior Data Scientist, Lucie | New York, New York, United States | Data & AI | $163.944k–$215.176k/yr | Python · SQL · artificial intelligence · data science · analytics | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8129172) |
 | 376 | Oscar Health | Senior Data Scientist, Pharmacy | New York, New York, United States | Data & AI | $163.944k–$215.177k/yr | Python · SQL · artificial intelligence · data science · analytics | Not specified | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=7914965) |
-| 63 | Capital One | Associate, Data Scientist - US Card | McLean, VA | Data & AI | Not disclosed | Python · SQL · AWS · machine learning · data science | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1) |
 | 63 | Capital One | Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX) | New York, NY | Data & AI | Not disclosed | Python · Java · Go · AWS · Azure | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1) |
 | 63 | Capital One | Senior Data Analyst - Commercial Banking | McLean, VA | Data & AI | Not disclosed | Python · SQL · AWS · analytics · recruiting | Not specified | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Data-Analyst---Commercial-Banking_R1006224-1) |
 | 63 | Capital One | Senior Business Manager - Talent Acquisition Strategy & Analytics | McLean, VA | Data & AI | Not disclosed | analytics · financial modeling · recruiting · talent acquisition · compliance | Not specified | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1) |
@@ -2302,7 +2297,7 @@ Open positions: 105
 
 ## Engineering
 
-Open positions: 1048
+Open positions: 1047
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -2332,7 +2327,6 @@ Open positions: 1048
 | 47 | Boeing | Mechanical Systems Design & Analysis Engineer | USA - Berkeley, MO | Engineering | Not disclosed | data science · mechanical engineering · CAD · compliance | No sponsorship for this position | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mechanical-Systems-Design---Analysis-Engineer_JR2026531214) |
 | 47 | Boeing | Facilities Electrical Engineer (Experienced or Senior) | USA - Hazelwood, MO | Engineering | Not disclosed | — | Not specified | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREERS/job/USA---Hazelwood-MO/Facilities-Electrical-Engineer--Experienced-or-Senior-_JR2026529179-1) |
 | 396 | Analog Devices | Lead Electrical Engineer | US, MA, Wilmington | Engineering | Not disclosed | mechanical engineering · electrical engineering | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Lead-Electrical-Engineer_R269982) |
-| 16 | NVIDIA | Product Quality Engineer | US, CA, Santa Clara | Engineering | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Quality-Engineer_JR2023432) |
 | 65 | Caterpillar | Manufacturing Engineer | Pontiac, Illinois | Engineering | Not disclosed | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Pontiac-Illinois/Manufacturing-Engineer_R0000409018) |
 | 65 | Caterpillar | Quality Engineer (V285) | East Peoria, Illinois | Engineering | Not disclosed | Excel · CAD | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/East-Peoria-Illinois/Quality-Engineer--V285-_R0000405996) |
 | 65 | Caterpillar | Senior Electronics Hardware Engineer | Woodridge, Illinois | Engineering | Not disclosed | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Woodridge-Illinois/Senior-Electronics-Hardware-Engineer_R0000409790-1) |
@@ -3600,7 +3594,7 @@ Open positions: 228
 
 ## Sales & Marketing
 
-Open positions: 1064
+Open positions: 1062
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -3759,8 +3753,6 @@ Open positions: 1064
 | 64 | Allstate | Marketing Senior Consultant (TX- Hybrid) | USA - TX (Remote) | Sales & Marketing | Not disclosed | sales · compliance · contracts | Not specified | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---TX-Remote/Marketing-Senior-Consultant--TX--Hybrid-_R38041) |
 | 150 | Truist Financial | Sales and Acquisitions Specialist | Richmond, VA | Sales & Marketing | Not disclosed | sales | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Richmond-VA/Sales-and-Acquisitions-Specialist_R0123019) |
 | 150 | Truist Financial | Business Development Officer, Truist Investment Services, Hickory, NC | Hickory NC - 106 Second Street NW | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Hickory-NC---106-Second-Street-NW/Business-Development-Officer--Truist-Investment-Services--Asheville--NC_R0123061-1) |
-| 16 | NVIDIA | Senior Manager, PR - Corporate Communications | US, CA, Santa Clara | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--PR---Corporate-Communications_JR2032151) |
-| 16 | NVIDIA | Channel Partner Marketing Manager | US, CA, Santa Clara | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Channel-Partner-Marketing-Manager_JR2032264) |
 | 99 | Nike | Senior Director, Sports Marketing - Basketball | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Senior-Director--Sports-Marketing---Basketball_R-66030) |
 | 99 | Nike | Global Director, Sports Marketing, Tennis | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Global-Director--Sports-Marketing--Tennis_R-96459-1) |
 | 99 | Nike | Principal, Procurement, Marketing & Places | Beaverton, Oregon | Sales & Marketing | Not disclosed | procurement | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Principal--Procurement--Marketing---Places_R-96092) |
@@ -4675,7 +4667,7 @@ Open positions: 1064
 
 ## Operations & Supply Chain
 
-Open positions: 850
+Open positions: 852
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -4996,6 +4988,8 @@ Open positions: 850
 | 220 | Carvana | Team Lead, Market Operations - University Park, IL | Anywhere, USA | Operations & Supply Chain | Not disclosed | compliance · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8053938) |
 | 220 | Carvana | Team Lead, Market Operations - University Park, IL | Anywhere, USA | Operations & Supply Chain | Not disclosed | logistics · legal | Not specified | [Apply](https://www.carvana.com/careers/apply?gh_jid=8053937) |
 | 220 | Carvana | Technician I/II, Facilities, Property Operations | Flint, MI | Operations & Supply Chain | Not disclosed | compliance · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8167604) |
+| 16 | NVIDIA | Chips Inventory Control Planner | US, TX, Austin | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/Chips-Inventory-Control-Planner_JR2031083) |
+| 16 | NVIDIA | Silicon Operations NPI Planner | US, CA, Santa Clara | Operations & Supply Chain | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Silicon-Operations-NPI-Planner_JR2031625) |
 | 63 | Capital One | Associate, Tech Operations - Knowledge Management | Plano, TX | Operations & Supply Chain | Not disclosed | Python · AWS · Azure · GCP · recruiting | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Associate--Tech-Operations---Knowledge-Management_R1008137-1) |
 | 63 | Capital One | Principal Coordinator, Tech Operations | Plano, TX | Operations & Supply Chain | Not disclosed | recruiting · compliance · legal | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Principal-Coordinator--Tech-Operations_R1007354-1) |
 | 63 | Capital One | Principal Associate, Sentry Shift Supervisor Global Security Operations Center | Riverwoods, IL | Operations & Supply Chain | Not disclosed | Excel · recruiting · compliance · contracts | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Principal-Associate--Sentry-Shift-Supervisor-Global-Security-Operations-Center_R1005120) |
@@ -5536,7 +5530,7 @@ Open positions: 850
 
 ## People & Legal
 
-Open positions: 137
+Open positions: 136
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -5606,7 +5600,6 @@ Open positions: 137
 | 64 | Allstate | Expert Trial Attorney, Insurance Defense (Hybrid – Massachusetts) | USA - MA (Remote) | People & Legal | Not disclosed | Excel · risk management · compliance · legal · contracts | No sponsorship for this position | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---MA-Remote/Expert-Trial-Attorney--Insurance-Defense--Hybrid---Massachusetts-_R38284) |
 | 150 | Truist Financial | Executive Recruiting Associate | Charlotte, NC | People & Legal | Not disclosed | recruiting | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Charlotte-NC/Executive-Recruiting-Consultant_R0122092) |
 | 150 | Truist Financial | HR Talent Advisory Consultant- Wholesale Banking | Atlanta, GA | People & Legal | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/HR-Talent-Advisory-Consultant--Wholesale-Banking_R0122416) |
-| 139 | PayPal | Privacy Compliance Analyst | Scottsdale, Arizona, United States of America | People & Legal | Not disclosed | compliance | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Privacy-Compliance-Analyst_R0139635) |
 | 99 | Nike | Lead Program Manager, Sustainability Compliance – Product and Claims | Beaverton, Oregon | People & Legal | Not disclosed | compliance | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Lead-Program-Manager--Sustainability-Compliance---Product-and-Claims_R-97639) |
 | 112 | Northrop Grumman | Senior Human Resources Director 2 | United States-Virginia-McLean | People & Legal | Not disclosed | analytics · Excel · human resources | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Virginia-McLean/Senior-Human-Resourced-Director-2_R10258258) |
 | 112 | Northrop Grumman | Manager Human Resources 2 | United States-Maryland-Linthicum | People & Legal | Not disclosed | analytics · human resources · talent acquisition · contracts | Not specified | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/Manager-Human-Resources-2_R10259245) |
@@ -5684,12 +5677,12 @@ Open positions: 137
 
 ## Other
 
-Open positions: 8516
+Open positions: 8521
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 220 | Carvana | Customer Service Delivery Advocate | Akron, NY | Other | $20–$22/hr | legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8314982) |
 | 132 | Coupang | Staff AI Security GRC Specialist | Mountain View, USA | Other | $164k/yr | AWS · audit · tax · risk management · logistics | Not specified | [Apply](https://www.coupang.jobs/en/jobs/?gh_jid=8319602) |
+| 220 | Carvana | Customer Service Delivery Advocate | Akron, NY | Other | $20–$22/hr | legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8314982) |
 | 220 | Carvana | ADESA Customer Service Representative / Customer Advocate | Tempe, Arizona | Other | $18/hr | logistics · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8394409) |
 | 220 | Carvana | ADESA Customer Experience Advocate | Tempe, Arizona | Other | $18/hr | logistics · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8499170) |
 | 220 | Carvana | Brake and Tire Technician-2nd Shift | Rocklin, CA | Other | $22–$26/hr | — | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8512993) |
@@ -7193,6 +7186,18 @@ Open positions: 8516
 | 220 | Carvana | Vending Machine, Full-Time Car Detailer | Austin, TX | Other | $15–$16/hr | — | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8170716) |
 | 220 | Carvana | Winter Security Associate | Manville, NJ | Other | $18–$19/hr | logistics · compliance · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8386453) |
 | 220 | Carvana | Wrecker Rollback Driver (DOT) - ADESA Lexington | Lexington, KY | Other | Not disclosed | logistics · sales · legal | No sponsorship for this position | [Apply](https://www.carvana.com/careers/apply?gh_jid=8374729) |
+| 16 | NVIDIA | Senior Corporate Investigator | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Corporate-Investigator_JR2032198) |
+| 16 | NVIDIA | Senior Product Development Engineer - Boards | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Development-Engineer---Boards_JR2031953) |
+| 16 | NVIDIA | Product Development Engineer | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Development-Engineer_JR2027043) |
+| 16 | NVIDIA | US Chips Factory Planner | US, TX, Austin | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/US-Chips-Factory-Planner_JR2031059-1) |
+| 16 | NVIDIA | Senior Board Product Development Engineer | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Board-Product-Development-Engineer_JR2031915) |
+| 16 | NVIDIA | Senior Global Commodity Manager, Seconductors | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Global-Commodity-Manager--Seconductors_JR2031425) |
+| 16 | NVIDIA | Senior Product Engineer - Datacenter | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Engineer---Datacenter_JR2032305) |
+| 16 | NVIDIA | Senior Product Development Engineer | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Development-Engineer_JR2031957) |
+| 16 | NVIDIA | Director, Product Development Engineering - Manufacturing | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Director--Product-Development-Engineering---Manufacturing_JR2032164) |
+| 16 | NVIDIA | Senior Employee Relations Investigator | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Employee-Relations-Investigator_JR2032183) |
+| 16 | NVIDIA | Senior Cell Modeling and Verification Engineer | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cell-Modeling-and-Verification-Engineer_JR2015659) |
+| 16 | NVIDIA | Senior Solutions Architect, Autonomous Driving - GenAI | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Solutions-Architect--Autonomous-Driving---GenAI_JR2016690) |
 | 114 | Salesforce | VP, Chief Operating Officer, Listen Labs | California - San Francisco | Other | $212.7k–$374.4k/yr | artificial intelligence · sales · CRM · recruiting · legal | Not specified | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823) |
 | 63 | Capital One | Full Time Branch Ambassador - Southwest Nassau | Valley Stream, NY | Other | Not disclosed | audit · sales · recruiting · compliance · legal | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Valley-Stream-NY/Full-Time-Branch-Ambassador---Southwest-Nassau_R1007385-1) |
 | 63 | Capital One | Assistant Relationship Manager | Chicago, IL | Other | Not disclosed | sales · recruiting · compliance · legal | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Assistant-Relationship-Manager_R1008152-2) |
@@ -7343,6 +7348,7 @@ Open positions: 8516
 | 63 | Capital One | Dealer Success Manager - Memphis, TN | Memphis, TN | Other | Not disclosed | Excel · sales · recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Memphis-TN/Dealer-Success-Manager---Memphis--TN_R246035-1) |
 | 63 | Capital One | Senior Business Banker - Greater DC/Northern VA Market | McLean, VA | Other | Not disclosed | recruiting · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Business-Banker---Greater-DC-Northern-VA-Market_R240442-1) |
 | 63 | Capital One | Senior Associate, Data Science - Consumer Credit Risk Models and Data | McLean, VA | Other | Not disclosed | Python · SQL · AWS · machine learning · data science | Not specified | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate--Data-Science---Consumer-Credit-Risk-Models-and-Data_R236638-1) |
+| 139 | PayPal | Staff Database Engineer | San Jose, California, United States of America | Other | $176.5k–$262.35k/yr | Python · Java · AWS · Terraform | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Staff-Database-Engineer_R0139107) |
 | 119 | Visa | Manager, Global Corporate Development | US - San Francisco, CA | Other | Not disclosed | — | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---San-Francisco-CA/Manager--Global-Corporate-Development_REF091714W-1) |
 | 119 | Visa | Sr. SW Engineer | US - Austin, TX | Other | Not disclosed | sales | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Sr-SW-Engineer_REF092010W) |
 | 119 | Visa | Sr. Data SW Engineer | US - Austin, TX | Other | Not disclosed | Python · Java · SQL · AWS · Azure | Not specified | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Sr-Data-SW-Engineer_REF091859W) |
@@ -7662,12 +7668,6 @@ Open positions: 8516
 | 150 | Truist Financial | Universal Banker Boiling Springs  *Saturday Required* | Boiling Springs, SC | Other | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Boiling-Springs-SC/Universal-Banker-Boiling-Springs---Saturday-Required-_R0123134) |
 | 150 | Truist Financial | Relationship Banker or Senior Relationship Banker Berea *Bilingual English-Spanish Preferred* | Greenville, SC | Other | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Greenville-SC/Relationship-Banker-or-Senior-Relationship-Banker-Berea--Bilingual-English-Spanish-Preferred-_R0123119) |
 | 150 | Truist Financial | Retail Mortgage Loan Originator | Lynchburg, VA | Other | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Lynchburg-VA/Retail-Mortgage-Loan-Originator_R0123132) |
-| 16 | NVIDIA | Power Integrity  Architect | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Power-Integrity-Co-Design-Engineer_JR2018836-2) |
-| 16 | NVIDIA | Principal Photonics IC Design Engineer | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Photonics-IC-Design-Engineer_JR2023042) |
-| 16 | NVIDIA | Product Release Manager | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Release-Manager_JR2032036-1) |
-| 16 | NVIDIA | Technical Program Manager, Network Engineering | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Manager--Network-Engineering_JR2026648) |
-| 16 | NVIDIA | Linux Systems Administrator, Lab Infrastructure | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Operations-and-Administrator_JR2023045) |
-| 16 | NVIDIA | Manager, System Design Tools and Methodology | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--System-Design-Tools-and-Methodology_JR2032204) |
 | 65 | Caterpillar | Fleet Manager - Marine | Louisiana | Other | Not disclosed | — | No sponsorship for this position | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Louisiana/Fleet-Manager---Marine_R0000404732) |
 | 65 | Caterpillar | Shipping & Receiving Clerk 3rd Shift | USA - IN - Lebanon - Caterpillar Logistics - Lebanon | Other | Not disclosed | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Shipping---Receiving-Clerk-3rd-Shift_R0000409320) |
 | 65 | Caterpillar | Team Lead N2 | USA - IN - Lebanon - Caterpillar Logistics - Lebanon | Other | Not disclosed | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/USA---IN---Lebanon---Caterpillar-Logistics---Lebanon/Team-Lead-N2_R0000409139) |
@@ -7686,8 +7686,6 @@ Open positions: 8516
 | 65 | Caterpillar | EHS Professional IV | East Peoria, Illinois | Other | Not disclosed | supply chain · procurement · compliance · legal | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/East-Peoria-Illinois/EHS-Professional-IV_R0000409129-1) |
 | 65 | Caterpillar | Assembly & Test Specialist - 2nd Shift - Full Time | Decatur, Illinois | Other | $1/hr | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Decatur-Illinois/Assembly---Test-Specialist---2nd-Shift---Full-Time_R0000365425) |
 | 65 | Caterpillar | Mid-Level Physical Security Professional | Irving, Texas | Other | Not disclosed | — | Not specified | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Irving-Texas/Mid-Level-Physical-Security-Professional_R0000409010) |
-| 139 | PayPal | Program Manager | San Jose, California, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Program-Manager_R0139342) |
-| 139 | PayPal | Director, Global Head of AML & Digital Currency Oversight | New York City, New York, United States of America | Other | Not disclosed | compliance | Not specified | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Director--Compliance_R0138533) |
 | 88 | Intel | Senior Memory Design Engineer | US, Texas, Austin | Other | Not disclosed | Python · electrical engineering · CAD · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0289870) |
 | 88 | Intel | Senior Memory Design Engineer | US, Texas, Austin | Other | Not disclosed | Python · electrical engineering · CAD · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0288996) |
 | 88 | Intel | Senior IP Design Verification Engineer | US, Texas, Austin | Other | Not disclosed | Python · compliance | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882) |

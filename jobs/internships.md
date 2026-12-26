@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 25, 2026 at 22:55 UTC
+Last updated: December 26, 2026 at 05:54 UTC
 
-Current internships: 354
+Current internships: 352
 
 ## Categories
 
-[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (7)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (217)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (216)](#other)
 
 <a id="software-it"></a>
 
@@ -151,12 +151,11 @@ Open positions: 50
 
 ## Finance & Accounting
 
-Open positions: 7
+Open positions: 6
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 357 | Airbnb | Legal Intern, Tax | United States | Finance & Accounting | $48/hr | accounting · tax · recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
-| 16 | NVIDIA | Treasury Accounting AI Solution Engineer Intern - Summer 2027 | US, CA, Santa Clara | Finance & Accounting | Not disclosed | accounting | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
 | 99 | Nike | NIKE, Inc. Finance Graduate Internship | Beaverton, Oregon | Finance & Accounting | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Finance-Graduate-Internship_R-91119) |
 | 49 | RTX | Finance Intern (Summer 2027) | US-TX-MCKINNEY-513PW ~ 2501 W University Dr ~ PW BLDG | Finance & Accounting | Not disclosed | Excel · accounting · compliance · contracts | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Finance-Intern--Summer-2027-_01889012) |
 | 52 | Lowe's | Finance Intern – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Finance & Accounting | Not disclosed | Excel · accounting · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Finance-Intern---Undergrad-Internship---Summer-2027_JR-02673472) |
@@ -237,7 +236,7 @@ Open positions: 4
 
 ## Other
 
-Open positions: 217
+Open positions: 216
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -257,7 +256,6 @@ Open positions: 217
 | 396 | Analog Devices | Analog Design Engineer Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |
 | 396 | Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
 | 396 | Analog Devices | Systems Integration Engineering Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
-| 16 | NVIDIA | Construction Project Management Intern, Data Center – Summer 2027 | US, CA, Santa Clara | Other | Not disclosed | — | Not specified | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Construction-Project-Management-Intern--Data-Center---Summer-2027_JR2031509) |
 | 88 | Intel | Facilities Services Undergraduate Intern | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Services-Undergraduate-Intern_JR0290065) |
 | 88 | Intel | Graduate Technical Intern - Foundry Construction Engineering | US, Arizona, Phoenix | Other | Not disclosed | — | Not specified | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1) |
 | 99 | Nike | Converse Social Community Impact Graduate Internship | Boston, Massachusetts | Other | Not disclosed | Excel | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Boston-Massachusetts/Converse-Social-Community-Impact-Graduate-Internship_R-95789-1) |
