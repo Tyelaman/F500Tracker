@@ -154892,7 +154892,7 @@
   },
   "greenhouse:DoorDash:8092065": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:49.290624+00:00",
+    "enriched_at": "2026-12-27T13:14:07.532368+00:00",
     "external_id": "8092065",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -154912,7 +154912,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-27T04:03:27-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8092262": {
@@ -167032,7 +167032,7 @@
   },
   "greenhouse:DoorDash:8374237": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:47.768529+00:00",
+    "enriched_at": "2026-12-27T13:14:07.520352+00:00",
     "external_id": "8374237",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -167051,7 +167051,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-27T04:03:33-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8375008": {
@@ -168294,7 +168294,7 @@
   },
   "greenhouse:DoorDash:8443206": {
     "company": "DoorDash",
-    "enriched_at": "2026-12-16T21:02:47.011893+00:00",
+    "enriched_at": "2026-12-27T13:14:07.506163+00:00",
     "external_id": "8443206",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -168312,7 +168312,7 @@
     "salary_period": "",
     "salary_text": "",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-16T08:19:30-05:00",
+    "source_updated_at": "2026-12-27T04:03:41-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:DoorDash:8443530": {
@@ -211100,6 +211100,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AustinTX/Data-Product-Manager_R2636385-1": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156860+00:00",
+    "external_id": "/job/AustinTX/Data-Product-Manager_R2636385-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AustinTX/Director--HR-Partner_R2631629": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-20T05:03:30.354809+00:00",
@@ -211467,6 +211483,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AustinTX/Field-Service-Engineer_R2617348": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156444+00:00",
+    "external_id": "/job/AustinTX/Field-Service-Engineer_R2617348",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AustinTX/Global-Software-Support-Engineer-I_R2625245": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-19T02:04:15.188430+00:00",
@@ -211736,14 +211768,11 @@
   },
   "workday:Applied Materials:/job/AustinTX/Manager-IV--Field-Service-Engineer--M4-_R2517492": {
     "company": "Applied Materials",
-    "enriched_at": "2026-08-21T19:08:21.640018+00:00",
+    "enriched_at": "2026-12-27T13:17:06.156234+00:00",
     "external_id": "/job/AustinTX/Manager-IV--Field-Service-Engineer--M4-_R2517492",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -212894,6 +212923,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/AustinTX/Product-Safety-Engineer_R2635959-1": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156786+00:00",
+    "external_id": "/job/AustinTX/Product-Safety-Engineer_R2635959-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/AustinTX/REQ-1202623_R2635351": {
     "company": "Applied Materials",
     "enriched_at": "2026-12-13T21:34:08.405622+00:00",
@@ -212984,6 +213029,22 @@
       "recruiting",
       "legal"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/AustinTX/Senior-NPI-Buyer_R2635003": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156824+00:00",
+    "external_id": "/job/AustinTX/Senior-NPI-Buyer_R2635003",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -213292,6 +213353,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/BillericaMA/Materials-Project-Management-III_R2636323-1": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156741+00:00",
+    "external_id": "/job/BillericaMA/Materials-Project-Management-III_R2636323-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/BillericaMA/Mechanical-Assembler-Technician_R2631397": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156650+00:00",
+    "external_id": "/job/BillericaMA/Mechanical-Assembler-Technician_R2631397",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/BillericaMA/Process-Technician--Electrochemical_R2626391": {
     "company": "Applied Materials",
     "enriched_at": "2026-09-24T11:57:34.506196+00:00",
@@ -213468,6 +213561,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/BillericaMA/Test-Engineer-IV--2nd-Shift-_R2624204": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156694+00:00",
+    "external_id": "/job/BillericaMA/Test-Engineer-IV--2nd-Shift-_R2624204",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/Birch-GroveMT/Production-Control-Material-Handler-III----O3-_R2626214-1": {
     "company": "Applied Materials",
     "enriched_at": "2026-08-22T02:09:10.942123+00:00",
@@ -213504,6 +213613,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/BoiseID/Customer-Engineer---PDC--SEM-Inspection---Metrology-_R2620104": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156484+00:00",
+    "external_id": "/job/BoiseID/Customer-Engineer---PDC--SEM-Inspection---Metrology-_R2620104",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/BoiseID/Customer-Support-Technician_R2610795": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-15T17:17:43.151009+00:00",
@@ -213514,6 +213639,22 @@
       "sales",
       "contracts"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/BoiseID/Field-Service-Engineer-III--C3-_R2519519": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156544+00:00",
+    "external_id": "/job/BoiseID/Field-Service-Engineer-III--C3-_R2519519",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -213543,14 +213684,11 @@
   },
   "workday:Applied Materials:/job/BoiseID/Manager-III--Field-Service-Engineer--M3----Boise--ID_R2519047": {
     "company": "Applied Materials",
-    "enriched_at": "2026-08-21T19:08:21.649977+00:00",
+    "enriched_at": "2026-12-27T13:17:06.156397+00:00",
     "external_id": "/job/BoiseID/Manager-III--Field-Service-Engineer--M3----Boise--ID_R2519047",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "sales",
-      "compliance"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -214222,6 +214360,22 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156100+00:00",
+    "external_id": "/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/HillsboroOR/Customer-Support-Technician-II--T2-_R2615863": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-15T17:17:43.160318+00:00",
@@ -214244,14 +214398,11 @@
   },
   "workday:Applied Materials:/job/HillsboroOR/Field-Service-Engineer---PDC--SEM-Inspection---Metrology-_R2627310": {
     "company": "Applied Materials",
-    "enriched_at": "2026-08-27T09:58:01.910887+00:00",
+    "enriched_at": "2026-12-27T13:17:06.156584+00:00",
     "external_id": "/job/HillsboroOR/Field-Service-Engineer---PDC--SEM-Inspection---Metrology-_R2627310",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [
-      "analytics",
-      "sales"
-    ],
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -214883,6 +215034,38 @@
     "source_updated_at": "",
     "sponsorship_evidence": ""
   },
+  "workday:Applied Materials:/job/Rio-RanchoNM/Field-Service-Engineer---Process-Diagnostics---Control--PDC-_R2634029": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156331+00:00",
+    "external_id": "/job/Rio-RanchoNM/Field-Service-Engineer---Process-Diagnostics---Control--PDC-_R2634029",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Rio-RanchoNM/Field-Service-Engineer-II--C2-_R2620749": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156286+00:00",
+    "external_id": "/job/Rio-RanchoNM/Field-Service-Engineer-II--C2-_R2620749",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
   "workday:Applied Materials:/job/RochesterNY/FPGA-Engineer-IV_R2625693": {
     "company": "Applied Materials",
     "enriched_at": "2026-10-16T21:21:16.343785+00:00",
@@ -215268,6 +215451,22 @@
       "risk management",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Santa-ClaraCA/College-and-University-Engagement-Lead-IV----B4-_R2635917": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.155969+00:00",
+    "external_id": "/job/Santa-ClaraCA/College-and-University-Engagement-Lead-IV----B4-_R2635917",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -217217,6 +217416,22 @@
       "Python",
       "sales"
     ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Applied Materials:/job/Santa-ClaraCA/Physicist---Scientist-IV--E4-_R2622208": {
+    "company": "Applied Materials",
+    "enriched_at": "2026-12-27T13:17:06.156190+00:00",
+    "external_id": "/job/Santa-ClaraCA/Physicist---Scientist-IV--E4-_R2622208",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1383291,11 +1383506,21 @@
   },
   "workday:U.S. Bancorp:/job/Hopkins-MN/Senior-Software-Engineer--Frontend-Architecture-_2026-0038177": {
     "company": "U.S. Bancorp",
-    "enriched_at": "2026-12-18T22:01:44.829338+00:00",
+    "enriched_at": "2026-12-27T13:16:33.021347+00:00",
     "external_id": "/job/Hopkins-MN/Senior-Software-Engineer--Frontend-Architecture-_2026-0038177",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
-    "keywords": [],
+    "keywords": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Excel",
+      "compliance"
+    ],
     "salary_currency": "",
     "salary_max": null,
     "salary_min": null,
@@ -1389479,6 +1389704,24 @@
     "keywords": [
       "Excel",
       "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:U.S. Bancorp:/job/Lynden-WA/Relationship-Banker-I---Lynden--WA_2026-0039229": {
+    "company": "U.S. Bancorp",
+    "enriched_at": "2026-12-27T13:16:33.011717+00:00",
+    "external_id": "/job/Lynden-WA/Relationship-Banker-I---Lynden--WA_2026-0039229",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "Excel"
     ],
     "salary_currency": "",
     "salary_max": null,
