@@ -1,6 +1,6 @@
 # F500Tracker internships
 
-Last updated: December 29, 2026 at 20:01 UTC
+Last updated: December 30, 2026 at 06:24 UTC
 
 Current internships: 363
 
@@ -246,6 +246,7 @@ Open positions: 227
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 329 | DoorDash | Product Design, Intern (Summer 2027) | New York City, NY; San Francisco, CA | Other | Not disclosed | Excel · audit · logistics · recruiting · compliance | Not specified | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8176863) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 133 | Hewlett Packard Enterprise | Technology Solutions Intern | Sunnyvale, California, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | 294 | S&P Global | Summer Intern - FCRS | US - TX - HOUSTON | Other | Not disclosed | supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1) |
 | 294 | S&P Global | Summer Intern - FCRS | US - TX - HOUSTON | Other | Not disclosed | supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333555-1) |
 | 294 | S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - DC - WASHINGTON 1200 G STREET | Other | Not disclosed | analytics · Excel · supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1) |
@@ -265,7 +266,6 @@ Open positions: 227
 | 396 | Analog Devices | Design Verification Engineering Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) |
 | 396 | Analog Devices | Systems Integration Engineering Intern | US, MA, Wilmington | Other | Not disclosed | — | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445) |
 | 19 | Centene | Corporate Functions Summer 2027 Intern (Undergraduate) | Remote-MO | Other | Not disclosed | procurement · human resources · compliance · legal | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Corporate-Functions-Summer-2027-Intern--Undergraduate-_1660521) |
-| 133 | Hewlett Packard Enterprise | Technology Solutions Intern | Sunnyvale, California, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | 23 | General Motors | 2027 Summer Intern – Manufacturing Metallurgist | Toledo, Ohio, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481) |
 | 23 | General Motors | 2027 Summer Intern – Manufacturing Weld Engineer | Lake Orion, Michigan, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474) |
 | 23 | General Motors | 2027 Summer Intern – Manufacturing Tool and Die | Kansas City, Kansas, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470) |
