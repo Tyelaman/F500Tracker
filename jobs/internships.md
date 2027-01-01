@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: January 01, 2027 at 06:55 UTC
+Last updated: January 01, 2027 at 19:54 UTC
 
-Current internships: 363
+Current internships: 369
 
 ## Categories
 
-[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (227)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (9)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (230)](#other)
 
 <a id="software-it"></a>
 
@@ -151,11 +151,14 @@ Open positions: 50
 
 ## Finance & Accounting
 
-Open positions: 6
+Open positions: 9
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
 | 357 | Airbnb | Legal Intern, Tax | United States | Finance & Accounting | $48/hr | accounting · tax · recruiting · legal | Not specified | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| 150 | Truist Financial | 2028 Leveraged Finance Summer Analyst (Internship) | Atlanta, GA | Finance & Accounting | Not disclosed | Excel · accounting · tax | No sponsorship for this position | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/XMLNAME-2028-Leveraged-Finance-Summer-Analyst--Internship-_R0123166-1) |
+| 150 | Truist Financial | 2028 Project Finance Summer Analyst (Internship) | Atlanta, GA | Finance & Accounting | Not disclosed | Excel · financial modeling · accounting · tax | No sponsorship for this position | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/XMLNAME-2028-Project-Finance-Summer-Analyst--Internship-_R0123164-1) |
+| 150 | Truist Financial | 2028 Public Finance Summer Analyst (Internship) | New York, NY | Finance & Accounting | Not disclosed | Excel · accounting · tax | No sponsorship for this position | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/XMLNAME-2028-Public-Finance-Summer-Analyst--Internship-_R0123165-1) |
 | 99 | Nike | NIKE, Inc. Finance Graduate Internship | Beaverton, Oregon | Finance & Accounting | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Finance-Graduate-Internship_R-91119) |
 | 49 | RTX | Finance Intern (Summer 2027) | US-TX-MCKINNEY-513PW ~ 2501 W University Dr ~ PW BLDG | Finance & Accounting | Not disclosed | Excel · accounting · compliance · contracts | Not specified | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-TX-MCKINNEY-513PW--2501-W-University-Dr--PW-BLDG/Finance-Intern--Summer-2027-_01889012) |
 | 52 | Lowe's | Finance Intern – Undergrad Internship – Summer 2027 | Mooresville, NC (SSC) 1999 | Finance & Accounting | Not disclosed | Excel · accounting · supply chain · sales | Not specified | [Apply](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Mooresville-NC-SSC-1999/Finance-Intern---Undergrad-Internship---Summer-2027_JR-02673472) |
@@ -236,7 +239,7 @@ Open positions: 4
 
 ## Other
 
-Open positions: 227
+Open positions: 230
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -247,6 +250,9 @@ Open positions: 227
 | 357 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | Other | Not disclosed | Python · SQL · machine learning · data science · analytics | Not specified | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
 | 191 | Block | Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op) | Bay Area, CA, United States of America | Other | Not disclosed | Python · machine learning · legal | Not specified | [Apply](http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008) |
 | 63 | Capital One | Senior Associate - Internship Program Manager - Students and Grads | McLean, VA | Other | Not disclosed | human resources · recruiting · talent acquisition · compliance | No sponsorship for this position | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Senior-Associate---Internship-Program-Manager---Students-and-Grads_R1006488-1) |
+| 150 | Truist Financial | 2028 Equity Capital Markets Summer Analyst (Internship) | New York, NY | Other | Not disclosed | — | Not specified | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/XMLNAME-2028-Equity-Capital-Markets-Summer-Analyst--Internship-_R0123167-1) |
+| 150 | Truist Financial | 2028 Investment Banking Summer Analyst – Industrials & Services - Chicago, IL (Internship) | Chicago, IL | Other | Not disclosed | Excel · financial modeling · accounting · tax | No sponsorship for this position | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/XMLNAME-2028-Investment-Banking-Summer-Analyst---Industrials---Services---Chicago--IL--Internship-_R0123154) |
+| 150 | Truist Financial | 2028 Securitized Products Summer Analyst (Internship) | New York, NY | Other | Not disclosed | Excel · accounting · tax · sales · legal | No sponsorship for this position | [Apply](https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/New-York-NY/XMLNAME-2028-Securitized-Products-Summer-Analyst--Internship-_R0123159-1) |
 | 133 | Hewlett Packard Enterprise | Technology Solutions Intern | Sunnyvale, California, United States of America | Other | Not disclosed | — | Not specified | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137) |
 | 294 | S&P Global | Summer Intern - FCRS | US - TX - HOUSTON | Other | Not disclosed | supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1) |
 | 294 | S&P Global | Summer Intern - FCRS | US - TX - HOUSTON | Other | Not disclosed | supply chain · compliance | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333555-1) |

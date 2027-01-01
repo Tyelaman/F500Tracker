@@ -145796,7 +145796,7 @@
   },
   "greenhouse:Coupang:8498785": {
     "company": "Coupang",
-    "enriched_at": "2026-12-22T13:58:30.168926+00:00",
+    "enriched_at": "2027-01-01T19:51:08.774865+00:00",
     "external_id": "8498785",
     "h1b_mentioned": false,
     "h1b_status": "unknown",
@@ -145813,7 +145813,7 @@
     "salary_period": "year",
     "salary_text": "$80,000/year",
     "source": "greenhouse",
-    "source_updated_at": "2026-12-22T00:00:47-05:00",
+    "source_updated_at": "2027-01-01T03:09:37-05:00",
     "sponsorship_evidence": ""
   },
   "greenhouse:Coupang:8500133": {
@@ -195682,7 +195682,7 @@
   },
   "workday:Allstate:/job/US---Remote/Data-Engineer-Senior-Consultant_R34688": {
     "company": "Allstate",
-    "enriched_at": "2026-11-11T06:27:17.444290+00:00",
+    "enriched_at": "2027-01-01T19:53:19.081514+00:00",
     "external_id": "/job/US---Remote/Data-Engineer-Senior-Consultant_R34688",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -200973,7 +200973,7 @@
   },
   "workday:Allstate:/job/USA---IL-Remote/Direct-Web-Analytics-Senior-Consultant_R36281": {
     "company": "Allstate",
-    "enriched_at": "2026-10-29T22:52:04.563002+00:00",
+    "enriched_at": "2027-01-01T19:53:19.092672+00:00",
     "external_id": "/job/USA---IL-Remote/Direct-Web-Analytics-Senior-Consultant_R36281",
     "h1b_mentioned": false,
     "h1b_status": "does_not_support_h1b",
@@ -204337,6 +204337,25 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "Allstate generally does not sponsor individuals for employment-based visas for this position."
+  },
+  "workday:Allstate:/job/USA---RI-Remote/PIP-Med-Pay-Claims-Associate_R37956": {
+    "company": "Allstate",
+    "enriched_at": "2027-01-01T19:53:19.101192+00:00",
+    "external_id": "/job/USA---RI-Remote/PIP-Med-Pay-Claims-Associate_R37956",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [
+      "compliance",
+      "contracts"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
   },
   "workday:Allstate:/job/USA---SC-Remote/Field-Auto-Adjuster---Greenville--SC_R36572": {
     "company": "Allstate",
@@ -1334910,6 +1334929,111 @@
     "source_updated_at": "",
     "sponsorship_evidence": "gness to commit substantial time and energy to the program At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
   },
+  "workday:Truist Financial:/job/Atlanta-GA/XMLNAME-2028-Leveraged-Finance-Summer-Analyst--Internship-_R0123166-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.118082+00:00",
+    "external_id": "/job/Atlanta-GA/XMLNAME-2028-Leveraged-Finance-Summer-Analyst--Internship-_R0123166-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "private equity and financial sponsor activity Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/Atlanta-GA/XMLNAME-2028-Middle-Market-Sponsors---Corporate-Finance-Summer-Analyst_R0123236": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.129153+00:00",
+    "external_id": "/job/Atlanta-GA/XMLNAME-2028-Middle-Market-Sponsors---Corporate-Finance-Summer-Analyst_R0123236",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "financial modeling",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "y, leveraged buyouts and acquisition financing Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/Atlanta-GA/XMLNAME-2028-Project-Finance-Summer-Analyst--Internship-_R0123164-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.141379+00:00",
+    "external_id": "/job/Atlanta-GA/XMLNAME-2028-Project-Finance-Summer-Analyst--Internship-_R0123164-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "financial modeling",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ion Strong Excel and financial modeling skills Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/Atlanta-GA/XMLNAME-2028-Structured-Credit-Summer-Analyst_R0123235": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.174774+00:00",
+    "external_id": "/job/Atlanta-GA/XMLNAME-2028-Structured-Credit-Summer-Analyst_R0123235",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "tax",
+      "sales"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "deal structuring and working capital solutions Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/Atlanta-GA/XMLNAME-2028-Wholesale-Credit-Delivery-Summer-Analyst_R0123237": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.186795+00:00",
+    "external_id": "/job/Atlanta-GA/XMLNAME-2028-Wholesale-Credit-Delivery-Summer-Analyst_R0123237",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "analytics",
+      "Excel",
+      "financial modeling",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ng attention to detail and analytical judgment Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
   "workday:Truist Financial:/job/Atlantic-Beach-FL/Branch-Leader-I--II-or-III---Atlantic-Beach_R0117868": {
     "company": "Truist Financial",
     "enriched_at": "2026-08-14T23:13:41.699870+00:00",
@@ -1342948,6 +1343072,27 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "gness to commit substantial time and energy to the program At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/Chicago-IL/XMLNAME-2028-Investment-Banking-Summer-Analyst---Industrials---Services---Chicago--IL--Internship-_R0123154": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.107266+00:00",
+    "external_id": "/job/Chicago-IL/XMLNAME-2028-Investment-Banking-Summer-Analyst---Industrials---Services---Chicago--IL--Internship-_R0123154",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "financial modeling",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "rs Exposure to financial modeling or valuation Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
   },
   "workday:Truist Financial:/job/Christiansburg-VA/Universal-Banker--Saturdays-Required----Christiansburg_R0118355": {
     "company": "Truist Financial",
@@ -1351676,6 +1351821,26 @@
     "source_updated_at": "",
     "sponsorship_evidence": "ound in financial services and/or experience as an Analyst At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
   },
+  "workday:Truist Financial:/job/Houston-TX/XMLNAME-2028-Energy-Corporate-Banking-Summer-Analyst_R0123234": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.095098+00:00",
+    "external_id": "/job/Houston-TX/XMLNAME-2028-Energy-Corporate-Banking-Summer-Analyst_R0123234",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "rkets Accounting or credit analysis coursework Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
   "workday:Truist Financial:/job/Houston-TX/XMLNAME-2028-Truist-Securities---Energy--Oil---Gas-Investment-Banking---Summer-Analyst-Program---Houston--TX_R0121314-1": {
     "company": "Truist Financial",
     "enriched_at": "2026-11-09T22:32:40.100943+00:00",
@@ -1360264,6 +1360429,64 @@
     "source": "workday",
     "source_updated_at": "",
     "sponsorship_evidence": "gness to commit substantial time and energy to the program At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/New-York-NY/XMLNAME-2028-Equity-Capital-Markets-Summer-Analyst--Internship-_R0123167-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.107181+00:00",
+    "external_id": "/job/New-York-NY/XMLNAME-2028-Equity-Capital-Markets-Summer-Analyst--Internship-_R0123167-1",
+    "h1b_mentioned": false,
+    "h1b_status": "unknown",
+    "keywords": [],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": ""
+  },
+  "workday:Truist Financial:/job/New-York-NY/XMLNAME-2028-Public-Finance-Summer-Analyst--Internship-_R0123165-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.152158+00:00",
+    "external_id": "/job/New-York-NY/XMLNAME-2028-Public-Finance-Summer-Analyst--Internship-_R0123165-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "tax"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "or finance, economics or accounting coursework Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
+  },
+  "workday:Truist Financial:/job/New-York-NY/XMLNAME-2028-Securitized-Products-Summer-Analyst--Internship-_R0123159-1": {
+    "company": "Truist Financial",
+    "enriched_at": "2027-01-01T19:53:54.162995+00:00",
+    "external_id": "/job/New-York-NY/XMLNAME-2028-Securitized-Products-Summer-Analyst--Internship-_R0123159-1",
+    "h1b_mentioned": true,
+    "h1b_status": "does_not_support_h1b",
+    "keywords": [
+      "Excel",
+      "accounting",
+      "tax",
+      "sales",
+      "legal"
+    ],
+    "salary_currency": "",
+    "salary_max": null,
+    "salary_min": null,
+    "salary_period": "",
+    "salary_text": "",
+    "source": "workday",
+    "source_updated_at": "",
+    "sponsorship_evidence": "ills; interest in data analysis or programming Sponsorship At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for thi"
   },
   "workday:Truist Financial:/job/Newberry-SC/Branch-Leader-I-or-II-Newberry-Main_R0118861": {
     "company": "Truist Financial",
