@@ -1,12 +1,12 @@
 # F500Tracker internships
 
-Last updated: December 31, 2026 at 23:38 UTC
+Last updated: January 01, 2027 at 06:55 UTC
 
-Current internships: 365
+Current internships: 363
 
 ## Categories
 
-[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (8)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (228)](#other)
+[Software & IT (37)](#software-it) · [Data & AI (6)](#data-ai) · [Product & Design (2)](#product-design) · [Engineering (50)](#engineering) · [Finance & Accounting (6)](#finance-accounting) · [Sales & Marketing (7)](#sales-marketing) · [Operations & Supply Chain (24)](#operations-supply-chain) · [People & Legal (4)](#people-legal) · [Other (227)](#other)
 
 <a id="software-it"></a>
 
@@ -168,11 +168,10 @@ Open positions: 6
 
 ## Sales & Marketing
 
-Open positions: 8
+Open positions: 7
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
-| 19 | Centene | Marketing Communications Undergraduate Summer Intern | Remote-MO | Sales & Marketing | Not disclosed | Excel · digital marketing | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Marketing-Communications-Undergraduate-Summer-Intern_1667849) |
 | 99 | Nike | NIKE, Inc. Marketing Vanguard Program (MVP) Graduate Internship | Beaverton, Oregon | Sales & Marketing | Not disclosed | — | Not specified | [Apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Marketing-Vanguard-Program--MVP--Graduate-Internship_R-91139) |
 | 125 | Micron Technology | Intern - Sales Strategy and Operations | San Jose, CA | Sales & Marketing | Not disclosed | analytics · Excel · sales | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/San-Jose-CA/Sales-Strategy-and-Operations-Summer-Intern_JR116055) |
 | 125 | Micron Technology | Intern - Sales Development | Boise, ID - Main Site | Sales & Marketing | Not disclosed | analytics · Excel · supply chain · sales · CRM | Not specified | [Apply](https://micron.wd1.myworkdayjobs.com/en-US/External/job/Boise-ID---Main-Site/Intern---SDR_JR112775) |
@@ -237,7 +236,7 @@ Open positions: 4
 
 ## Other
 
-Open positions: 228
+Open positions: 227
 
 | Rank | Company | Position | Location | Category | Salary | Keywords | Sponsorship | Apply |
 |---:|---|---|---|---|---|---|---|---|
@@ -260,7 +259,6 @@ Open positions: 228
 | 294 | S&P Global | 2027 Summer Intern - FCRS (IMPACT) | US - TX - HOUSTON | Other | Not disclosed | — | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553) |
 | 294 | S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - Houston | US - TX - HOUSTON | Other | Not disclosed | — | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574-1) |
 | 294 | S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - New York | US - NY NYC - 55 WATER ST | Other | Not disclosed | — | Not specified | [Apply](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572-1) |
-| 19 | Centene | Member Outreach Undergraduate Summer Intern - FL | Remote-FL | Other | Not disclosed | — | Not specified | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-FL/Member-Outreach-Undergraduate-Summer-Intern---FL_1667814) |
 | 396 | Analog Devices | AI and Agentic Engineering Intern (PhD) | US, MA, Boston | Other | Not disclosed | Python · machine learning · electrical engineering | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Boston/AI-and-Agentic-Engineering-Intern--PhD-_R2610128) |
 | 396 | Analog Devices | AI and Agentic Engineering Intern (PhD) | US, CA, San Jose, Rio Robles | Other | Not disclosed | Python · machine learning · electrical engineering | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
 | 396 | Analog Devices | Analog Design Engineer Intern | US, AZ, Chandler, East Elliot | Other | Not disclosed | electrical engineering | Not specified | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) |
